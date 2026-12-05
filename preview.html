@@ -80,7 +80,7 @@
 </head>
 <body>
 <div class="head">
-  <h1>LaunchLab 数据审核</h1>
+  <h1>LaunchLab 数据审核 <span style="font-size:11px;color:#b0b5bd;font-weight:400">v2</span></h1>
   <p id="sub">加载中…</p>
 </div>
 <div class="filters" id="filters"></div>
@@ -134,7 +134,9 @@ function render() {
   `).join('');
 
   list.querySelectorAll('.card').forEach(c => {
-    c.onclick = () => openDetail(data[+c.dataset.i]);
+    c.addEventListener('click', function () {
+      openDetail(data[Number(this.getAttribute('data-i'))]);
+    });
   });
 }
 
