@@ -47,6 +47,35 @@
   .tag.dev { background: #fff4e5; color: #b26a00; }
   .err { padding: 40px 16px; text-align: center; color: #b00; font-size: 14px; }
   .loading { padding: 60px 0; text-align: center; color: #8a8f99; font-size: 14px; }
+  .card:active { background: #fafbfc; }
+
+  /* 详情弹层 */
+  .mask {
+    position: fixed; inset: 0; background: rgba(0,0,0,.45);
+    display: none; z-index: 99; align-items: flex-end;
+  }
+  .mask.show { display: flex; }
+  .sheet {
+    background: #fff; width: 100%; max-height: 88vh; border-radius: 18px 18px 0 0;
+    overflow-y: auto; padding: 20px 18px 34px; animation: up .22s ease;
+  }
+  @keyframes up { from { transform: translateY(40px); opacity: .6 } to { transform: none; opacity: 1 } }
+  .sheet-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
+  .sheet-head img { width: 76px; height: 76px; border-radius: 10px; object-fit: cover; background: #eef0f4; }
+  .sheet-name { font-size: 19px; font-weight: 700; }
+  .sheet-en { font-size: 12px; color: #a0a5ae; margin-top: 3px; }
+  .kv { border-top: 1px solid #f0f1f4; }
+  .kv-row { display: flex; padding: 10px 0; border-bottom: 1px solid #f0f1f4; font-size: 13.5px; }
+  .kv-k { color: #8a8f99; width: 96px; flex: 0 0 auto; }
+  .kv-v { flex: 1; color: #1a1a1a; word-break: break-all; }
+  .kv-v.empty { color: #c0c4cc; }
+  .sec-title { font-size: 13px; color: #8a8f99; margin: 18px 0 8px; }
+  .desc-full { font-size: 13.5px; line-height: 1.7; color: #333; }
+  .close {
+    position: sticky; top: 0; float: right; width: 30px; height: 30px; border-radius: 15px;
+    background: #f2f4f7; color: #666; text-align: center; line-height: 30px; font-size: 17px;
+    cursor: pointer; margin-left: auto;
+  }
 </style>
 </head>
 <body>
@@ -56,6 +85,7 @@
 </div>
 <div class="filters" id="filters"></div>
 <div id="list"><div class="loading">加载中…</div></div>
+<div class="mask" id="mask" onclick="if(event.target.id==='mask')closeDetail()"></div>
 
 <script>
 const URL = 'https://stevenjeow.github.io/launchlab-data/data/rockets.json';
@@ -79,8 +109,8 @@ function render() {
   const data = cur === 'all' ? ALL : ALL.filter(r => r.country === cur);
   if (!data.length) { list.innerHTML = '<div class="err">没有数据</div>'; return; }
 
-  list.innerHTML = data.map(r => `
-    <div class="card">
+  list.innerHTML = data.map((r, i) => `
+    <div class="card" data-i="${i}">
       <img src="${r.imageUrl || ''}" loading="lazy"
            onerror="this.src='https://stevenjeow.github.io/launchlab-data/images/placeholder.jpg'">
       <div class="body">
@@ -102,6 +132,69 @@ function render() {
       </div>
     </div>
   `).join('');
+
+  list.querySelectorAll('.card').forEach(c => {
+    c.onclick = () => openDetail(data[+c.dataset.i]);
+  });
+}
+
+function v(x) {
+  return (x === null || x === undefined || x === '' || x === 0) ? '—' : x;
+}
+
+function openDetail(r) {
+  const rows = [
+    ['ID', r.id],
+    ['中文名', r.name],
+    ['英文名', r.nameEn],
+    ['系列', r.family],
+    ['型号', r.variant],
+    ['制造商', r.manufacturer],
+    ['国家', r.country],
+    ['国旗', r.flag],
+    ['状态', r.status],
+    ['高度', r.height ? r.height + ' 米' : null],
+    ['直径', r.diameter ? r.diameter + ' 米' : null],
+    ['起飞质量', r.launchMass ? r.launchMass + ' 吨' : null],
+    ['LEO 运力', r.leo ? r.leo + ' kg' : null],
+    ['GTO 运力', r.gto ? r.gto + ' kg' : null],
+    ['级数', r.stages],
+    ['首飞', r.maidenFlight],
+    ['发射成本', r.launchCost ? r.launchCost + ' 美元' : null],
+    ['总发射', r.totalLaunches],
+    ['成功', r.successLaunches],
+    ['失败', r.failLaunches],
+    ['图片 URL', r.imageUrl],
+    ['Wiki', r.wikiUrl]
+  ];
+
+  const mask = document.getElementById('mask');
+  mask.innerHTML = `
+    <div class="sheet">
+      <div class="close" onclick="closeDetail()">✕</div>
+      <div class="sheet-head">
+        <img src="${r.imageUrl || ''}" onerror="this.src='https://stevenjeow.github.io/launchlab-data/images/placeholder.jpg'">
+        <div>
+          <div class="sheet-name">${r.name} ${r.flag || ''}</div>
+          <div class="sheet-en">${r.nameEn || ''}</div>
+        </div>
+      </div>
+      <div class="sec-title">简介</div>
+      <div class="desc-full">${r.description || '（无简介）'}</div>
+      <div class="sec-title">全部字段</div>
+      <div class="kv">
+        ${rows.map(([k, val]) => `
+          <div class="kv-row">
+            <div class="kv-k">${k}</div>
+            <div class="kv-v ${v(val) === '—' ? 'empty' : ''}">${v(val)}</div>
+          </div>`).join('')}
+      </div>
+    </div>`;
+  mask.classList.add('show');
+}
+
+function closeDetail() {
+  document.getElementById('mask').classList.remove('show');
 }
 
 function buildFilters() {
