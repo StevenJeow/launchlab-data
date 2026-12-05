@@ -201,7 +201,68 @@
       "description": "中国三级大型液体运载火箭，主要用于发射地球同步轨道通信卫星，是中国高轨发射的主力型号。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3b.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3B",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "西昌卫星发射中心（四川）",
+      "serviceStatus": "现役",
+      "purpose": "中国高轨发射主力火箭，主要承担地球同步轨道通信卫星、北斗导航卫星、嫦娥探月器等任务。",
+      "construction": "三级构型：芯一级 4 台 YF-21C、芯二级 1 台 YF-24E、芯三级 2 台 YF-75 氢氧发动机，捆绑 4 个各装 1 台 YF-25 的助推器。",
+      "stageDetail": [
+        {
+          "name": "助推器",
+          "count": "4 个",
+          "engine": "YF-25 ×1/个",
+          "thrust": "75 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 127 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-21C ×4",
+          "thrust": "296 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 145 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-24E ×1",
+          "thrust": "75 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 185 秒"
+        },
+        {
+          "name": "芯三级",
+          "count": "1 级",
+          "engine": "YF-75 ×2",
+          "thrust": "2×8 吨（真空）",
+          "isp": "438 秒（真空）",
+          "burnTime": "约 470 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.0 米",
+        "length": "9.6 米"
+      },
+      "iterations": [
+        {
+          "year": "1996",
+          "desc": "首飞"
+        },
+        {
+          "year": "2007",
+          "desc": "增强型（长三乙/E）首飞，GTO 运力提升至 5.5 吨"
+        },
+        {
+          "year": "2013",
+          "desc": "发射嫦娥三号"
+        },
+        {
+          "year": "2018",
+          "desc": "发射嫦娥四号，人类首次月背软着陆"
+        }
+      ]
     },
     {
       "id": "long-march-2f-g",
@@ -476,7 +537,68 @@
       "description": "中国新一代中型液体运载火箭，采用液氧煤油发动机，主要用于发射货运飞船和低轨卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-7.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_7",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "文昌航天发射场（海南）",
+      "serviceStatus": "现役",
+      "purpose": "中国载人航天工程货运飞船专用火箭，负责发射天舟系列货运飞船，为空间站运送推进剂、实验设备和补给物资。",
+      "construction": "二级半构型：芯一级 2 台 YF-100、芯二级 2 台 YF-115 液氧煤油发动机，捆绑 4 个各装 1 台 YF-100 的助推器。全箭采用无毒无污染推进剂。",
+      "stageDetail": [
+        {
+          "name": "助推器",
+          "count": "4 个",
+          "engine": "YF-100 ×1/个",
+          "thrust": "120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 173 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-100 ×2",
+          "thrust": "2×120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 182 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-115 ×2",
+          "thrust": "2×18 吨（真空）",
+          "isp": "343 秒（真空）",
+          "burnTime": "约 620 秒"
+        },
+        {
+          "name": "芯三级",
+          "count": "可选（高轨任务）",
+          "engine": "YF-75 ×2",
+          "thrust": "2×8 吨（真空）",
+          "isp": "438 秒（真空）",
+          "burnTime": "约 700 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.2 米",
+        "length": "—（货运飞船整流罩）"
+      },
+      "iterations": [
+        {
+          "year": "2010",
+          "desc": "立项研制，面向新一代运载火箭体系"
+        },
+        {
+          "year": "2016",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "2017",
+          "desc": "发射天舟一号，验证推进剂在轨补加"
+        },
+        {
+          "year": "2021",
+          "desc": "开始执行空间站货运任务"
+        }
+      ]
     },
     {
       "id": "long-march-5",
@@ -757,7 +879,56 @@
       "description": "中国新一代中型运载火箭，面向商业发射市场，主要用于太阳同步轨道和低轨卫星发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-8.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_8",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "文昌航天发射场（海南）",
+      "serviceStatus": "现役",
+      "purpose": "面向商业发射市场研制的新一代中型运载火箭，主打太阳同步轨道和低轨卫星组网发射，具备低成本、高密度发射能力。",
+      "construction": "二级半构型：芯一级 2 台 YF-100、芯二级 2 台 YF-75 氢氧发动机，捆绑 2 个各装 1 台 YF-100 的助推器。可选配远征二号上面级。",
+      "stageDetail": [
+        {
+          "name": "助推器",
+          "count": "2 个",
+          "engine": "YF-100 ×1/个",
+          "thrust": "120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 170 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-100 ×2",
+          "thrust": "2×120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 175 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-75 ×2",
+          "thrust": "2×8 吨（真空）",
+          "isp": "438 秒（真空）",
+          "burnTime": "约 700 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.2 米",
+        "length": "8 米"
+      },
+      "iterations": [
+        {
+          "year": "2020",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "2022",
+          "desc": "长八遥二一箭 22 星，创中国一箭多星纪录"
+        },
+        {
+          "year": "2024",
+          "desc": "长八甲研制推进，面向更大运力需求"
+        }
+      ]
     },
     {
       "id": "long-march-2a",
@@ -832,7 +1003,52 @@
       "description": "长征五号的无二级版本，专为发射近地轨道大型航天器研制，主要用于空间站舱段发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-5b.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_5",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "文昌航天发射场（海南）",
+      "serviceStatus": "现役",
+      "purpose": "专门为载人航天工程空间站建设研制，负责发射天和核心舱、问天实验舱、梦天实验舱等大型近地轨道航天器。",
+      "construction": "在长征五号基础上去掉二级，形成一级半构型：芯一级 2 台 YF-77 氢氧发动机 + 4 个各装 1 台 YF-100 的助推器。配备中国最大的 5.2 米直径整流罩。",
+      "stageDetail": [
+        {
+          "name": "助推器",
+          "count": "4 个",
+          "engine": "YF-100 ×1/个",
+          "thrust": "120 吨（海平面）",
+          "isp": "300 秒（海平面）/ 335 秒（真空）",
+          "burnTime": "约 173 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-77 ×2",
+          "thrust": "2×50 吨（海平面）/ 2×70 吨（真空）",
+          "isp": "310 秒（海平面）/ 430 秒（真空）",
+          "burnTime": "约 480 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "5.2 米",
+        "length": "20.5 米"
+      },
+      "iterations": [
+        {
+          "year": "2016",
+          "desc": "在长征五号基础上启动长五B 研制"
+        },
+        {
+          "year": "2020",
+          "desc": "首飞成功，发射新一代载人飞船试验船"
+        },
+        {
+          "year": "2021",
+          "desc": "发射天和核心舱，中国空间站建造开始"
+        },
+        {
+          "year": "2022",
+          "desc": "发射问天、梦天实验舱，空间站建成"
+        }
+      ]
     },
     {
       "id": "long-march-2c-sma",
@@ -1312,6 +1528,55 @@
           "date": "2020-05-30",
           "event": "首次载人飞行（Demo-2）"
         }
+      ],
+      "agency": "SpaceX（美国太空探索技术公司）",
+      "launchSite": "卡纳维拉尔角 SLC-40 / 肯尼迪 LC-39A / 范登堡 SLC-4E",
+      "serviceStatus": "现役",
+      "purpose": "执行商业卫星发射、NASA 商业补给与载人任务（龙飞船）、星链卫星组网，是全球发射频次最高的运载火箭。",
+      "construction": "两级构型，一级 9 台 Merlin 1D 发动机，二级 1 台 Merlin 1D Vacuum。一级可垂直回收并多次复用，配备栅格舵和着陆腿。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "可回收",
+          "engine": "Merlin 1D ×9",
+          "thrust": "760 吨（海平面）/ 822 吨（真空）",
+          "isp": "283 秒（海平面）/ 311 秒（真空）",
+          "burnTime": "约 162 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "Merlin 1D Vacuum ×1",
+          "thrust": "93 吨（真空）",
+          "isp": "348 秒（真空）",
+          "burnTime": "约 397 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "5.2 米",
+        "length": "13 米"
+      },
+      "iterations": [
+        {
+          "year": "2010",
+          "desc": "v1.0 首飞"
+        },
+        {
+          "year": "2015",
+          "desc": "首次实现一级陆地回收"
+        },
+        {
+          "year": "2016",
+          "desc": "首次实现海上平台回收"
+        },
+        {
+          "year": "2018",
+          "desc": "Block 5 首飞，成为主力构型"
+        },
+        {
+          "year": "2020",
+          "desc": "首次载人飞行（Demo-2）"
+        }
       ]
     },
     {
@@ -1337,7 +1602,52 @@
       "failLaunches": 0,
       "description": "SpaceX 研制的重型运载火箭，由三枚猎鹰9号芯级并联，现役运力仅次于 SLS。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/falcon-heavy.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Falcon_Heavy"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Falcon_Heavy",
+      "agency": "SpaceX（美国太空探索技术公司）",
+      "launchSite": "肯尼迪航天中心 LC-39A（佛罗里达）",
+      "serviceStatus": "现役",
+      "purpose": "面向重型卫星、深空探测器和大型载荷发射，是现役运力仅次于 NASA SLS 的火箭。",
+      "construction": "由三枚猎鹰9号一级并联构成，共 27 台 Merlin 1D 发动机；二级与猎鹰9号相同。两侧助推器可回收，芯级回收难度较高。",
+      "stageDetail": [
+        {
+          "name": "芯级 + 2 助推器",
+          "count": "3 个并联",
+          "engine": "Merlin 1D ×27",
+          "thrust": "2280 吨（海平面）",
+          "isp": "283 秒（海平面）",
+          "burnTime": "约 154 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "Merlin 1D Vacuum ×1",
+          "thrust": "93 吨（真空）",
+          "isp": "348 秒（真空）",
+          "burnTime": "约 397 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "5.2 米",
+        "length": "13 米"
+      },
+      "iterations": [
+        {
+          "year": "2018",
+          "desc": "首飞，将一辆特斯拉跑车送入日心轨道"
+        },
+        {
+          "year": "2019",
+          "desc": "首次商业任务，发射 Arabsat-6A"
+        },
+        {
+          "year": "2023",
+          "desc": "发射 NASA 灵神星探测器"
+        },
+        {
+          "year": "2024",
+          "desc": "发射欧罗巴快船探测器"
+        }
+      ]
     },
     {
       "id": "starship",
@@ -1362,7 +1672,52 @@
       "failLaunches": 0,
       "description": "SpaceX 研制的超重型完全可复用运载火箭，起飞推力全球最大，目标载人登月与火星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/starship.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/SpaceX_Starship#Block_3"
+      "wikiUrl": "https://en.wikipedia.org/wiki/SpaceX_Starship#Block_3",
+      "agency": "SpaceX（美国太空探索技术公司）",
+      "launchSite": "星舰基地 Starbase（德州博卡奇卡）",
+      "serviceStatus": "试飞中",
+      "purpose": "面向载人登月（NASA HLS 合同）、火星殖民和大规模卫星部署的超重型完全可复用运载系统。",
+      "construction": "由 Super Heavy 超重型助推器 + Starship 飞船两级组成，均为不锈钢结构，使用 Raptor 液氧甲烷发动机。设计目标为完全可重复使用。",
+      "stageDetail": [
+        {
+          "name": "Super Heavy 助推器",
+          "count": "可回收",
+          "engine": "Raptor ×33",
+          "thrust": "约 7400 吨（海平面）",
+          "isp": "327 秒（海平面）",
+          "burnTime": "约 160 秒"
+        },
+        {
+          "name": "Starship 飞船",
+          "count": "可回收",
+          "engine": "Raptor ×6（3 海平面 + 3 真空）",
+          "thrust": "约 1500 吨",
+          "isp": "380 秒（真空）",
+          "burnTime": "—"
+        }
+      ],
+      "fairing": {
+        "diameter": "9 米",
+        "length": "—（飞船即载荷舱）"
+      },
+      "iterations": [
+        {
+          "year": "2019",
+          "desc": "星虫（Starhopper）跳跃试验"
+        },
+        {
+          "year": "2023",
+          "desc": "首次轨道级试飞（IFT-1），空中解体"
+        },
+        {
+          "year": "2024",
+          "desc": "IFT-4/5 实现助推器回收与飞船受控溅落"
+        },
+        {
+          "year": "2025",
+          "desc": "持续迭代试飞，推进 V2/V3 版本"
+        }
+      ]
     },
     {
       "id": "saturn-v",
@@ -1387,7 +1742,60 @@
       "failLaunches": 1,
       "description": "NASA 阿波罗登月计划使用的重型运载火箭，人类历史上运力最强的实用火箭之一。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/saturn-v.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Saturn_V"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Saturn_V",
+      "agency": "NASA（美国国家航空航天局）／波音、北美航空等承包商",
+      "launchSite": "肯尼迪航天中心 LC-39A（佛罗里达）",
+      "serviceStatus": "退役",
+      "purpose": "阿波罗登月计划专用火箭，将阿波罗飞船与登月舱送入地月转移轨道，1969 年实现人类首次登月。",
+      "construction": "三级构型：一级 5 台 F-1 液氧煤油发动机，二级 5 台 J-2 氢氧发动机，三级 1 台 J-2。总高 110.6 米，是迄今飞行过的最大运载火箭。",
+      "stageDetail": [
+        {
+          "name": "一级 S-IC",
+          "count": "1 级",
+          "engine": "F-1 ×5",
+          "thrust": "3400 吨（海平面）",
+          "isp": "263 秒（海平面）",
+          "burnTime": "约 168 秒"
+        },
+        {
+          "name": "二级 S-II",
+          "count": "1 级",
+          "engine": "J-2 ×5",
+          "thrust": "500 吨（真空）",
+          "isp": "421 秒（真空）",
+          "burnTime": "约 384 秒"
+        },
+        {
+          "name": "三级 S-IVB",
+          "count": "1 级",
+          "engine": "J-2 ×1",
+          "thrust": "100 吨（真空）",
+          "isp": "421 秒（真空）",
+          "burnTime": "约 165 秒 + 重启"
+        }
+      ],
+      "fairing": {
+        "diameter": "6.6 米",
+        "length": "—（飞船整流罩）"
+      },
+      "iterations": [
+        {
+          "year": "1967",
+          "desc": "阿波罗 4 号首飞（无人）"
+        },
+        {
+          "year": "1968",
+          "desc": "阿波罗 8 号首次载人绕月"
+        },
+        {
+          "year": "1969",
+          "desc": "阿波罗 11 号实现人类首次登月"
+        },
+        {
+          "year": "1973",
+          "desc": "最后一次发射，运送天空实验室"
+        }
+      ]
     },
     {
       "id": "space-shuttle",
@@ -1412,7 +1820,52 @@
       "failLaunches": 2,
       "description": "NASA 可重复使用航天器，1981–2011 年执行 135 次飞行，用于部署卫星和建设国际空间站。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/space-shuttle.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Space_Shuttle"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Space_Shuttle",
+      "agency": "NASA（美国国家航空航天局）",
+      "launchSite": "肯尼迪航天中心 LC-39A/B（佛罗里达）",
+      "serviceStatus": "退役",
+      "purpose": "可重复使用航天飞机系统，用于部署/维修卫星、建设国际空间站、执行科学实验与哈勃望远镜维护任务。",
+      "construction": "由轨道器（Orbiter）、外贮箱（ET）和两枚固体助推器（SRB）组成。轨道器带三角翼，可滑翔返回跑道着陆；固体助推器可回收复用。",
+      "stageDetail": [
+        {
+          "name": "固体助推器 SRB",
+          "count": "2 枚（可回收）",
+          "engine": "SRB ×2",
+          "thrust": "2×1250 吨（海平面）",
+          "isp": "269 秒（海平面）",
+          "burnTime": "约 124 秒"
+        },
+        {
+          "name": "轨道器主发动机 SSME",
+          "count": "3 台",
+          "engine": "RS-25 ×3",
+          "thrust": "3×190 吨（海平面）",
+          "isp": "366 秒（海平面）/ 452 秒（真空）",
+          "burnTime": "约 520 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.6 米（货舱直径）",
+        "length": "18.3 米（货舱长度）"
+      },
+      "iterations": [
+        {
+          "year": "1981",
+          "desc": "哥伦比亚号首飞（STS-1）"
+        },
+        {
+          "year": "1986",
+          "desc": "挑战者号失事，7 名航天员遇难"
+        },
+        {
+          "year": "2003",
+          "desc": "哥伦比亚号返航解体，7 名航天员遇难"
+        },
+        {
+          "year": "2011",
+          "desc": "亚特兰蒂斯号执行最后一次飞行，计划结束"
+        }
+      ]
     },
     {
       "id": "ariane-5",
@@ -1437,7 +1890,64 @@
       "failLaunches": 2,
       "description": "欧洲航天局研制的大型运载火箭，长期承担商业和科学卫星发射，2023 年退役。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/ariane-5.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Ariane_5"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ariane_5",
+      "agency": "欧洲航天局 ESA／阿丽亚娜空间公司 Arianespace",
+      "launchSite": "库鲁航天中心 ELA-3（法属圭亚那）",
+      "serviceStatus": "退役（2023-07-05 末次飞行）",
+      "purpose": "欧洲大型运载火箭，长期承担商业通信卫星、科学探测器和自动货运飞船（ATV）发射，曾是全球商业发射市场主力。",
+      "construction": "二级构型：芯级 1 台 Vulcain 2 氢氧发动机，捆绑 2 枚固体助推器（EAP）。GTO 运力 10.5 吨。",
+      "stageDetail": [
+        {
+          "name": "固体助推器 EAP",
+          "count": "2 枚",
+          "engine": "EAP ×2",
+          "thrust": "2×650 吨（海平面）",
+          "isp": "275 秒（海平面）",
+          "burnTime": "约 130 秒"
+        },
+        {
+          "name": "芯级 EPC",
+          "count": "1 级",
+          "engine": "Vulcain 2 ×1",
+          "thrust": "100 吨（海平面）/ 139 吨（真空）",
+          "isp": "310 秒（海平面）/ 432 秒（真空）",
+          "burnTime": "约 540 秒"
+        },
+        {
+          "name": "上面级 ESC-A",
+          "count": "1 级",
+          "engine": "HM-7B ×1",
+          "thrust": "6.5 吨（真空）",
+          "isp": "446 秒（真空）",
+          "burnTime": "约 945 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "5.4 米",
+        "length": "17 米"
+      },
+      "iterations": [
+        {
+          "year": "1996",
+          "desc": "首飞失败（集群软件故障）"
+        },
+        {
+          "year": "2002",
+          "desc": "ECA 型首飞，运力提升至 10.5 吨"
+        },
+        {
+          "year": "2014",
+          "desc": "发射 ATV-5 货运飞船"
+        },
+        {
+          "year": "2021",
+          "desc": "发射詹姆斯·韦布空间望远镜"
+        },
+        {
+          "year": "2023",
+          "desc": "末次飞行，正式退役"
+        }
+      ]
     },
     {
       "id": "ariane-6",
@@ -1487,7 +1997,60 @@
       "failLaunches": 1,
       "description": "俄罗斯联盟号系列运载火箭，主要用于载人飞船和货运飞船发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/soyuz-2-1a.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Soyuz-2#Soyuz-2.1a"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Soyuz-2#Soyuz-2.1a",
+      "agency": "俄罗斯国家航天集团（Roscosmos）／进步火箭航天中心",
+      "launchSite": "拜科努尔 / 普列谢茨克 / 东方 / 库鲁（法属圭亚那）",
+      "serviceStatus": "现役",
+      "purpose": "俄罗斯主力中型运载火箭，承担联盟号载人飞船、进步号货运飞船发射，以及商业卫星发射任务。",
+      "construction": "二级半构型：芯一级 4 台 RD-107A、芯二级 1 台 RD-108A、三级 1 台 RD-0110，捆绑 4 个各装 1 台 RD-107A 的助推器。可选配 Fregat 上面级。",
+      "stageDetail": [
+        {
+          "name": "助推器",
+          "count": "4 个",
+          "engine": "RD-107A ×1/个",
+          "thrust": "102 吨（海平面）",
+          "isp": "263 秒（海平面）",
+          "burnTime": "约 118 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "RD-108A ×1",
+          "thrust": "102 吨（海平面）",
+          "isp": "257 秒（海平面）",
+          "burnTime": "约 290 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "RD-0110 ×1",
+          "thrust": "30 吨（真空）",
+          "isp": "326 秒（真空）",
+          "burnTime": "约 230 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.11 米",
+        "length": "—（依任务而定）"
+      },
+      "iterations": [
+        {
+          "year": "1966",
+          "desc": "联盟号系列首飞"
+        },
+        {
+          "year": "2004",
+          "desc": "联盟2.1a 首飞"
+        },
+        {
+          "year": "2018",
+          "desc": "联盟-FG 退役后成为载人主力"
+        },
+        {
+          "year": "2020",
+          "desc": "开始从东方发射场执行任务"
+        }
+      ]
     },
     {
       "id": "delta-4-heavy",
@@ -1587,7 +2150,44 @@
       "failLaunches": 1,
       "description": "蓝色起源研制的重型可回收运载火箭，2025 年首飞成功。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/new-glenn.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/New_Glenn"
+      "wikiUrl": "https://en.wikipedia.org/wiki/New_Glenn",
+      "agency": "Blue Origin（蓝色起源）",
+      "launchSite": "卡纳维拉尔角 LC-36（佛罗里达）",
+      "serviceStatus": "在役",
+      "purpose": "面向商业卫星、国家安全载荷和深空任务的重大型可回收运载火箭，是蓝色起源进入轨道发射市场的主力产品。",
+      "construction": "两级构型：一级 7 台 BE-4 液氧甲烷发动机，可垂直回收至海上平台；二级 2 台 BE-3U 氢氧发动机。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "可回收",
+          "engine": "BE-4 ×7",
+          "thrust": "1750 吨（海平面）",
+          "isp": "—",
+          "burnTime": "约 190 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "BE-3U ×2",
+          "thrust": "2×80 吨（真空）",
+          "isp": "445 秒（真空）",
+          "burnTime": "—"
+        }
+      ],
+      "fairing": {
+        "diameter": "7 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2016",
+          "desc": "正式公布新格伦研制计划"
+        },
+        {
+          "year": "2025",
+          "desc": "首飞成功，一级成功回收"
+        }
+      ]
     },
     {
       "id": "sls",
