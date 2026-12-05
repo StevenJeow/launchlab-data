@@ -23,7 +23,7 @@
       "totalLaunches": 104,
       "successLaunches": 103,
       "failLaunches": 1,
-      "description": "The Long March 2D, also known as the Chang Zheng 2D, CZ-2D and LM-2D, is a Chinese orbital carrier rocket. It is a 2-stage carrier rocket mainly used for launching LEO and SSO satellites.",
+      "description": "中国两级液体运载火箭，主要用于发射低轨和太阳同步轨道卫星。可靠性高、发射频次大，是中国现役发射次数最多的火箭之一。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2d.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_(rocket_family)",
       "flag": "🇨🇳"
@@ -48,7 +48,7 @@
       "totalLaunches": 78,
       "successLaunches": 76,
       "failLaunches": 2,
-      "description": "The Long March 3B / E (G2) (CZ-3B / E) is one of the most successful medium-range launchers and the strongest variant of the CZ-3 series.\r\nIt was specially developed for the transport of heavy communications satellites into a geostationary transfer orbit.\r\n\r\nThe additional designation \"E\" stands for a higher payload fairing, stretched boosters and extended fuel tanks at the first stage, over the CZ-3B.",
+      "description": "长征三号乙的增强型，加大整流罩、加长助推器和贮箱，专为发射重型地球同步轨道通信卫星研制，是中国高轨发射的主力火箭。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3b-e.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3B",
       "flag": "🇨🇳"
@@ -73,7 +73,7 @@
       "totalLaunches": 67,
       "successLaunches": 66,
       "failLaunches": 1,
-      "description": "The Long March 2C is a family of expendable launch vehicles made and operated by China. It is a two stage launch vehicle with storable propellants, consisting of Nitrogen Tetroxide and Unsymmetrical Dimethylhydrazine.",
+      "description": "中国两级常温液体运载火箭，采用四氧化二氮/偏二甲肼推进剂，主要用于发射低轨和太阳同步轨道卫星，服役超过四十年。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2c.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
       "flag": "🇨🇳"
@@ -98,7 +98,7 @@
       "totalLaunches": 60,
       "successLaunches": 58,
       "failLaunches": 2,
-      "description": "The Long March 4C, also known as the Chang Zheng 4C, CZ-4C and LM-4C, previously designated Long March 4B-II, is a Chinese orbital carrier rocket. It is launched from the Jiuquan, Taiyuan Satellite Launch Centre and Xichangs, and consists of 3 stages. Long March 4C vehicles have been used to launch the Yaogan-1, Yaogan-3 SAR satellites and the Fengyun-3A polar orbiting meteorological satellite. On December 15, 2009 a Long March 4C was used to launch Yaogan 8.",
+      "description": "中国三级常温液体运载火箭，主要用于发射太阳同步轨道气象、资源、遥感卫星，是长征四号系列中运力最强的型号。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-4c.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_4C",
       "flag": "🇨🇳"
@@ -123,7 +123,7 @@
       "totalLaunches": 59,
       "successLaunches": 58,
       "failLaunches": 1,
-      "description": "The Long March 4B (Chinese: 长征四号乙火箭), also known as the Chang Zheng 4B, CZ-4B and LM-4B is a Chinese orbital carrier rocket. Launched from Launch Complex 1 at the Taiyuan Satellite Launch Center, it is a 3-stage rocket, used mostly to place satellites into low Earth and sun synchronous orbits.",
+      "description": "中国三级常温液体运载火箭，主要承担太阳同步轨道卫星发射任务，曾多次执行气象和遥感卫星发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-4b.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_4B",
       "flag": "🇨🇳"
@@ -148,7 +148,7 @@
       "totalLaunches": 29,
       "successLaunches": 29,
       "failLaunches": 0,
-      "description": "The Long March 6A is a Chinese launch vehicle of the Long March family, which was developed by the China Aerospace Science and Technology Corporation (CASC) and the Shanghai Academy of Spaceflight Technology (SAST). The vehicle is a further development of the Long March 6, with 2 YF-100 engines on the first stage as opposed to 1 on the Long March 6, augmented by 4 solid rocket boosters. The Long March 6A is China's first rocket with solid rocket boosters. The maiden launch of the Long March 6A took place 29 March 2022, successfully reaching orbit. It was also the first launch from the newly built launch complex 9A in Taiyuan.",
+      "description": "中国新一代固液捆绑中型运载火箭，具备多种轨道发射能力，主要用于太阳同步轨道和低轨卫星发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-6a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_6",
       "flag": "🇨🇳"
@@ -173,7 +173,7 @@
       "totalLaunches": 27,
       "successLaunches": 27,
       "failLaunches": 0,
-      "description": "",
+      "description": "中国三级低温液体运载火箭，长征三号系列的基础型号，首次采用氢氧发动机，为后续高轨火箭奠定技术基础。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3A",
       "flag": "🇨🇳"
@@ -198,7 +198,7 @@
       "totalLaunches": 24,
       "successLaunches": 21,
       "failLaunches": 3,
-      "description": "The Long March 3B is a Chinese orbital carrier rocket. Introduced in 1996, it is launched from Launch Area 2 and 3 at the Xichang Satellite Launch Center in Sichuan. A three-stage rocket with four strap-on liquid rocket boosters, it is currently the most powerful member of the Long March rocket family and the heaviest of the Long March 3 rocket family, and is mainly used to place communications satellites into geosynchronous orbits.",
+      "description": "中国三级大型液体运载火箭，主要用于发射地球同步轨道通信卫星，是中国高轨发射的主力型号。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3b.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3B",
       "flag": "🇨🇳"
@@ -223,7 +223,7 @@
       "totalLaunches": 23,
       "successLaunches": 23,
       "failLaunches": 0,
-      "description": "The Long March 2F is a Chinese orbital carrier rocket, part of the Long March 2 rocket family. Designed to launch the crewed Shenzhou spacecraft, the Long March 2F is a human-rated two-stage version of the Long March 2E rocket, which in turn was based on the Long March 2C launch vehicle. It is launched from complex SLS at the Jiuquan Satellite Launch Center.\r\n\r\nThe Long March 2F/G version includes longer boosters for increased lift capability, among other improvements.",
+      "description": "长征二号F的改进型，用于发射神舟八号及后续无人/载人飞船，配备逃逸塔，是中国载人航天工程专用火箭。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2f-g.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2F/G",
       "flag": "🇨🇳"
@@ -248,7 +248,7 @@
       "totalLaunches": 18,
       "successLaunches": 18,
       "failLaunches": 0,
-      "description": "",
+      "description": "中国四级固体运载火箭，具备快速响应和海上发射能力，主要用于发射小型卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-11.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_11",
       "flag": "🇨🇳"
@@ -273,7 +273,7 @@
       "totalLaunches": 18,
       "successLaunches": 16,
       "failLaunches": 2,
-      "description": "",
+      "description": "长征七号的改进型，采用氢氧上面级，主要用于发射地球同步轨道卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-7a.jpg",
       "wikiUrl": "",
       "flag": "🇨🇳"
@@ -298,7 +298,7 @@
       "totalLaunches": 15,
       "successLaunches": 15,
       "failLaunches": 0,
-      "description": "The Long March 3B is a Chinese orbital carrier rocket. Introduced in 1996, it is launched from Launch Area 2 and 3 at the Xichang Satellite Launch Center in Sichuan. A three-stage rocket with four strap-on liquid rocket boosters, it is currently the most powerful member of the Long March rocket family and the heaviest of the Long March 3 rocket family, and is mainly used to place communications satellites into geosynchronous orbits.",
+      "description": "长征三号乙搭配远征一号上面级，可执行一箭多星和高轨直接入轨任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3b-yz-1.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3B",
       "flag": "🇨🇳"
@@ -323,7 +323,7 @@
       "totalLaunches": 15,
       "successLaunches": 15,
       "failLaunches": 0,
-      "description": "",
+      "description": "中国新一代中型液体运载火箭，采用液氧煤油发动机，主要用于发射太阳同步轨道卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-6.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_6",
       "flag": "🇨🇳"
@@ -348,7 +348,7 @@
       "totalLaunches": 14,
       "successLaunches": 14,
       "failLaunches": 0,
-      "description": "",
+      "description": "中国三级液体运载火箭，长征三号系列中运力适中的型号，主要用于发射地球同步轨道卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3c.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3C",
       "flag": "🇨🇳"
@@ -373,7 +373,7 @@
       "totalLaunches": 13,
       "successLaunches": 10,
       "failLaunches": 3,
-      "description": "The Long March 3 is a chinese orbital carrier rocket. They all launched from Launch Area 3 at the Xichang Satellite Launch Center. It is a 3 stage rocket used to put communication satellites into geosynchronous trasfer orbits.",
+      "description": "中国第一型采用低温氢氧发动机的运载火箭，1984年首飞，主要用于发射地球同步轨道通信卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3",
       "flag": "🇨🇳"
@@ -398,7 +398,7 @@
       "totalLaunches": 13,
       "successLaunches": 13,
       "failLaunches": 0,
-      "description": "The Long March 8A is an orbital launch vehicle developed by the China Academy of Launch Vehicle Technology based on the Long March 8. It has an increased capability of up to 7 tonnes to a 700 km altitude sun-synchronous orbit. It implements a larger 3.35 meters diameter liquid hydrogen/liquid oxygen 2nd stage, coupled with 2 upgraded version of the YF-75D engines used on the Long March 5 (known as the YF-75H) with increased thrust to 10 tonnes each through measures such as increased turbopump speeds. \r\n\r\nThe Long March 8A can also use a larger 5.2 meters diameter payload fairing.",
+      "description": "长征八号的改进型，采用更大直径整流罩和增强型二级，面向高密度商业发射需求。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-8a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_8#CZ-8A_variant",
       "flag": "🇨🇳"
@@ -423,7 +423,7 @@
       "totalLaunches": 10,
       "successLaunches": 10,
       "failLaunches": 0,
-      "description": "The Long March 12 carrier rocket is a Chinese medium-lift launch vehicle currently under development by the Shanghai Academy of Spaceflight Technology, using kerosene and liquid oxygen as propellant. It will be capable of placing at least 10 tonnes of payload in low Earth orbit and at least 6 tonnes in a 700 km Sun-synchronous orbit.",
+      "description": "中国新一代中型液体运载火箭，采用液氧煤油发动机，具备无依托发射能力。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-12.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_12",
       "flag": "🇨🇳"
@@ -448,7 +448,7 @@
       "totalLaunches": 10,
       "successLaunches": 9,
       "failLaunches": 1,
-      "description": "The Long March 2C is a family of expendable launch vehicles made and operated by China. It is a two stage launch vehicle with storable propellants, consisting of Nitrogen Tetroxide and Unsymmetrical Dimethylhydrazine.",
+      "description": "长征二号丙搭配远征一号S上面级，可执行一箭多星和轨道部署任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2c-yz-1s.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
       "flag": "🇨🇳"
@@ -473,7 +473,7 @@
       "totalLaunches": 10,
       "successLaunches": 10,
       "failLaunches": 0,
-      "description": "The Long March 7 is a Chinese liquid-fuelled launch vehicle of the Long March family, developed by the China Aerospace Science and Technology Corporation (CAST). It made its inaugural flight on 25 June 2016 and is used to launch Tianzhou resupply spacecraft to the Chinese Space Station.",
+      "description": "中国新一代中型液体运载火箭，采用液氧煤油发动机，主要用于发射货运飞船和低轨卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-7.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_7",
       "flag": "🇨🇳"
@@ -498,7 +498,7 @@
       "totalLaunches": 9,
       "successLaunches": 9,
       "failLaunches": 0,
-      "description": "Long March 5 is a Chinese heavy lift launch system developed by China Academy of Launch Vehicle Technology (CALT). CZ-5 is the first Chinese vehicle designed from the ground up to focus on non-hypergolic liquid rocket propellants. Currently, two CZ-5 vehicle configurations are planned, with maximum payload capacities of ~25,000 kilograms (55,000 lb) to LEO and ~14,000 kilograms (31,000 lb) to GTO. The Long March 5 roughly matches the capabilities of American EELV heavy-class vehicles such as the Delta IV Heavy.",
+      "description": "中国现役运力最大的运载火箭，采用液氢液氧和液氧煤油发动机，承担探月、探火等深空探测任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-5.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_5",
       "flag": "🇨🇳"
@@ -523,7 +523,7 @@
       "totalLaunches": 7,
       "successLaunches": 7,
       "failLaunches": 0,
-      "description": "The Long March 2C is a family of expendable launch vehicles made and operated by China. It is a two stage launch vehicle with storable propellants, consisting of Nitrogen Tetroxide and Unsymmetrical Dimethylhydrazine.\r\n\r\nThe 2C/SD variant has an additional \"Smart Dispenser\" upper stage for multiple payloads.",
+      "description": "长征二号丙搭配固体上面级，用于执行特定轨道的一箭多星发射任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2c-sd.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
       "flag": "🇨🇳"
@@ -548,7 +548,7 @@
       "totalLaunches": 7,
       "successLaunches": 5,
       "failLaunches": 2,
-      "description": "The Long March 2E is a斯expendable launch vehicle made and operated by China. It is a two stage launch vehicle with storable propellants, consisting of Nitrogen Tetroxide and Unsymmetrical Dimethylhydrazine, augmented by 4 liquid fuel boosters using the same fuel.",
+      "description": "中国为发射澳星研制的大型捆绑火箭，采用四个液体助推器，是中国首次进入国际商业发射市场的火箭。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2e.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2",
       "flag": "🇨🇳"
@@ -573,7 +573,7 @@
       "totalLaunches": 7,
       "successLaunches": 7,
       "failLaunches": 0,
-      "description": "The Long March 2F is a Chinese orbital carrier rocket, part of the Long March 2 rocket family. Designed to launch the crewed Shenzhou spacecraft, the Long March 2F is a human-rated two-stage version of the Long March 2E rocket, which in turn was based on the Long March 2C launch vehicle. It is launched from complex SLS at the Jiuquan Satellite Launch Center.",
+      "description": "中国载人航天工程专用运载火箭，配备逃逸塔，用于发射神舟系列载人飞船。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2f.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2F",
       "flag": "🇨🇳"
@@ -598,7 +598,7 @@
       "totalLaunches": 6,
       "successLaunches": 6,
       "failLaunches": 0,
-      "description": "Long March 8 (Chinese: 长征八号运载火箭) is an orbital launch vehicle developed by the China Academy of Launch Vehicle Technology to launch up to 5000 kg to a 700 km altitude Sun-synchronous orbit (SSO). The rocket is based on the Long March 7 with its first stage and 2 out of its 4 boosters, along with the existing liquid hydrogen burning 3rd stage of the Long March 3A/3B/3C and 7A as its 2nd stage.\r\n\r\nA \"Core Only\" version omitting the boosters is also available.",
+      "description": "中国新一代中型运载火箭，面向商业发射市场，主要用于太阳同步轨道和低轨卫星发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-8.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_8",
       "flag": "🇨🇳"
@@ -623,7 +623,7 @@
       "totalLaunches": 4,
       "successLaunches": 3,
       "failLaunches": 1,
-      "description": "The Long March 2 is a rocket family of expendable launch vehicles operated by China",
+      "description": "中国早期两级液体运载火箭，在长征二号基础上改进，主要用于返回式卫星发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2",
       "flag": "🇨🇳"
@@ -648,7 +648,7 @@
       "totalLaunches": 4,
       "successLaunches": 4,
       "failLaunches": 0,
-      "description": "The Long March 2D, also known as the Chang Zheng 2D, CZ-2D and LM-2D, is a Chinese orbital carrier rocket. It is a 2-stage carrier rocket mainly used for launching LEO and SSO satellites.\r\n\r\nThe YZ-3 variant includes a YZ-3 upper stage able to push satellites into higher orbits.",
+      "description": "长征二号丁搭配远征三号上面级，具备多星多轨道部署能力。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2d-yz-3.jpg",
       "wikiUrl": "",
       "flag": "🇨🇳"
@@ -673,7 +673,7 @@
       "totalLaunches": 4,
       "successLaunches": 4,
       "failLaunches": 0,
-      "description": "The configuration of the CZ-5B variant consists of the Long March 5 core stage with its four strapped-on liquid-fueled boosters, but the usual second stage will be absent; in place of the second stage would be heavier low earth orbit payloads.",
+      "description": "长征五号的无二级版本，专为发射近地轨道大型航天器研制，主要用于空间站舱段发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-5b.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_5",
       "flag": "🇨🇳"
@@ -698,7 +698,7 @@
       "totalLaunches": 3,
       "successLaunches": 3,
       "failLaunches": 0,
-      "description": "The Long March 2C is a family of expendable launch vehicles made and operated by China. It is a two stage launch vehicle with storable propellants, consisting of Nitrogen Tetroxide and Unsymmetrical Dimethylhydrazine.",
+      "description": "长征二号丙搭配 SMA 上面级，用于执行特定轨道发射任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2c-sma.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
       "flag": "🇨🇳"
@@ -723,7 +723,7 @@
       "totalLaunches": 3,
       "successLaunches": 3,
       "failLaunches": 0,
-      "description": "",
+      "description": "长征三号丙的增强型，提升了运载能力，用于发射更重的地球同步轨道卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3c-e.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3C",
       "flag": "🇨🇳"
@@ -748,7 +748,7 @@
       "totalLaunches": 3,
       "successLaunches": 3,
       "failLaunches": 0,
-      "description": "",
+      "description": "长征三号丙搭配远征一号上面级，可执行高轨直接入轨任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3c-yz-1.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3C",
       "flag": "🇨🇳"
@@ -773,7 +773,7 @@
       "totalLaunches": 3,
       "successLaunches": 3,
       "failLaunches": 0,
-      "description": "",
+      "description": "长征五号B搭配远征二号上面级，具备大型航天器直接入轨能力。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-5b-yz-2.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_5",
       "flag": "🇨🇳"
@@ -798,7 +798,7 @@
       "totalLaunches": 3,
       "successLaunches": 3,
       "failLaunches": 0,
-      "description": "The Long March 6C is a Chinese launch vehicle of the Long March family, which was developed by the China Aerospace Science and Technology Corporation (CASC) and the Shanghai Academy of Spaceflight Technology (SAST). The vehicle is a further development of the Long March 6A, with its solid rocket boosters deleted, with 2 YF-100 engines on the first stage and 1 YF-115 engine on the second stage.",
+      "description": "长征六号系列的新型号，采用更大直径整流罩，提升单星发射能力。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-6c.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_6C",
       "flag": "🇨🇳"
@@ -823,7 +823,7 @@
       "totalLaunches": 2,
       "successLaunches": 2,
       "failLaunches": 0,
-      "description": "",
+      "description": "中国第一型运载火箭，1970年成功发射东方红一号卫星，开启中国航天时代。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-1.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_1",
       "flag": "🇨🇳"
@@ -848,7 +848,7 @@
       "totalLaunches": 2,
       "successLaunches": 2,
       "failLaunches": 0,
-      "description": "The Long March 2C is a family of expendable launch vehicles made and operated by China. It is a two stage launch vehicle with storable propellants, consisting of Nitrogen Tetroxide and Unsymmetrical Dimethylhydrazine.",
+      "description": "长征二号丙搭配 SM 上面级，用于执行特定轨道发射任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2c-sm.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
       "flag": "🇨🇳"
@@ -873,7 +873,7 @@
       "totalLaunches": 2,
       "successLaunches": 2,
       "failLaunches": 0,
-      "description": "The Long March 4A was a chinese orbital carrier rocket. Its three stages were only used twice, both successfully.",
+      "description": "中国第一型采用常规推进剂的三级火箭，是长征四号系列的基础型号。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-4a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_(rocket_family)",
       "flag": "🇨🇳"
@@ -898,7 +898,7 @@
       "totalLaunches": 2,
       "successLaunches": 1,
       "failLaunches": 1,
-      "description": "",
+      "description": "长征五号搭配远征二号上面级，可执行高轨直接入轨和一箭多星任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-5-yz-2.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_5",
       "flag": "🇨🇳"
@@ -923,7 +923,7 @@
       "totalLaunches": 1,
       "successLaunches": 1,
       "failLaunches": 0,
-      "description": "The Long March 10B is a reusable launch vehicle based on the 1st stage of the Long March 10A, in turn derived from a single 1st stage core of the Long March 10, with 7 YF-100 series kerosene/liquid oxygen staged-combustion cycle engines on the 1st stage. Like the Long March 10A, the 10B’s 1st stage is designed to be recovered downrange by a recovery barge equipped with an arrestor net and support frame, with the 1st stage landing on the net’s cables using its grid fins.\r\n\r\nThe 2nd stage, however, uses a single YF-219 gas generator cycle methane/liquid oxygen engine with 140 tonnes of thrust.\r\n\r\nThe Long March 10B became China's first orbital launch vehicle with its first stage booster being recovered, during its first launch on 10 July 2026.",
+      "description": "长征十号系列构型之一，面向近地轨道重型发射任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-10b.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_10B",
       "flag": "🇨🇳"
@@ -948,7 +948,7 @@
       "totalLaunches": 1,
       "successLaunches": 1,
       "failLaunches": 0,
-      "description": "Long March 12A/Changzheng 12A (LM-12A/CZ-12A) is a reusable orbital launch vehicle developed by the Shanghai Academy of Spaceflight Technology (SAST) of the state-owned China Aerospace Science and Technology Corporation (CASC). The rocket is based on the Long March 12, but extensively re-designed for first stage re-usability, and use of gas generator cycle methane/liquid oxygen powered rocket engines in both stages.\r\n\r\nThe first stage uses 7 Longyun-70 engines designed and manufactured by the private company Jiuzhou Yunjian (JZYJ), while the second stage uses 1 YF-209V engine from CASC's Academy of Aerospace Liquid Propulsion Technology (AALPT).\r\n\r\nOn launch missions where the first stage is recovered, it will land on a down-range landing pad located in Minqin County, Gansu Province.",
+      "description": "长征十二号的改进型，提升运载能力。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-12a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_12A",
       "flag": "🇨🇳"
@@ -973,7 +973,7 @@
       "totalLaunches": 1,
       "successLaunches": 1,
       "failLaunches": 0,
-      "description": "Long March 12B/Changzheng 12B (LM-12B/CZ-12B) is a reusable orbital launch vehicle developed by the China Aerospace Science and Technology Commercial Launch Vehicle Group (CACL), a subsidiary company of the state-owned China Aerospace Science and Technology Corporation (CASC). The rocket is based on the Long March 12, but extensively re-designed for first stage re-usability, and use of gas generator cycle kerosene/liquid oxygen powered rocket engines in both stages.\r\n\r\nThe first stage uses 9 YF-102R engines and the second stage uses 1 YF-102V engine, both from CASC's Academy of Aerospace Liquid Propulsion Technology (AALPT).\r\n\r\nOn launch missions where the first stage is recovered, it will land on a down-range landing pad located in Minqin County, Gansu Province.",
+      "description": "长征十二号系列构型之一。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-12b.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_12B",
       "flag": "🇨🇳"
@@ -998,7 +998,7 @@
       "totalLaunches": 1,
       "successLaunches": 1,
       "failLaunches": 0,
-      "description": "",
+      "description": "长征七号搭配远征一号甲上面级，用于执行高轨发射任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-7-yz-1a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_7",
       "flag": "🇨🇳"
@@ -1023,7 +1023,7 @@
       "totalLaunches": 1,
       "successLaunches": 1,
       "failLaunches": 0,
-      "description": "Long March 8 (Chinese: 长征八号运载火箭) is an orbital launch vehicle developed by the China Academy of Launch Vehicle Technology to launch up to 5000 kg to a 700 km altitude Sun-synchronous orbit (SSO). \r\n\r\nThe \"Core Only\" is based on the Long March 7 with its first stage, along with the existing liquid hydrogen burning 3rd stage of the Long March 3A/3B/3C and 7A as its 2nd stage. This version can lift 3000 kg to a 700 km altitude SSO.",
+      "description": "长征八号仅芯级构型，用于执行小型载荷发射任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-8-(core-only).jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_8",
       "flag": "🇨🇳"
@@ -1048,7 +1048,7 @@
       "totalLaunches": 0,
       "successLaunches": 0,
       "failLaunches": 0,
-      "description": "",
+      "description": "长征系列运载火箭，具体型号未知。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-(unknown-variant).jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_(rocket_family)",
       "flag": "🇨🇳"
@@ -1073,7 +1073,7 @@
       "totalLaunches": 0,
       "successLaunches": 0,
       "failLaunches": 0,
-      "description": "The Long March 10 is a human-rated super heavy launch vehicle designed to launch China's Mengzhou crewed lunar spacecraft and its future Lanyue crewed lunar lander, as part of its crew lunar landing exploration missions project.",
+      "description": "中国为载人登月研制的新一代重型运载火箭，采用三个五米芯级并联构型。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-10.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_10",
       "flag": "🇨🇳"
@@ -1098,7 +1098,7 @@
       "totalLaunches": 0,
       "successLaunches": 0,
       "failLaunches": 0,
-      "description": "The Long March 10A is a human-rated launch vehicle designed to replace the current Long March 2F, along with the Low Earth Orbit version of China's Mengzhou crewed spacecraft, as their new Low Earth Orbit crew missions launcher. \r\n\r\nIt is based on a single 1st stage core of the Long March 10, with 7 YF-100 series kerosene/liquid oxygen staged-combustion cycle engines on the 1st stage and 1 on the 2nd stage. The 1st stage is designed to be recovered downrange by a recovery barge equipped with an arrestor net and support frame, with the 1st stage landing on the net’s cables using its grid fins.",
+      "description": "长征十号系列的单芯级构型，用于发射近地轨道大型载荷。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-10a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_10A",
       "flag": "🇨🇳"
