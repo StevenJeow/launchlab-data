@@ -71,6 +71,11 @@
   .kv-v.empty { color: #c0c4cc; }
   .sec-title { font-size: 13px; color: #8a8f99; margin: 18px 0 8px; }
   .desc-full { font-size: 13.5px; line-height: 1.7; color: #333; }
+  .stages { }
+  .stage { background: #fafbfc; border-radius: 9px; padding: 4px 12px; margin-bottom: 8px; }
+  .stage-name { font-size: 13px; font-weight: 600; padding: 8px 0 2px; color: #1a1a1a; }
+  .stage .kv { border-top: none; }
+  .stage .kv-row { padding: 7px 0; font-size: 12.5px; }
   .feat-list { }
   .feat { font-size: 13px; line-height: 1.9; color: #333; padding-left: 2px; }
   .tl { position: relative; padding-left: 16px; border-left: 2px solid #e8eaef; margin-left: 4px; }
@@ -88,7 +93,7 @@
 </head>
 <body>
 <div class="head">
-  <h1>LaunchLab 数据审核 <span style="font-size:11px;color:#b0b5bd;font-weight:400">v3</span></h1>
+  <h1>LaunchLab 数据审核 <span style="font-size:11px;color:#b0b5bd;font-weight:400">v4</span></h1>
   <p id="sub">加载中…</p>
 </div>
 <div class="filters" id="filters"></div>
@@ -204,6 +209,39 @@ function openDetail(r) {
             <div class="tl-date">${t.date}</div>
             <div class="tl-text">${t.event}</div>
           </div>`).join('')}</div>` : ''}
+      ${(r.agency || r.launchSite || r.serviceStatus) ? `
+        <div class="sec-title">基本信息</div>
+        <div class="kv">
+          ${r.agency ? `<div class="kv-row"><div class="kv-k">研发机构</div><div class="kv-v">${r.agency}</div></div>` : ''}
+          ${r.launchSite ? `<div class="kv-row"><div class="kv-k">发射场</div><div class="kv-v">${r.launchSite}</div></div>` : ''}
+          ${r.serviceStatus ? `<div class="kv-row"><div class="kv-k">服役状态</div><div class="kv-v">${r.serviceStatus}</div></div>` : ''}
+        </div>` : ''}
+      ${r.purpose ? `<div class="sec-title">研制目的</div><div class="desc-full">${r.purpose}</div>` : ''}
+      ${r.construction ? `<div class="sec-title">基本构造</div><div class="desc-full">${r.construction}</div>` : ''}
+      ${(r.stageDetail && r.stageDetail.length) ? `
+        <div class="sec-title">分系统参数</div>
+        <div class="stages">${r.stageDetail.map(st => `
+          <div class="stage">
+            <div class="stage-name">${st.name}${st.count ? ' · ' + st.count : ''}</div>
+            <div class="kv">
+              ${st.engine ? `<div class="kv-row"><div class="kv-k">发动机</div><div class="kv-v">${st.engine}</div></div>` : ''}
+              ${st.thrust && st.thrust !== '—' ? `<div class="kv-row"><div class="kv-k">推力</div><div class="kv-v">${st.thrust}</div></div>` : ''}
+              ${st.isp && st.isp !== '—' ? `<div class="kv-row"><div class="kv-k">比冲</div><div class="kv-v">${st.isp}</div></div>` : ''}
+              ${st.burnTime ? `<div class="kv-row"><div class="kv-k">工作时间</div><div class="kv-v">${st.burnTime}</div></div>` : ''}
+            </div>
+          </div>`).join('')}
+        </div>` : ''}
+      ${r.fairing ? `
+        <div class="sec-title">整流罩</div>
+        <div class="kv">
+          ${r.fairing.diameter ? `<div class="kv-row"><div class="kv-k">直径</div><div class="kv-v">${r.fairing.diameter}</div></div>` : ''}
+          ${r.fairing.length ? `<div class="kv-row"><div class="kv-k">长度</div><div class="kv-v">${r.fairing.length}</div></div>` : ''}
+        </div>` : ''}
+      ${(r.iterations && r.iterations.length) ? `
+        <div class="sec-title">方案迭代</div>
+        <div class="kv">
+          ${r.iterations.map(it => `<div class="kv-row"><div class="kv-k">${it.year}</div><div class="kv-v">${it.desc}</div></div>`).join('')}
+        </div>` : ''}
       <div class="sec-title">全部字段</div>
       <div class="kv">
         ${rows.map(([k, val]) => `
