@@ -33,7 +33,8 @@
         "发射成功率极高，被誉为「金牌火箭」",
         "两级常规推进剂构型，成本低",
         "中国发射频次最高的型号之一",
-        "可配 YZ-3 上面级执行多星部署"
+        "可配 YZ-3 上面级执行多星部署",
+        "可选配 YZ-3 上面级执行多星部署"
       ],
       "timeline": [
         {
@@ -96,31 +97,6 @@
       ]
     },
     {
-      "id": "long-march-3b-e",
-      "name": "长征三号乙/增强型",
-      "nameEn": "Long March 3B/E",
-      "family": "Long March",
-      "variant": "B/E",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": 56.3,
-      "diameter": 3.35,
-      "launchMass": 456,
-      "leo": 12000,
-      "gto": 5500,
-      "stages": 3,
-      "maidenFlight": "2007-05-13",
-      "launchCost": "70000000",
-      "totalLaunches": 78,
-      "successLaunches": 76,
-      "failLaunches": 2,
-      "description": "长征三号乙的增强型，加大整流罩、加长助推器和贮箱，专为发射重型地球同步轨道通信卫星研制，是中国高轨发射的主力火箭。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3b-e.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3B",
-      "flag": "🇨🇳"
-    },
-    {
       "id": "long-march-2c",
       "name": "长征二号丙",
       "nameEn": "Long March 2C",
@@ -150,7 +126,8 @@
         "服役超 40 年，中国现役最老型号之一",
         "可靠性高，任务适应性强",
         "可配多种上面级",
-        "曾承担铱星商业发射"
+        "曾承担铱星商业发射",
+        "可选配 SM/SMA/SD/YZ-1S 多种上面级"
       ],
       "timeline": [
         {
@@ -699,7 +676,8 @@
         "中国高轨发射主力，GTO 运力 5.5 吨",
         "三级构型 + 4 助推器",
         "北斗导航卫星主力运载工具",
-        "嫦娥探月工程主力火箭"
+        "嫦娥探月工程主力火箭",
+        "可选配 YZ-1 上面级执行多星直接入轨"
       ],
       "timeline": [
         {
@@ -1025,31 +1003,6 @@
       ]
     },
     {
-      "id": "long-march-3b-yz-1",
-      "name": "长征三号乙/YZ-1",
-      "nameEn": "Long March 3B/YZ-1",
-      "family": "Long March",
-      "variant": "B/YZ-1",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": 54.8,
-      "diameter": 3.35,
-      "launchMass": 425,
-      "leo": 11500,
-      "gto": 5100,
-      "stages": 3,
-      "maidenFlight": "1996-02-14",
-      "launchCost": "70000000",
-      "totalLaunches": 15,
-      "successLaunches": 15,
-      "failLaunches": 0,
-      "description": "长征三号乙搭配远征一号上面级，可执行一箭多星和高轨直接入轨任务。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3b-yz-1.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3B",
-      "flag": "🇨🇳"
-    },
-    {
       "id": "long-march-6",
       "name": "长征六号",
       "nameEn": "Long March 6",
@@ -1175,7 +1128,8 @@
         "捆绑 2 个助推器，GTO 运力 3.8 吨",
         "填补长三甲与长三乙运力空档",
         "北斗导航卫星主力运载工具",
-        "嫦娥二号发射用火箭"
+        "嫦娥二号发射用火箭",
+        "可选配 YZ-1 上面级"
       ],
       "timeline": [
         {
@@ -1272,7 +1226,82 @@
       "description": "中国第一型采用低温氢氧发动机的运载火箭，1984年首飞，主要用于发射地球同步轨道通信卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征三号是中国第一型具备地球同步转移轨道发射能力的三级运载火箭，第三级采用液氢液氧发动机。全箭长 43.25 米，起飞质量 202 吨，GTO 运力 1.5 吨。1984 年首飞，1990 年成功发射亚洲一号通信卫星。",
+      "development": "1970 年代末立项，1984 年 4 月 8 日首飞（部分成功，卫星未进入同步轨道），同年 4 月 8 日第二次发射成功。1990 年 4 月 7 日用长三发射亚洲一号通信卫星，是中国首次承揽国际商业发射。2000 年退役。",
+      "features": [
+        "中国首型 GTO 发射能力火箭",
+        "首次使用液氢液氧第三级",
+        "首次承揽国际商业发射",
+        "2000 年退役"
+      ],
+      "timeline": [
+        {
+          "date": "1984-04-08",
+          "event": "首飞（部分成功）"
+        },
+        {
+          "date": "1984-04-08",
+          "event": "第二次发射成功"
+        },
+        {
+          "date": "1990-04-07",
+          "event": "发射亚洲一号，首次国际商业发射"
+        },
+        {
+          "date": "2000",
+          "desc": "退役"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "西昌卫星发射中心（四川）",
+      "serviceStatus": "退役",
+      "purpose": "发射地球同步轨道通信卫星，使中国具备 GTO 发射能力。",
+      "construction": "三级构型：一级 4 台 YF-21、二级 1 台 YF-24、三级 1 台 YF-73 氢氧发动机。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "1 级",
+          "engine": "YF-21 ×4",
+          "thrust": "280 吨（海平面）",
+          "isp": "255 秒（海平面）",
+          "burnTime": "约 145 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "YF-24 ×1",
+          "thrust": "75 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 185 秒"
+        },
+        {
+          "name": "三级",
+          "count": "1 级",
+          "engine": "YF-73 ×1",
+          "thrust": "4.5 吨（真空）",
+          "isp": "425 秒（真空）",
+          "burnTime": "可二次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "2.6 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "1984",
+          "desc": "首飞"
+        },
+        {
+          "year": "1990",
+          "desc": "发射亚洲一号"
+        },
+        {
+          "year": "2000",
+          "desc": "退役"
+        }
+      ]
     },
     {
       "id": "long-march-8a",
@@ -1443,31 +1472,6 @@
       ]
     },
     {
-      "id": "long-march-2c-yz-1s",
-      "name": "长征二号丙/YZ-1S",
-      "nameEn": "Long March 2C/YZ-1S",
-      "family": "Long March",
-      "variant": "C/YZ-1S",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": 42.0,
-      "diameter": 3.35,
-      "launchMass": 233,
-      "leo": 3850,
-      "gto": 1250,
-      "stages": 3,
-      "maidenFlight": "2018-10-09",
-      "launchCost": null,
-      "totalLaunches": 10,
-      "successLaunches": 9,
-      "failLaunches": 1,
-      "description": "长征二号丙搭配远征一号S上面级，可执行一箭多星和轨道部署任务。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2c-yz-1s.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
-      "flag": "🇨🇳"
-    },
-    {
       "id": "long-march-7",
       "name": "长征七号",
       "nameEn": "Long March 7",
@@ -1558,7 +1562,8 @@
         "全液氧煤油无毒无污染推进剂",
         "近地轨道运力 13.5 吨",
         "空间站货运飞船专用火箭",
-        "具备载人潜力（长七改）"
+        "具备载人潜力（长七改）",
+        "可选配 YZ-1A 上面级执行一箭多星"
       ],
       "timeline": [
         {
@@ -1609,7 +1614,8 @@
         "芯级直径 5 米，中国现役最粗箭体",
         "采用液氢液氧 + 液氧煤油无毒推进剂",
         "起飞推力超 1000 吨",
-        "支持一箭多星与深空直接转移轨道"
+        "支持一箭多星与深空直接转移轨道",
+        "可选配 YZ-2 上面级执行深空与多星任务"
       ],
       "timeline": [
         {
@@ -1698,31 +1704,6 @@
           "desc": "长五B 首飞，专用于近地轨道大型舱段"
         }
       ]
-    },
-    {
-      "id": "long-march-2c-sd",
-      "name": "长征二号丙/SD",
-      "nameEn": "Long March 2C/SD",
-      "family": "Long March",
-      "variant": "C/SD",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "退役/未知",
-      "height": 42.0,
-      "diameter": 3.35,
-      "launchMass": 192,
-      "leo": 3850,
-      "gto": null,
-      "stages": 3,
-      "maidenFlight": "1997-09-01",
-      "launchCost": null,
-      "totalLaunches": 7,
-      "successLaunches": 7,
-      "failLaunches": 0,
-      "description": "长征二号丙搭配固体上面级，用于执行特定轨道的一箭多星发射任务。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2c-sd.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
-      "flag": "🇨🇳"
     },
     {
       "id": "long-march-2e",
@@ -2059,32 +2040,70 @@
       "description": "中国早期两级液体运载火箭，在长征二号基础上改进，主要用于返回式卫星发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2",
-      "flag": "🇨🇳"
-    },
-    {
-      "id": "long-march-2d-yz-3",
-      "name": "长征二号丁/YZ-3",
-      "nameEn": "Long March 2D/YZ-3",
-      "family": "Long March",
-      "variant": "D/YZ-3",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": null,
-      "diameter": null,
-      "launchMass": null,
-      "leo": null,
-      "gto": null,
-      "stages": null,
-      "maidenFlight": "2018-12-29",
-      "launchCost": null,
-      "totalLaunches": 4,
-      "successLaunches": 4,
-      "failLaunches": 0,
-      "description": "长征二号丁搭配远征三号上面级，具备多星多轨道部署能力。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2d-yz-3.jpg",
-      "wikiUrl": "",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征二号甲是长征二号加长改进型，两级常规液体运载火箭。全箭长 32.6 米，起飞质量 190 吨，近地轨道运力 2.0 吨。主要用于发射返回式遥感卫星。",
+      "development": "在长征二号基础上加长箭体、增大推力研制。1974 年 11 月 5 日首次发射失败（控制电路故障），1975 年 11 月 26 日发射成功，将中国第一颗返回式遥感卫星送入轨道。此后多次执行返回式卫星发射任务，1980 年代退役。",
+      "features": [
+        "两级常规液体构型",
+        "发射中国首颗返回式卫星",
+        "1974 年首飞失败后改进成功",
+        "1980 年代退役"
+      ],
+      "timeline": [
+        {
+          "date": "1974-11-05",
+          "event": "首次发射失败"
+        },
+        {
+          "date": "1975-11-26",
+          "event": "发射成功，中国首颗返回式卫星入轨"
+        },
+        {
+          "date": "1978",
+          "desc": "持续执行返回式卫星任务"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "酒泉卫星发射中心（甘肃）",
+      "serviceStatus": "退役",
+      "purpose": "发射返回式遥感卫星，验证卫星返回技术。",
+      "construction": "两级构型：一级 4 台 YF-20、二级 1 台 YF-21。使用常规推进剂。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "1 级",
+          "engine": "YF-20 ×4",
+          "thrust": "280 吨（海平面）",
+          "isp": "255 秒（海平面）",
+          "burnTime": "约 130 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "YF-21 ×1",
+          "thrust": "75 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 190 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "3.35 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "1974",
+          "desc": "首飞失败"
+        },
+        {
+          "year": "1975",
+          "desc": "发射成功"
+        },
+        {
+          "year": "1980",
+          "desc": "逐步退役"
+        }
+      ]
     },
     {
       "id": "long-march-5b",
@@ -2161,7 +2180,8 @@
         "中国近地轨道运力最大的火箭（>22 吨）",
         "5.2 米直径、20.5 米长超大整流罩",
         "一级半构型，无二级",
-        "空间站舱段专用发射工具"
+        "空间站舱段专用发射工具",
+        "可选配 YZ-2 上面级执行一箭多星直接入轨"
       ],
       "timeline": [
         {
@@ -2187,106 +2207,6 @@
       ]
     },
     {
-      "id": "long-march-2c-sma",
-      "name": "长征二号丙/SMA",
-      "nameEn": "Long March 2C/SMA",
-      "family": "Long March",
-      "variant": "C/SMA",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "退役/未知",
-      "height": null,
-      "diameter": null,
-      "launchMass": null,
-      "leo": null,
-      "gto": null,
-      "stages": null,
-      "maidenFlight": "2008-09-06",
-      "launchCost": null,
-      "totalLaunches": 3,
-      "successLaunches": 3,
-      "failLaunches": 0,
-      "description": "长征二号丙搭配 SMA 上面级，用于执行特定轨道发射任务。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2c-sma.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
-      "flag": "🇨🇳"
-    },
-    {
-      "id": "long-march-3c-e",
-      "name": "长征三号丙/增强型",
-      "nameEn": "Long March 3C/E",
-      "family": "Long March",
-      "variant": "C/E",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": 55.64,
-      "diameter": 3.35,
-      "launchMass": 344,
-      "leo": 8000,
-      "gto": 3900,
-      "stages": 3,
-      "maidenFlight": "2014-10-23",
-      "launchCost": null,
-      "totalLaunches": 3,
-      "successLaunches": 3,
-      "failLaunches": 0,
-      "description": "长征三号丙的增强型，提升了运载能力，用于发射更重的地球同步轨道卫星。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3c-e.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3C",
-      "flag": "🇨🇳"
-    },
-    {
-      "id": "long-march-3c-yz-1",
-      "name": "长征三号丙/YZ-1",
-      "nameEn": "Long March 3C/YZ-1",
-      "family": "Long March",
-      "variant": "C/YZ-1",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": 54.8,
-      "diameter": 3.35,
-      "launchMass": 345,
-      "leo": 0,
-      "gto": 4800,
-      "stages": 3,
-      "maidenFlight": "2015-03-30",
-      "launchCost": null,
-      "totalLaunches": 3,
-      "successLaunches": 3,
-      "failLaunches": 0,
-      "description": "长征三号丙搭配远征一号上面级，可执行高轨直接入轨任务。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3c-yz-1.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3C",
-      "flag": "🇨🇳"
-    },
-    {
-      "id": "long-march-5b-yz-2",
-      "name": "长征五号B/YZ-2",
-      "nameEn": "Long March 5B/YZ-2",
-      "family": "Long March",
-      "variant": "B/YZ-2",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": 53.66,
-      "diameter": 5.0,
-      "launchMass": 837,
-      "leo": null,
-      "gto": null,
-      "stages": 2,
-      "maidenFlight": "2024-12-16",
-      "launchCost": null,
-      "totalLaunches": 3,
-      "successLaunches": 3,
-      "failLaunches": 0,
-      "description": "长征五号B搭配远征二号上面级，具备大型航天器直接入轨能力。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-5b-yz-2.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_5",
-      "flag": "🇨🇳"
-    },
-    {
       "id": "long-march-6c",
       "name": "长征六号丙",
       "nameEn": "Long March 6C",
@@ -2309,7 +2229,54 @@
       "description": "长征六号系列的新型号，采用更大直径整流罩，提升单星发射能力。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-6c.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_6C",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征六号丙是长征六号系列的改进型，两级构型，采用 3.8 米直径箭体。近地轨道运力 5 吨，太阳同步轨道运力 3 吨。2024 年 8 月 6 日首飞成功。",
+      "development": "在长征六号甲基础上简化设计，去掉固体助推器，形成纯液体两级构型。2024 年 8 月 6 日在太原首飞成功，一箭双星。主要面向商业卫星发射市场。",
+      "features": [
+        "纯液体两级构型",
+        "3.8 米直径箭体",
+        "LEO 运力 5 吨",
+        "2024 年首飞"
+      ],
+      "timeline": [
+        {
+          "date": "2024-08-06",
+          "event": "太原首飞成功"
+        }
+      ],
+      "agency": "上海航天技术研究院（航天科技集团八院）",
+      "launchSite": "太原卫星发射中心（山西）",
+      "serviceStatus": "在役",
+      "purpose": "面向商业卫星发射市场，提供中型运力、低成本发射服务。",
+      "construction": "两级构型：一级 2 台 YF-100、二级 1 台 YF-115。采用 3.8 米直径箭体，无助推器。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "1 级",
+          "engine": "YF-100 ×2",
+          "thrust": "2×120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 175 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "YF-115 ×1",
+          "thrust": "18 吨（真空）",
+          "isp": "343 秒（真空）",
+          "burnTime": "约 400 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.2 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2024",
+          "desc": "首飞成功"
+        }
+      ]
     },
     {
       "id": "long-march-1",
@@ -2408,31 +2375,6 @@
       ]
     },
     {
-      "id": "long-march-2c-sm",
-      "name": "长征二号丙/SM",
-      "nameEn": "Long March 2C/SM",
-      "family": "Long March",
-      "variant": "C/SM",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "退役/未知",
-      "height": 42.0,
-      "diameter": 3.35,
-      "launchMass": 233,
-      "leo": 3850,
-      "gto": 1440,
-      "stages": 3,
-      "maidenFlight": "2003-12-29",
-      "launchCost": null,
-      "totalLaunches": 2,
-      "successLaunches": 2,
-      "failLaunches": 0,
-      "description": "长征二号丙搭配 SM 上面级，用于执行特定轨道发射任务。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2c-sm.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
-      "flag": "🇨🇳"
-    },
-    {
       "id": "long-march-4a",
       "name": "长征四号甲",
       "nameEn": "Long March 4A",
@@ -2455,32 +2397,78 @@
       "description": "中国第一型采用常规推进剂的三级火箭，是长征四号系列的基础型号。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-4a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_(rocket_family)",
-      "flag": "🇨🇳"
-    },
-    {
-      "id": "long-march-5-yz-2",
-      "name": "长征五号/YZ-2",
-      "nameEn": "Long March 5/YZ-2",
-      "family": "Long March",
-      "variant": "YZ-2",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": null,
-      "diameter": null,
-      "launchMass": null,
-      "leo": null,
-      "gto": null,
-      "stages": null,
-      "maidenFlight": "2016-11-03",
-      "launchCost": null,
-      "totalLaunches": 2,
-      "successLaunches": 1,
-      "failLaunches": 1,
-      "description": "长征五号搭配远征二号上面级，可执行高轨直接入轨和一箭多星任务。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-5-yz-2.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_5",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征四号甲是中国首型具备太阳同步轨道发射能力的三级运载火箭。全箭长 41.9 米，起飞质量 241 吨，太阳同步轨道运力 1.5 吨。1988 年首飞成功发射风云一号气象卫星。",
+      "development": "1979 年前后立项，1988 年 9 月 7 日首飞成功，将风云一号A 气象卫星送入太阳同步轨道，使中国成为第三个掌握太阳同步轨道发射技术的国家。1990 年发射风云一号B。此后退役，由长四乙接替。",
+      "features": [
+        "中国首型太阳同步轨道发射能力火箭",
+        "首飞发射风云一号气象卫星",
+        "三级常规推进剂构型",
+        "1990 年代退役"
+      ],
+      "timeline": [
+        {
+          "date": "1988-09-07",
+          "event": "首飞，发射风云一号A"
+        },
+        {
+          "date": "1990-09-03",
+          "event": "发射风云一号B"
+        },
+        {
+          "date": "1990s",
+          "desc": "退役，由长四乙接替"
+        }
+      ],
+      "agency": "上海航天技术研究院（航天科技集团八院）",
+      "launchSite": "太原卫星发射中心（山西）",
+      "serviceStatus": "退役",
+      "purpose": "发射太阳同步轨道气象卫星与遥感卫星。",
+      "construction": "三级构型：一级 4 台 YF-21、二级 1 台 YF-24、三级 2 台 YF-40。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "1 级",
+          "engine": "YF-21 ×4",
+          "thrust": "280 吨（海平面）",
+          "isp": "255 秒（海平面）",
+          "burnTime": "约 145 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "YF-24 ×1",
+          "thrust": "75 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 300 秒"
+        },
+        {
+          "name": "三级",
+          "count": "1 级",
+          "engine": "YF-40 ×2",
+          "thrust": "2×5 吨（真空）",
+          "isp": "303 秒（真空）",
+          "burnTime": "可二次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "3.35 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "1988",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "1990",
+          "desc": "发射风云一号B"
+        },
+        {
+          "year": "1990s",
+          "desc": "退役"
+        }
+      ]
     },
     {
       "id": "long-march-10b",
@@ -2567,7 +2555,62 @@
       "description": "长征十二号的改进型，提升运载能力。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-12a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_12A",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征十二号甲是长征十二号的可回收改进型，一级具备垂直回收能力。近地轨道运力约 10 吨（不回收）/ 6 吨（回收）。目前处于研制阶段。",
+      "development": "在长征十二号基础上增加栅格舵与着陆腿，实现一级垂直回收。2024 年完成垂直起降试验。目前处于研制阶段，首飞时间未公布。",
+      "features": [
+        "一级可垂直回收",
+        "LEO 运力 6 吨（回收）",
+        "面向低成本商业发射",
+        "研制中"
+      ],
+      "timeline": [
+        {
+          "date": "2024",
+          "desc": "完成垂直起降试验"
+        },
+        {
+          "date": "2025",
+          "desc": "研制推进中"
+        }
+      ],
+      "agency": "上海航天技术研究院（航天科技集团八院）",
+      "launchSite": "海南商业航天发射场（文昌）",
+      "serviceStatus": "研制中",
+      "purpose": "提供可回收、低成本的中型运载能力，面向商业星座组网发射。",
+      "construction": "两级构型，一级配栅格舵与着陆腿可垂直回收。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "可回收",
+          "engine": "YF-100K ×4",
+          "thrust": "4×125 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "—"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "YF-115 ×2",
+          "thrust": "2×18 吨（真空）",
+          "isp": "343 秒（真空）",
+          "burnTime": "—"
+        }
+      ],
+      "fairing": {
+        "diameter": "5.2 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2024",
+          "desc": "垂直起降试验"
+        },
+        {
+          "year": "2025",
+          "desc": "研制推进"
+        }
+      ]
     },
     {
       "id": "long-march-12b",
@@ -2592,57 +2635,35 @@
       "description": "长征十二号系列构型之一。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-12b.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_12B",
-      "flag": "🇨🇳"
-    },
-    {
-      "id": "long-march-7-yz-1a",
-      "name": "长征七号/YZ-1A",
-      "nameEn": "Long March 7/YZ-1A",
-      "family": "Long March",
-      "variant": "YZ-1A",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": null,
-      "diameter": null,
-      "launchMass": null,
-      "leo": null,
-      "gto": null,
-      "stages": null,
-      "maidenFlight": "2016-06-25",
-      "launchCost": null,
-      "totalLaunches": 1,
-      "successLaunches": 1,
-      "failLaunches": 0,
-      "description": "长征七号搭配远征一号甲上面级，用于执行高轨发射任务。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-7-yz-1a.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_7",
-      "flag": "🇨🇳"
-    },
-    {
-      "id": "long-march-8-(core-only)",
-      "name": "长征八号（仅芯级）",
-      "nameEn": "Long March 8 (Core Only)",
-      "family": "Long March",
-      "variant": "8",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": 48.0,
-      "diameter": 3.35,
-      "launchMass": 198,
-      "leo": null,
-      "gto": null,
-      "stages": 2,
-      "maidenFlight": "2022-02-27",
-      "launchCost": null,
-      "totalLaunches": 1,
-      "successLaunches": 1,
-      "failLaunches": 0,
-      "description": "长征八号仅芯级构型，用于执行小型载荷发射任务。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-8-(core-only).jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_8",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征十二号乙是长征十二号系列构型之一，目前处于研制阶段，具体参数尚未完全公开。",
+      "development": "作为长征十二号系列的衍生构型同步论证，目前处于研制阶段。",
+      "features": [
+        "长十二系列构型",
+        "研制中"
+      ],
+      "timeline": [
+        {
+          "date": "2024",
+          "desc": "构型论证"
+        }
+      ],
+      "agency": "上海航天技术研究院（航天科技集团八院）",
+      "launchSite": "海南商业航天发射场（文昌）",
+      "serviceStatus": "研制中",
+      "purpose": "补充长征十二号系列的运力覆盖。",
+      "construction": "具体构型参数尚未完全公开。",
+      "stageDetail": [],
+      "fairing": {
+        "diameter": "—",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2024",
+          "desc": "构型论证"
+        }
+      ]
     },
     {
       "id": "long-march-10",
@@ -3667,7 +3688,74 @@
       "failLaunches": 1,
       "description": "ULA 研制的重型运载火箭，采用三枚公共芯级并联，2024 年退役。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/delta-4-heavy.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Delta_IV_Heavy"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Delta_IV_Heavy",
+      "overview": "德尔塔4重型是美国联合发射联盟（ULA）研制的大型运载火箭，由三个公共芯级并联构成，共 3 台 RS-68A 氢氧发动机。全箭长 71.6 米，起飞质量 733 吨，近地轨道运力 28.8 吨，GTO 运力 14.2 吨。2024 年 4 月执行最后一次发射后退役。",
+      "development": "2000 年前后研制，2004 年 12 月 21 日首飞（部分成功，载荷入轨但轨道偏低）。此后执行美国国家安全卫星、NASA 科学探测器发射任务，包括 2014 年猎户座飞船首次无人试飞、2018 年帕克太阳探测器、2020 年发射太阳轨道器。2024 年 4 月 9 日执行 NROL-70 任务后退役。",
+      "features": [
+        "三个公共芯级并联，3 台 RS-68A",
+        "LEO 运力 28.8 吨",
+        "发射帕克太阳探测器",
+        "2024 年退役，由火神接替"
+      ],
+      "timeline": [
+        {
+          "date": "2004-12-21",
+          "event": "首飞（部分成功）"
+        },
+        {
+          "date": "2014-12-05",
+          "event": "发射猎户座飞船首次无人试飞"
+        },
+        {
+          "date": "2018-08-12",
+          "event": "发射帕克太阳探测器"
+        },
+        {
+          "date": "2024-04-09",
+          "event": "最后一次发射后退役"
+        }
+      ],
+      "agency": "联合发射联盟 ULA（波音 + 洛克希德·马丁）",
+      "launchSite": "卡纳维拉尔角 SLC-37B / 范登堡 SLC-6",
+      "serviceStatus": "退役",
+      "purpose": "承担美国国家安全卫星、NASA 深空探测器等重型载荷发射任务。",
+      "construction": "由三个公共芯级（CBC）并联，每个装 1 台 RS-68A 氢氧发动机；二级 1 台 RL10B-2 氢氧发动机。",
+      "stageDetail": [
+        {
+          "name": "芯级（3 个并联）",
+          "count": "3 个",
+          "engine": "RS-68A ×3",
+          "thrust": "3×320 吨（海平面）",
+          "isp": "360 秒（海平面）/ 412 秒（真空）",
+          "burnTime": "约 245 秒"
+        },
+        {
+          "name": "二级 DCSS",
+          "count": "1 级",
+          "engine": "RL10B-2 ×1",
+          "thrust": "11 吨（真空）",
+          "isp": "462 秒（真空）",
+          "burnTime": "约 1125 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "5 米",
+        "length": "19.1 米"
+      },
+      "iterations": [
+        {
+          "year": "2004",
+          "desc": "首飞"
+        },
+        {
+          "year": "2018",
+          "desc": "发射帕克太阳探测器"
+        },
+        {
+          "year": "2024",
+          "desc": "退役"
+        }
+      ]
     },
     {
       "id": "atlas-5",
@@ -3692,7 +3780,86 @@
       "failLaunches": 0,
       "description": "ULA 研制的运载火箭，可靠性极高，用于发射军用、科学和商业卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/atlas-5.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Atlas_V?wprov=sfla1"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Atlas_V?wprov=sfla1",
+      "overview": "宇宙神5是美国联合发射联盟（ULA）研制的中大型运载火箭，一级采用俄制 RD-180 发动机，二级为半人马座上面级。可配 0–5 枚固体助推器，551 构型近地轨道运力 18.8 吨、GTO 运力 8.9 吨。2025 年退役，由火神接替。",
+      "development": "2002 年 8 月 21 日首飞。此后执行大量美国国家安全卫星、NASA 科学探测器发射任务，包括 2006 年新视野号冥王星探测器、2011 年好奇号火星车、2016 年 OSIRIS-REx 小行星采样探测器。2025 年 7 月执行最后一次军用发射后退役。",
+      "features": [
+        "俄制 RD-180 发动机",
+        "可配 0–5 枚固体助推器",
+        "发射好奇号、新视野号等深空任务",
+        "2025 年退役"
+      ],
+      "timeline": [
+        {
+          "date": "2002-08-21",
+          "event": "首飞成功"
+        },
+        {
+          "date": "2006-01-19",
+          "event": "发射新视野号冥王星探测器"
+        },
+        {
+          "date": "2011-11-26",
+          "event": "发射好奇号火星车"
+        },
+        {
+          "date": "2016-09-08",
+          "event": "发射 OSIRIS-REx 小行星采样探测器"
+        },
+        {
+          "date": "2025-07",
+          "event": "最后一次发射后退役"
+        }
+      ],
+      "agency": "联合发射联盟 ULA（波音 + 洛克希德·马丁）",
+      "launchSite": "卡纳维拉尔角 SLC-41 / 范登堡 SLC-3E",
+      "serviceStatus": "退役",
+      "purpose": "承担美国国家安全卫星、NASA 行星探测器和商业卫星发射任务。",
+      "construction": "两级构型：一级 1 台 RD-180（双燃烧室），二级 1 台 RL10A-4-2 半人马座；可选 0–5 枚 AJ-60A 固体助推器。",
+      "stageDetail": [
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "RD-180 ×1",
+          "thrust": "400 吨（海平面）",
+          "isp": "311 秒（海平面）/ 338 秒（真空）",
+          "burnTime": "约 253 秒"
+        },
+        {
+          "name": "固体助推器",
+          "count": "0–5 枚（可选）",
+          "engine": "AJ-60A",
+          "thrust": "每枚 168 吨（海平面）",
+          "isp": "279 秒（海平面）",
+          "burnTime": "约 94 秒"
+        },
+        {
+          "name": "半人马座上面级",
+          "count": "1 级",
+          "engine": "RL10A-4-2 ×1",
+          "thrust": "10 吨（真空）",
+          "isp": "451 秒（真空）",
+          "burnTime": "可多次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "5.4 米",
+        "length": "20.7 米（长罩）"
+      },
+      "iterations": [
+        {
+          "year": "2002",
+          "desc": "首飞"
+        },
+        {
+          "year": "2011",
+          "desc": "发射好奇号火星车"
+        },
+        {
+          "year": "2025",
+          "desc": "退役，由火神接替"
+        }
+      ]
     },
     {
       "id": "electron",
@@ -4309,7 +4476,78 @@
       "failLaunches": 1,
       "description": "苏联研制的超重型运载火箭，曾搭载暴风雪号航天飞机，1988 年首飞。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/energia.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Energia"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Energia",
+      "overview": "能源号是苏联研制的超重型运载火箭，两级构型：芯级 4 台 RD-0120 氢氧发动机，捆绑 4 个天顶号助推器（每个 1 台 RD-170）。全箭长 60 米，起飞质量 2400 吨，近地轨道运力 100 吨。1988 年将暴风雪号航天飞机送入轨道，仅发射 2 次。",
+      "development": "1976 年为暴风雪号航天飞机计划研制。1987 年 5 月 15 日首飞，搭载极地号试验载荷（因上面级故障未入轨）。1988 年 11 月 15 日第二次发射，成功将暴风雪号航天飞机送入轨道并自动返航着陆，是人类首次航天飞机全自动飞行。苏联解体后计划终止。",
+      "features": [
+        "近地轨道运力 100 吨",
+        "4 台 RD-0120 氢氧发动机",
+        "4 个 RD-170 助推器",
+        "仅发射 2 次即终止"
+      ],
+      "timeline": [
+        {
+          "date": "1976",
+          "desc": "为暴风雪号计划启动研制"
+        },
+        {
+          "date": "1987-05-15",
+          "event": "首飞，载荷未入轨"
+        },
+        {
+          "date": "1988-11-15",
+          "event": "将暴风雪号送入轨道，自动返航成功"
+        },
+        {
+          "date": "1990",
+          "desc": "计划终止"
+        }
+      ],
+      "agency": "苏联能源科研生产联合体（NPO Energia）",
+      "launchSite": "拜科努尔航天发射场（哈萨克斯坦）",
+      "serviceStatus": "退役",
+      "purpose": "为暴风雪号航天飞机提供发射能力，同时具备发射重型空间站舱段和深空载荷的潜力。",
+      "construction": "两级构型：芯级（二级）4 台 RD-0120 氢氧发动机，捆绑 4 个天顶号一级作为助推器，每个装 1 台 RD-170（世界推力最大的液体发动机）。",
+      "stageDetail": [
+        {
+          "name": "助推器（天顶号一级）",
+          "count": "4 个",
+          "engine": "RD-170 ×1/个",
+          "thrust": "4×740 吨（海平面）",
+          "isp": "309 秒（海平面）",
+          "burnTime": "约 156 秒"
+        },
+        {
+          "name": "芯级",
+          "count": "1 级",
+          "engine": "RD-0120 ×4",
+          "thrust": "4×148 吨（海平面）",
+          "isp": "359 秒（海平面）/ 455 秒（真空）",
+          "burnTime": "约 500 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "—",
+        "length": "—（暴风雪号外挂式搭载）"
+      },
+      "iterations": [
+        {
+          "year": "1976",
+          "desc": "启动研制"
+        },
+        {
+          "year": "1987",
+          "desc": "首飞"
+        },
+        {
+          "year": "1988",
+          "desc": "发射暴风雪号成功"
+        },
+        {
+          "year": "1990",
+          "desc": "计划终止"
+        }
+      ]
     },
     {
       "id": "long-march-9",
