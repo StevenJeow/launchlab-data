@@ -435,7 +435,78 @@
       "description": "中国新一代固液捆绑中型运载火箭，具备多种轨道发射能力，主要用于太阳同步轨道和低轨卫星发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-6a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_6",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征六号甲是在长征六号基础上捆绑 4 枚固体助推器形成的两级半构型火箭。全箭长 50 米，起飞质量 530 吨，太阳同步轨道运力 4.5 吨，近地轨道运力 6.5 吨。是中国首型固液捆绑运载火箭。",
+      "development": "2018 年前后立项，2022 年 3 月 29 日首飞成功。采用 2 米直径固体助推器与液氧煤油芯级捆绑，是中国首次实现固体与液体动力捆绑的方案，兼顾了固体助推的大推力与液体芯级的高比冲。",
+      "features": [
+        "中国首型固液捆绑火箭",
+        "4 枚 2 米固体助推器",
+        "SSO 运力 4.5 吨",
+        "兼顾固体推力与液体比冲"
+      ],
+      "timeline": [
+        {
+          "date": "2018",
+          "desc": "立项研制"
+        },
+        {
+          "date": "2022-03-29",
+          "event": "首飞成功"
+        },
+        {
+          "date": "2023",
+          "event": "进入常态化发射"
+        }
+      ],
+      "agency": "上海航天技术研究院（航天科技集团八院）",
+      "launchSite": "太原卫星发射中心（山西）",
+      "serviceStatus": "现役",
+      "purpose": "承担太阳同步轨道遥感卫星、星座组网发射任务。",
+      "construction": "两级半构型：芯一级 2 台 YF-100、芯二级 1 台 YF-115，捆绑 4 枚 2 米直径固体助推器。",
+      "stageDetail": [
+        {
+          "name": "固体助推器",
+          "count": "4 枚",
+          "engine": "固体发动机 ×4",
+          "thrust": "—",
+          "isp": "—",
+          "burnTime": "约 130 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-100 ×2",
+          "thrust": "2×120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 170 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-115 ×1",
+          "thrust": "18 吨（真空）",
+          "isp": "343 秒（真空）",
+          "burnTime": "约 400 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.2 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2018",
+          "desc": "立项"
+        },
+        {
+          "year": "2022",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "2023",
+          "desc": "常态化发射"
+        }
+      ]
     },
     {
       "id": "long-march-3a",
@@ -676,7 +747,70 @@
       "description": "长征二号F的改进型，用于发射神舟八号及后续无人/载人飞船，配备逃逸塔，是中国载人航天工程专用火箭。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2f-g.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2F/G",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征二号F/G（遥十一构型）是在长二F 基础上去掉逃逸塔、换装大型整流罩的改进型，用于发射天宫一号、天宫二号目标飞行器。全箭长 58.34 米，起飞质量 479 吨，近地轨道运力 8.1 吨。",
+      "development": "为发射天宫目标飞行器研制，2011 年 9 月 29 日首飞成功发射天宫一号。2016 年 9 月 15 日发射天宫二号。因不载人，取消了逃逸塔，整流罩直径增大到 4.2 米。",
+      "features": [
+        "去掉逃逸塔，整流罩加大",
+        "发射天宫一号、天宫二号",
+        "长二F 的无人改进型",
+        "仅执行 2 次任务"
+      ],
+      "timeline": [
+        {
+          "date": "2011-09-29",
+          "event": "首飞，发射天宫一号"
+        },
+        {
+          "date": "2016-09-15",
+          "event": "发射天宫二号"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "酒泉卫星发射中心（甘肃）",
+      "serviceStatus": "现役（备用）",
+      "purpose": "发射天宫系列空间实验室目标飞行器，验证空间交会对接技术。",
+      "construction": "二级半构型：芯一级 4 台 YF-20B、芯二级 1 台 YF-24B，捆绑 4 个各装 1 台 YF-20B 的助推器。无逃逸塔，配 4.2 米直径整流罩。",
+      "stageDetail": [
+        {
+          "name": "助推器",
+          "count": "4 个",
+          "engine": "YF-20B ×1/个",
+          "thrust": "75 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 128 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-20B ×4",
+          "thrust": "300 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 150 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-24B ×1",
+          "thrust": "75 吨 + 游机 4×4.7 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 400 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.2 米",
+        "length": "12.7 米"
+      },
+      "iterations": [
+        {
+          "year": "2011",
+          "desc": "首飞，发射天宫一号"
+        },
+        {
+          "year": "2016",
+          "desc": "发射天宫二号"
+        }
+      ]
     },
     {
       "id": "long-march-11",
@@ -701,7 +835,90 @@
       "description": "中国四级固体运载火箭，具备快速响应和海上发射能力，主要用于发射小型卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-11.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_11",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征十一号是中国首型四级全固体运载火箭，也是中国首型具备海上发射能力的火箭。全箭长 20.8 米，起飞质量 58 吨，近地轨道运力 700 公斤，太阳同步轨道运力 350 公斤。具备快速响应、灵活发射的特点。",
+      "development": "2010 年前后立项，2015 年 9 月 25 日首飞成功。2019 年 6 月 5 日在黄海海域完成中国首次海上发射。2020 年 9 月 15 日实现海上「一箭九星」。发射准备时间可缩短至 24 小时以内。",
+      "features": [
+        "中国首型四级全固体火箭",
+        "中国首型海上发射火箭",
+        "快速响应，准备时间 <24 小时",
+        "可车载机动发射"
+      ],
+      "timeline": [
+        {
+          "date": "2015-09-25",
+          "event": "首飞成功"
+        },
+        {
+          "date": "2019-06-05",
+          "event": "中国首次海上发射成功"
+        },
+        {
+          "date": "2020-09-15",
+          "event": "海上「一箭九星」"
+        },
+        {
+          "date": "2022",
+          "event": "持续执行快速响应发射任务"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "酒泉卫星发射中心 / 黄海、东海海上平台",
+      "serviceStatus": "现役",
+      "purpose": "面向应急快速发射、微小卫星组网与海上发射需求，提供灵活机动的发射服务。",
+      "construction": "四级全固体构型，全部采用固体火箭发动机，箭体可车载运输，支持陆地与海上平台发射。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "1 级",
+          "engine": "固体发动机",
+          "thrust": "120 吨（海平面）",
+          "isp": "—",
+          "burnTime": "约 60 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "固体发动机",
+          "thrust": "—",
+          "isp": "—",
+          "burnTime": "—"
+        },
+        {
+          "name": "三级",
+          "count": "1 级",
+          "engine": "固体发动机",
+          "thrust": "—",
+          "isp": "—",
+          "burnTime": "—"
+        },
+        {
+          "name": "四级",
+          "count": "1 级",
+          "engine": "固体发动机",
+          "thrust": "—",
+          "isp": "—",
+          "burnTime": "—"
+        }
+      ],
+      "fairing": {
+        "diameter": "1.6 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2015",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "2019",
+          "desc": "首次海上发射"
+        },
+        {
+          "year": "2020",
+          "desc": "海上一箭九星"
+        }
+      ]
     },
     {
       "id": "long-march-7a",
@@ -726,7 +943,86 @@
       "description": "长征七号的改进型，采用氢氧上面级，主要用于发射地球同步轨道卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-7a.jpg",
       "wikiUrl": "",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征七号甲是在长征七号基础上增加氢氧三级形成的高轨型火箭，地球同步转移轨道运力 7 吨。全箭长 60.7 米，起飞质量 573 吨。填补了中国 GTO 运力 5.5–7 吨区间的空白。",
+      "development": "2016 年前后立项，2020 年 3 月 16 日首飞失败（三级发动机故障），2021 年 3 月 12 日复飞成功。此后承担高轨通信卫星、北斗导航卫星发射任务。",
+      "features": [
+        "GTO 运力 7 吨",
+        "长七基础上增加氢氧三级",
+        "首飞失败后一年复飞",
+        "中国高轨发射主力之一"
+      ],
+      "timeline": [
+        {
+          "date": "2020-03-16",
+          "event": "首飞失败（三级发动机故障）"
+        },
+        {
+          "date": "2021-03-12",
+          "event": "复飞成功"
+        },
+        {
+          "date": "2022",
+          "event": "进入常态化高轨发射"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "文昌航天发射场（海南）",
+      "serviceStatus": "现役",
+      "purpose": "承担地球同步轨道通信卫星、北斗导航卫星等高轨载荷发射任务。",
+      "construction": "三级半构型：芯一级 2 台 YF-100、芯二级 2 台 YF-115、三级 2 台 YF-75 氢氧发动机，捆绑 4 个各装 1 台 YF-100 的助推器。",
+      "stageDetail": [
+        {
+          "name": "助推器",
+          "count": "4 个",
+          "engine": "YF-100 ×1/个",
+          "thrust": "120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 173 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-100 ×2",
+          "thrust": "2×120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 182 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-115 ×2",
+          "thrust": "2×18 吨（真空）",
+          "isp": "343 秒（真空）",
+          "burnTime": "约 620 秒"
+        },
+        {
+          "name": "芯三级",
+          "count": "1 级",
+          "engine": "YF-75 ×2",
+          "thrust": "2×8 吨（真空）",
+          "isp": "438 秒（真空）",
+          "burnTime": "可二次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.2 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2020",
+          "desc": "首飞失败"
+        },
+        {
+          "year": "2021",
+          "desc": "复飞成功"
+        },
+        {
+          "year": "2022",
+          "desc": "常态化发射"
+        }
+      ]
     },
     {
       "id": "long-march-3b-yz-1",
@@ -776,7 +1072,78 @@
       "description": "中国新一代中型液体运载火箭，采用液氧煤油发动机，主要用于发射太阳同步轨道卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-6.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_6",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征六号是中国新一代小型液体运载火箭，三级全液氧煤油构型，是中国首枚采用高压补燃循环发动机的火箭。全箭长 29 米，起飞质量 103 吨，近地轨道运力 1.5 吨，太阳同步轨道运力 1.0 吨。",
+      "development": "2009 年立项，2015 年 9 月 20 日首飞，一箭 20 星创下当时中国一箭多星纪录。采用全新研制的 120 吨级 YF-100 和 18 吨级 YF-115 发动机，三级可多次点火。主要面向微小卫星发射市场。",
+      "features": [
+        "中国首枚全液氧煤油三级火箭",
+        "首飞一箭 20 星",
+        "三级可多次点火",
+        "面向微小卫星发射"
+      ],
+      "timeline": [
+        {
+          "date": "2009",
+          "event": "立项研制"
+        },
+        {
+          "date": "2015-09-20",
+          "event": "首飞，一箭 20 星"
+        },
+        {
+          "date": "2021",
+          "event": "发射齐鲁一号等卫星"
+        }
+      ],
+      "agency": "上海航天技术研究院（航天科技集团八院）",
+      "launchSite": "太原卫星发射中心（山西）",
+      "serviceStatus": "现役",
+      "purpose": "面向微小卫星、星座组网发射市场，提供低成本快速发射服务。",
+      "construction": "三级全液氧煤油构型：一级 1 台 YF-100、二级 1 台 YF-115、三级 4 台 YF-50E（可多次点火）。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "1 级",
+          "engine": "YF-100 ×1",
+          "thrust": "120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 155 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "YF-115 ×1",
+          "thrust": "18 吨（真空）",
+          "isp": "343 秒（真空）",
+          "burnTime": "约 380 秒"
+        },
+        {
+          "name": "三级",
+          "count": "1 级",
+          "engine": "YF-50E ×4",
+          "thrust": "4×0.5 吨（真空）",
+          "isp": "—",
+          "burnTime": "可多次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "2.25 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2009",
+          "desc": "立项"
+        },
+        {
+          "year": "2015",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "2022",
+          "desc": "长六甲首飞"
+        }
+      ]
     },
     {
       "id": "long-march-3c",
@@ -930,7 +1297,70 @@
       "description": "长征八号的改进型，采用更大直径整流罩和增强型二级，面向高密度商业发射需求。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-8a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_8#CZ-8A_variant",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征八号甲是在长征八号基础上换装 3.35 米直径氢氧二级形成的改进型，太阳同步轨道运力提升至 7 吨。全箭长 50.5 米，起飞质量 371 吨。2025 年 2 月 11 日在文昌首飞成功。",
+      "development": "2023 年前后启动研制，作为长八系列的运力增强型。2025 年 2 月 11 日首飞成功，将卫星互联网低轨 02 组卫星送入轨道。主要面向巨型星座组网发射需求。",
+      "features": [
+        "SSO 运力提升至 7 吨",
+        "换装 3.35 米直径氢氧二级",
+        "面向卫星互联网星座组网",
+        "2025 年首飞"
+      ],
+      "timeline": [
+        {
+          "date": "2023",
+          "desc": "启动研制"
+        },
+        {
+          "date": "2025-02-11",
+          "event": "文昌首飞成功"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "文昌航天发射场（海南）",
+      "serviceStatus": "在役",
+      "purpose": "面向卫星互联网巨型星座组网发射，提供中大型太阳同步轨道运力。",
+      "construction": "两级半构型：芯一级 2 台 YF-100、芯二级 2 台 YF-75H 氢氧发动机，捆绑 2 个各装 1 台 YF-100 的助推器。",
+      "stageDetail": [
+        {
+          "name": "助推器",
+          "count": "2 个",
+          "engine": "YF-100 ×1/个",
+          "thrust": "120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 170 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-100 ×2",
+          "thrust": "2×120 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 175 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-75H ×2",
+          "thrust": "2×10 吨（真空）",
+          "isp": "—",
+          "burnTime": "—"
+        }
+      ],
+      "fairing": {
+        "diameter": "5.2 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2023",
+          "desc": "启动研制"
+        },
+        {
+          "year": "2025",
+          "desc": "首飞成功"
+        }
+      ]
     },
     {
       "id": "long-march-12",
@@ -955,7 +1385,62 @@
       "description": "中国新一代中型液体运载火箭，采用液氧煤油发动机，具备无依托发射能力。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-12.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_12",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征十二号是中国新一代中型运载火箭，两级构型，是中国首型采用 3.8 米直径箭体的火箭。全箭长 62 米，起飞质量 430 吨，近地轨道运力 10 吨，太阳同步轨道运力 6 吨。2024 年 11 月 30 日在海南商业航天发射场首飞。",
+      "development": "2020 年前后立项，面向商业发射市场。2024 年 11 月 30 日在海南商业航天发射场一号工位首飞成功，是该发射场首次发射。采用 4 台 YF-100K 发动机并联的一级，具备一定的可回收潜力。",
+      "features": [
+        "中国首型 3.8 米直径箭体",
+        "海南商业航天发射场首飞火箭",
+        "LEO 运力 10 吨",
+        "一级具备可回收潜力"
+      ],
+      "timeline": [
+        {
+          "date": "2020",
+          "desc": "立项研制"
+        },
+        {
+          "date": "2024-11-30",
+          "event": "海南商业航天发射场首飞成功"
+        }
+      ],
+      "agency": "上海航天技术研究院（航天科技集团八院）",
+      "launchSite": "海南商业航天发射场（文昌）",
+      "serviceStatus": "在役",
+      "purpose": "面向商业卫星组网发射市场，提供中型运力、低成本的发射服务。",
+      "construction": "两级构型：一级 4 台 YF-100K 液氧煤油发动机，二级 2 台 YF-115 发动机。采用 3.8 米直径箭体。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "1 级",
+          "engine": "YF-100K ×4",
+          "thrust": "4×125 吨（海平面）",
+          "isp": "300 秒（海平面）",
+          "burnTime": "约 170 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "YF-115 ×2",
+          "thrust": "2×18 吨（真空）",
+          "isp": "343 秒（真空）",
+          "burnTime": "约 400 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "5.2 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2020",
+          "desc": "立项"
+        },
+        {
+          "year": "2024",
+          "desc": "首飞成功"
+        }
+      ]
     },
     {
       "id": "long-march-2c-yz-1s",
@@ -2020,7 +2505,44 @@
       "description": "长征十号系列构型之一，面向近地轨道重型发射任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-10b.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_10B",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征十号乙是长征十号系列构型之一，面向近地轨道重型发射任务，近地轨道运力 16 吨。目前处于研制阶段，具体参数尚未完全公开。",
+      "development": "作为长征十号系列的衍生构型，与长十、长十甲同步论证。目前处于研制阶段，首飞时间未公布。",
+      "features": [
+        "长十系列构型之一",
+        "LEO 运力 16 吨",
+        "研制中"
+      ],
+      "timeline": [
+        {
+          "date": "2022",
+          "desc": "构型论证"
+        },
+        {
+          "date": "2024",
+          "desc": "研制推进中"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "文昌航天发射场（海南）",
+      "serviceStatus": "研制中",
+      "purpose": "承担近地轨道重型载荷发射任务。",
+      "construction": "具体构型参数尚未完全公开。",
+      "stageDetail": [],
+      "fairing": {
+        "diameter": "5 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2022",
+          "desc": "构型论证"
+        },
+        {
+          "year": "2024",
+          "desc": "研制推进"
+        }
+      ]
     },
     {
       "id": "long-march-12a",
@@ -2145,7 +2667,78 @@
       "description": "中国为载人登月研制的新一代重型运载火箭，采用三个五米芯级并联构型。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-10.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_10",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征十号是中国为载人登月研制的新一代重型运载火箭，三级半构型，采用三个 5 米直径芯级并联（CBC）方案。全箭长 92.5 米，起飞质量约 2189 吨，起飞推力约 2678 吨，地月转移轨道运力 27 吨，近地轨道运力 70 吨。",
+      "development": "2020 年前后启动研制，2023 年完成一级动力系统试车。采用 21 台 YF-100K 液氧煤油发动机并联，是中国目前推力最大的火箭方案。计划 2027 年前后首飞，支撑 2030 年前中国人登月目标。目前处于研制阶段。",
+      "features": [
+        "三个 5 米芯级并联（CBC）",
+        "21 台 YF-100K 并联，起飞推力 2678 吨",
+        "地月转移轨道运力 27 吨",
+        "载人登月主力火箭"
+      ],
+      "timeline": [
+        {
+          "date": "2020",
+          "desc": "启动研制"
+        },
+        {
+          "date": "2023",
+          "desc": "完成一级动力系统试车"
+        },
+        {
+          "date": "2027",
+          "desc": "计划首飞（预计）"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "文昌航天发射场（海南）",
+      "serviceStatus": "研制中",
+      "purpose": "执行中国载人登月任务，将梦舟载人飞船与揽月月面着陆器送入地月转移轨道。",
+      "construction": "三级半构型：三个 5 米直径芯级并联，每个芯级 7 台 YF-100K；二级 2 台 YF-100M；三级 3 台 YF-75E 氢氧发动机。",
+      "stageDetail": [
+        {
+          "name": "芯级（3 个并联）",
+          "count": "21 台发动机",
+          "engine": "YF-100K ×21",
+          "thrust": "约 2678 吨（海平面）",
+          "isp": "—",
+          "burnTime": "约 160 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "YF-100M ×2",
+          "thrust": "—",
+          "isp": "—",
+          "burnTime": "—"
+        },
+        {
+          "name": "三级",
+          "count": "1 级",
+          "engine": "YF-75E ×3",
+          "thrust": "—",
+          "isp": "—",
+          "burnTime": "—"
+        }
+      ],
+      "fairing": {
+        "diameter": "5 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2020",
+          "desc": "启动研制"
+        },
+        {
+          "year": "2023",
+          "desc": "一级动力系统试车成功"
+        },
+        {
+          "year": "2027",
+          "desc": "计划首飞"
+        }
+      ]
     },
     {
       "id": "long-march-10a",
@@ -2170,7 +2763,62 @@
       "description": "长征十号系列的单芯级构型，用于发射近地轨道大型载荷。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-10a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_10A",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征十号甲是长征十号的单芯级构型，两级构型，一级可回收。全箭长约 67 米，起飞质量约 740 吨，近地轨道运力 14 吨（回收）/18 吨（不回收）。主要用于近地轨道大型载荷与空间站任务。",
+      "development": "与长征十号同步研制，2024 年完成方案设计。采用单芯级 + 可回收设计，一级可垂直回收至海上平台或陆地。目前处于研制阶段。",
+      "features": [
+        "单芯级构型",
+        "一级可回收",
+        "LEO 运力 14 吨（回收）",
+        "面向空间站与近地轨道任务"
+      ],
+      "timeline": [
+        {
+          "date": "2022",
+          "desc": "启动研制"
+        },
+        {
+          "date": "2024",
+          "desc": "完成方案设计"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "文昌航天发射场（海南）",
+      "serviceStatus": "研制中",
+      "purpose": "承担近地轨道大型载荷发射与空间站人员物资运输任务。",
+      "construction": "两级构型：一级 7 台 YF-100K 可回收，二级 2 台 YF-100M。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "可回收",
+          "engine": "YF-100K ×7",
+          "thrust": "—",
+          "isp": "—",
+          "burnTime": "—"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "YF-100M ×2",
+          "thrust": "—",
+          "isp": "—",
+          "burnTime": "—"
+        }
+      ],
+      "fairing": {
+        "diameter": "5 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2022",
+          "desc": "启动研制"
+        },
+        {
+          "year": "2024",
+          "desc": "完成方案设计"
+        }
+      ]
     },
     {
       "id": "falcon-9",
