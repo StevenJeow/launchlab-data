@@ -26,7 +26,74 @@
       "description": "中国两级液体运载火箭，主要用于发射低轨和太阳同步轨道卫星。可靠性高、发射频次大，是中国现役发射次数最多的火箭之一。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2d.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_(rocket_family)",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征二号丁是两级常规液体运载火箭，以高可靠性著称，被称为中国「金牌火箭」。全箭长 41 米，起飞质量 250 吨，近地轨道运力 3.1 吨，太阳同步轨道运力 1.3 吨。自 1992 年首飞以来保持极高的发射成功率。",
+      "development": "在长征四号甲基础上去掉三级研制，1990 年开始研制，1992 年 8 月 9 日首飞成功。此后长期承担遥感卫星、实践系列科学卫星、商业卫星发射任务，是中国发射次数最多的火箭型号之一。2018 年创下一年 8 次发射的纪录。",
+      "features": [
+        "发射成功率极高，被誉为「金牌火箭」",
+        "两级常规推进剂构型，成本低",
+        "中国发射频次最高的型号之一",
+        "可配 YZ-3 上面级执行多星部署"
+      ],
+      "timeline": [
+        {
+          "date": "1992-08-09",
+          "event": "首飞成功"
+        },
+        {
+          "date": "2012",
+          "event": "发射实践十一号系列卫星"
+        },
+        {
+          "date": "2018",
+          "event": "一年完成 8 次发射"
+        },
+        {
+          "date": "2020",
+          "event": "发射高分九号系列遥感卫星"
+        }
+      ],
+      "agency": "上海航天技术研究院（航天科技集团八院）",
+      "launchSite": "酒泉卫星发射中心 / 太原卫星发射中心",
+      "serviceStatus": "现役",
+      "purpose": "承担遥感卫星、科学试验卫星、商业卫星的太阳同步轨道发射任务，是中国对地观测卫星网的主力运载工具。",
+      "construction": "两级构型：芯一级 4 台 YF-21C、芯二级 1 台 YF-24C（YF-22E 主机 + 4 台 YF-23C 游动发动机）。全部使用常规推进剂（四氧化二氮/偏二甲肼）。",
+      "stageDetail": [
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-21C ×4",
+          "thrust": "296 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 145 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-24C（YF-22E + YF-23C ×4）",
+          "thrust": "75 吨 + 游机 4×4.7 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 300 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "3.35 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "1990",
+          "desc": "在长四甲基础上去掉三级开始研制"
+        },
+        {
+          "year": "1992",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "2018",
+          "desc": "创一年 8 次发射纪录"
+        }
+      ]
     },
     {
       "id": "long-march-3b-e",
@@ -76,7 +143,74 @@
       "description": "中国两级常温液体运载火箭，采用四氧化二氮/偏二甲肼推进剂，主要用于发射低轨和太阳同步轨道卫星，服役超过四十年。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2c.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征二号丙是中国现役服役时间最长的运载火箭之一，两级常规液体构型。全箭长 43 米，起飞质量 233 吨，近地轨道运力 3.85 吨，太阳同步轨道运力 1.5 吨。以高可靠性和任务适应性强著称。",
+      "development": "在长征二号基础上改进研制，1982 年 9 月 9 日首飞成功。此后长期承担返回式卫星、科学探测卫星、铱星组网等任务。1990 年代曾为美国摩托罗拉发射铱星，是中国最早的商业发射之一。可配多种上面级（SM/SMA/SD/YZ-1S）执行不同轨道任务。",
+      "features": [
+        "服役超 40 年，中国现役最老型号之一",
+        "可靠性高，任务适应性强",
+        "可配多种上面级",
+        "曾承担铱星商业发射"
+      ],
+      "timeline": [
+        {
+          "date": "1982-09-09",
+          "event": "首飞成功"
+        },
+        {
+          "date": "1997",
+          "event": "为摩托罗拉发射铱星，开启商业发射"
+        },
+        {
+          "date": "2018",
+          "event": "发射中法海洋卫星"
+        },
+        {
+          "date": "2021",
+          "event": "发射遥感三十号系列卫星"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "酒泉 / 太原 / 西昌卫星发射中心",
+      "serviceStatus": "现役",
+      "purpose": "承担返回式卫星、遥感卫星、科学探测卫星及商业卫星发射，是中国服役时间最长的现役火箭型号。",
+      "construction": "两级构型：芯一级 4 台 YF-21B、芯二级 1 台 YF-24E。使用常规推进剂。可选配 SM/SMA/SD/YZ-1S 等上面级。",
+      "stageDetail": [
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-21B ×4",
+          "thrust": "296 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 145 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-24E ×1",
+          "thrust": "75 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 300 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "3.35 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "1982",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "1997",
+          "desc": "开始承担商业发射"
+        },
+        {
+          "year": "2018",
+          "desc": "配 YZ-1S 上面级实现一箭多星"
+        }
+      ]
     },
     {
       "id": "long-march-4c",
@@ -101,7 +235,82 @@
       "description": "中国三级常温液体运载火箭，主要用于发射太阳同步轨道气象、资源、遥感卫星，是长征四号系列中运力最强的型号。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-4c.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_4C",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征四号丙是长征四号系列的改进型，三级常规液体构型，三级发动机具备二次点火能力。全箭长 48 米，起飞质量 250 吨，太阳同步轨道运力 2.95 吨，是长四系列中运力最强的型号。",
+      "development": "在长征四号乙基础上改进三级发动机（YF-40A 可二次点火），2006 年 4 月 27 日首飞成功。此后主要承担风云三号气象卫星、高分系列遥感卫星、嫦娥一号（2007 年）等任务。",
+      "features": [
+        "长四系列运力最强（SSO 2.95 吨）",
+        "三级可二次点火",
+        "嫦娥一号发射用火箭",
+        "风云气象卫星主力"
+      ],
+      "timeline": [
+        {
+          "date": "2006-04-27",
+          "event": "首飞成功"
+        },
+        {
+          "date": "2007-10-24",
+          "event": "发射嫦娥一号探月卫星"
+        },
+        {
+          "date": "2010",
+          "event": "发射风云三号B"
+        },
+        {
+          "date": "2021",
+          "event": "发射风云三号E 晨昏轨道卫星"
+        }
+      ],
+      "agency": "上海航天技术研究院（航天科技集团八院）",
+      "launchSite": "太原卫星发射中心 / 酒泉卫星发射中心",
+      "serviceStatus": "现役",
+      "purpose": "承担风云气象卫星、高分遥感卫星、探月卫星等太阳同步轨道与地月转移轨道任务。",
+      "construction": "三级构型：芯一级 4 台 YF-21B、芯二级 1 台 YF-24C、三级 2 台 YF-40A（可二次点火）。",
+      "stageDetail": [
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-21B ×4",
+          "thrust": "296 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 145 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-24C ×1",
+          "thrust": "75 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 300 秒"
+        },
+        {
+          "name": "芯三级",
+          "count": "1 级",
+          "engine": "YF-40A ×2",
+          "thrust": "2×5 吨（真空）",
+          "isp": "303 秒（真空）",
+          "burnTime": "可二次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "3.35 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2006",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "2007",
+          "desc": "发射嫦娥一号"
+        },
+        {
+          "year": "2021",
+          "desc": "发射风云三号E 晨昏轨道卫星"
+        }
+      ]
     },
     {
       "id": "long-march-4b",
@@ -126,7 +335,82 @@
       "description": "中国三级常温液体运载火箭，主要承担太阳同步轨道卫星发射任务，曾多次执行气象和遥感卫星发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-4b.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_4B",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征四号乙是三级常规液体运载火箭，主要用于太阳同步轨道发射。全箭长 45.8 米，起飞质量 249 吨，太阳同步轨道运力 2.3 吨，近地轨道运力 4.2 吨。是中国气象卫星、资源卫星的主力运载工具。",
+      "development": "在长征四号甲基础上增加常规推进剂三级研制，1999 年 5 月 10 日首飞成功。此后长期承担风云系列气象卫星、资源系列卫星、海洋卫星发射任务，是中国太阳同步轨道发射的主力型号。",
+      "features": [
+        "太阳同步轨道运力 2.3 吨",
+        "风云气象卫星主力运载工具",
+        "三级常规推进剂构型",
+        "发射成功率高"
+      ],
+      "timeline": [
+        {
+          "date": "1999-05-10",
+          "event": "首飞成功"
+        },
+        {
+          "date": "2008-05-27",
+          "event": "发射风云三号A 气象卫星"
+        },
+        {
+          "date": "2019-11-03",
+          "event": "发射高分七号"
+        },
+        {
+          "date": "2021",
+          "event": "发射资源三号03 星"
+        }
+      ],
+      "agency": "上海航天技术研究院（航天科技集团八院）",
+      "launchSite": "太原卫星发射中心 / 酒泉卫星发射中心",
+      "serviceStatus": "现役",
+      "purpose": "承担风云气象卫星、资源卫星、海洋卫星等太阳同步轨道载荷发射任务。",
+      "construction": "三级构型：芯一级 4 台 YF-21B、芯二级 1 台 YF-24C、三级 2 台 YF-40 常规推进剂发动机。",
+      "stageDetail": [
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-21B ×4",
+          "thrust": "296 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 145 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-24C ×1",
+          "thrust": "75 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 300 秒"
+        },
+        {
+          "name": "芯三级",
+          "count": "1 级",
+          "engine": "YF-40 ×2",
+          "thrust": "2×5 吨（真空）",
+          "isp": "303 秒（真空）",
+          "burnTime": "可两次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "3.35 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "1999",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "2008",
+          "desc": "发射风云三号A"
+        },
+        {
+          "year": "2019",
+          "desc": "发射高分七号测绘卫星"
+        }
+      ]
     },
     {
       "id": "long-march-6a",
@@ -176,7 +460,82 @@
       "description": "中国三级低温液体运载火箭，长征三号系列的基础型号，首次采用氢氧发动机，为后续高轨火箭奠定技术基础。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3a.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3A",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征三号甲是中国首个采用氢氧第三级的三级运载火箭，地球同步转移轨道运力 2.65 吨。全箭长 52.5 米，起飞质量 243 吨。是长三甲系列（长三甲/长三乙/长三丙）的基本型。",
+      "development": "1986 年立项，1994 年 2 月 8 日首飞成功。首次采用 YF-75 氢氧发动机作为三级动力，使中国具备了 GTO 发射能力。此后发射东方红三号、北斗导航试验卫星、嫦娥一号等任务。",
+      "features": [
+        "中国首个使用氢氧第三级的火箭",
+        "GTO 运力 2.65 吨",
+        "长三甲系列基本型",
+        "YF-75 氢氧发动机首次应用"
+      ],
+      "timeline": [
+        {
+          "date": "1986",
+          "event": "立项研制"
+        },
+        {
+          "date": "1994-02-08",
+          "event": "首飞成功"
+        },
+        {
+          "date": "1997-05-12",
+          "event": "发射东方红三号通信卫星"
+        },
+        {
+          "date": "2007-10-24",
+          "event": "（长三甲系列）发射嫦娥一号"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "西昌卫星发射中心（四川）",
+      "serviceStatus": "现役",
+      "purpose": "承担地球同步轨道通信卫星、导航卫星、科学探测卫星发射任务。",
+      "construction": "三级构型：芯一级 4 台 YF-21C、芯二级 1 台 YF-24E、三级 1 台 YF-75 氢氧发动机。无助推器。",
+      "stageDetail": [
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-21C ×4",
+          "thrust": "296 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 145 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-24E ×1",
+          "thrust": "75 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 185 秒"
+        },
+        {
+          "name": "芯三级",
+          "count": "1 级",
+          "engine": "YF-75 ×1",
+          "thrust": "8 吨（真空）",
+          "isp": "438 秒（真空）",
+          "burnTime": "可二次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "3.0 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "1986",
+          "desc": "立项"
+        },
+        {
+          "year": "1994",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "1997",
+          "desc": "发射东方红三号"
+        }
+      ]
     },
     {
       "id": "long-march-3b",
@@ -442,7 +801,86 @@
       "description": "中国三级液体运载火箭，长征三号系列中运力适中的型号，主要用于发射地球同步轨道卫星。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-3c.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3C",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征三号丙是长三甲系列中捆绑 2 个助推器的型号，地球同步转移轨道运力 3.8 吨。全箭长 54.8 米，起飞质量 345 吨。填补了长三甲（2.65 吨）与长三乙（5.5 吨）之间的运力空档。",
+      "development": "2008 年 4 月 25 日首飞成功。此后承担北斗导航卫星、通信卫星、嫦娥二号（2010 年）等任务。2020 年发射北斗三号最后一颗组网卫星。",
+      "features": [
+        "捆绑 2 个助推器，GTO 运力 3.8 吨",
+        "填补长三甲与长三乙运力空档",
+        "北斗导航卫星主力运载工具",
+        "嫦娥二号发射用火箭"
+      ],
+      "timeline": [
+        {
+          "date": "2008-04-25",
+          "event": "首飞成功"
+        },
+        {
+          "date": "2010-10-01",
+          "event": "发射嫦娥二号"
+        },
+        {
+          "date": "2020-06-23",
+          "event": "发射北斗三号最后一颗组网卫星"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "西昌卫星发射中心（四川）",
+      "serviceStatus": "现役",
+      "purpose": "承担北斗导航卫星、地球同步轨道通信卫星发射任务。",
+      "construction": "三级半构型：芯一级 4 台 YF-21C、芯二级 1 台 YF-24E、三级 1 台 YF-75 氢氧发动机，捆绑 2 个各装 1 台 YF-25 的助推器。",
+      "stageDetail": [
+        {
+          "name": "助推器",
+          "count": "2 个",
+          "engine": "YF-25 ×1/个",
+          "thrust": "75 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 127 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-21C ×4",
+          "thrust": "296 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 145 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-24E ×1",
+          "thrust": "75 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 185 秒"
+        },
+        {
+          "name": "芯三级",
+          "count": "1 级",
+          "engine": "YF-75 ×1",
+          "thrust": "8 吨（真空）",
+          "isp": "438 秒（真空）",
+          "burnTime": "可二次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.0 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2008",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "2010",
+          "desc": "发射嫦娥二号"
+        },
+        {
+          "year": "2020",
+          "desc": "发射北斗三号组网收官星"
+        }
+      ]
     },
     {
       "id": "long-march-3",
@@ -824,7 +1262,82 @@
       "description": "中国为发射澳星研制的大型捆绑火箭，采用四个液体助推器，是中国首次进入国际商业发射市场的火箭。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-2e.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征二号E（长二捆）是中国首枚捆绑式运载火箭，两级半构型，捆绑 4 个助推器。全箭长 49.7 米，起飞质量 464 吨，近地轨道运力 9.2 吨。它的研制为中国后续捆绑式火箭奠定基础。",
+      "development": "1988 年为承揽国际商业发射（澳星）而研制，1990 年 7 月 16 日首飞成功。此后执行澳星 B1、B2、B3 等商业发射任务。1992 年 3 月 22 日发射澳星 B1 时因故障紧急关机，1995 年 1 月 26 日发射亚太二号失败。共发射 7 次。",
+      "features": [
+        "中国首枚捆绑式运载火箭",
+        "近地轨道运力 9.2 吨",
+        "为商业发射（澳星）研制",
+        "长二F 的技术基础"
+      ],
+      "timeline": [
+        {
+          "date": "1988",
+          "desc": "为承揽澳星商业发射启动研制"
+        },
+        {
+          "date": "1990-07-16",
+          "event": "首飞成功"
+        },
+        {
+          "date": "1992-03-22",
+          "event": "澳星 B1 发射紧急关机"
+        },
+        {
+          "date": "1995-01-26",
+          "event": "亚太二号发射失败"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "西昌卫星发射中心（四川）",
+      "serviceStatus": "退役",
+      "purpose": "承揽国际商业卫星发射，同时为中国载人航天工程积累捆绑式火箭技术。",
+      "construction": "两级半构型：芯一级 4 台 YF-21B、芯二级 1 台 YF-24，捆绑 4 个各装 1 台 YF-20B 的助推器。",
+      "stageDetail": [
+        {
+          "name": "助推器",
+          "count": "4 个",
+          "engine": "YF-20B ×1/个",
+          "thrust": "75 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 128 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "YF-21B ×4",
+          "thrust": "296 吨（海平面）",
+          "isp": "260 秒（海平面）",
+          "burnTime": "约 145 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "YF-24 ×1",
+          "thrust": "75 吨（真空）",
+          "isp": "292 秒（真空）",
+          "burnTime": "约 300 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.2 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "1988",
+          "desc": "立项研制"
+        },
+        {
+          "year": "1990",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "1995",
+          "desc": "最后一次发射后逐步退役"
+        }
+      ]
     },
     {
       "id": "long-march-2f",
@@ -1336,7 +1849,78 @@
       "description": "中国第一型运载火箭，1970年成功发射东方红一号卫星，开启中国航天时代。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-1.jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_1",
-      "flag": "🇨🇳"
+      "flag": "🇨🇳",
+      "overview": "长征一号是中国第一枚自主研制的运载火箭，三级构型（前两级液体、第三级固体）。全箭长 29.9 米，起飞质量 81.6 吨，近地轨道运力 300 公斤。1970 年 4 月 24 日将东方红一号卫星送入轨道，使中国成为第五个独立发射卫星的国家。",
+      "development": "1965 年开始研制，以东风四号导弹为基础加装固体第三级。1970 年 4 月 24 日首飞成功，东方红一号卫星入轨并播放《东方红》乐曲。1971 年 3 月 3 日第二次发射实践一号科学卫星。此后退役，共发射 2 次。",
+      "features": [
+        "中国第一枚运载火箭",
+        "将东方红一号送入轨道",
+        "三级构型：两级液体 + 一级固体",
+        "仅发射 2 次即退役"
+      ],
+      "timeline": [
+        {
+          "date": "1965",
+          "event": "开始研制"
+        },
+        {
+          "date": "1970-04-24",
+          "event": "首飞成功，东方红一号入轨"
+        },
+        {
+          "date": "1971-03-03",
+          "event": "发射实践一号科学卫星"
+        }
+      ],
+      "agency": "中国运载火箭技术研究院（航天科技集团一院）",
+      "launchSite": "酒泉卫星发射中心（甘肃）",
+      "serviceStatus": "退役",
+      "purpose": "发射中国第一颗人造地球卫星东方红一号，实现中国航天零的突破。",
+      "construction": "三级构型：一级 4 台 YF-2A（并联 YF-20）、二级 1 台 YF-3、三级 1 台 GF-02 固体发动机。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "1 级",
+          "engine": "YF-2A ×4",
+          "thrust": "104 吨（海平面）",
+          "isp": "249 秒（海平面）",
+          "burnTime": "约 130 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "YF-3 ×1",
+          "thrust": "32 吨（真空）",
+          "isp": "290 秒（真空）",
+          "burnTime": "约 102 秒"
+        },
+        {
+          "name": "三级",
+          "count": "1 级",
+          "engine": "GF-02 固体 ×1",
+          "thrust": "18 吨（真空）",
+          "isp": "—",
+          "burnTime": "约 40 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "1.65 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "1965",
+          "desc": "开始研制"
+        },
+        {
+          "year": "1970",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "1971",
+          "desc": "第二次发射后退役"
+        }
+      ]
     },
     {
       "id": "long-march-2c-sm",
@@ -1536,31 +2120,6 @@
       "description": "长征八号仅芯级构型，用于执行小型载荷发射任务。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-8-(core-only).jpg",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_8",
-      "flag": "🇨🇳"
-    },
-    {
-      "id": "long-march-(unknown-variant)",
-      "name": "Long March",
-      "nameEn": "Long March",
-      "family": "Long March",
-      "variant": "",
-      "manufacturer": "China Aerospace Science and Technology Corporation",
-      "country": "中国",
-      "status": "在役",
-      "height": null,
-      "diameter": null,
-      "launchMass": null,
-      "leo": null,
-      "gto": null,
-      "stages": null,
-      "maidenFlight": null,
-      "launchCost": null,
-      "totalLaunches": 0,
-      "successLaunches": 0,
-      "failLaunches": 0,
-      "description": "长征系列运载火箭，具体型号未知。",
-      "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/long-march-(unknown-variant).jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_(rocket_family)",
       "flag": "🇨🇳"
     },
     {
