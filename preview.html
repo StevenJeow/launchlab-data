@@ -71,6 +71,14 @@
   .kv-v.empty { color: #c0c4cc; }
   .sec-title { font-size: 13px; color: #8a8f99; margin: 18px 0 8px; }
   .desc-full { font-size: 13.5px; line-height: 1.7; color: #333; }
+  .feat-list { }
+  .feat { font-size: 13px; line-height: 1.9; color: #333; padding-left: 2px; }
+  .tl { position: relative; padding-left: 16px; border-left: 2px solid #e8eaef; margin-left: 4px; }
+  .tl-item { position: relative; padding: 0 0 16px 8px; }
+  .tl-item:last-child { padding-bottom: 0; }
+  .tl-dot { position: absolute; left: -21px; top: 5px; width: 8px; height: 8px; border-radius: 4px; background: #1a1a1a; }
+  .tl-date { font-size: 11.5px; color: #8a8f99; font-weight: 600; }
+  .tl-text { font-size: 13px; color: #333; line-height: 1.6; margin-top: 2px; }
   .close {
     position: sticky; top: 0; float: right; width: 30px; height: 30px; border-radius: 15px;
     background: #f2f4f7; color: #666; text-align: center; line-height: 30px; font-size: 17px;
@@ -80,7 +88,7 @@
 </head>
 <body>
 <div class="head">
-  <h1>LaunchLab 数据审核 <span style="font-size:11px;color:#b0b5bd;font-weight:400">v2</span></h1>
+  <h1>LaunchLab 数据审核 <span style="font-size:11px;color:#b0b5bd;font-weight:400">v3</span></h1>
   <p id="sub">加载中…</p>
 </div>
 <div class="filters" id="filters"></div>
@@ -181,8 +189,21 @@ function openDetail(r) {
           <div class="sheet-en">${r.nameEn || ''}</div>
         </div>
       </div>
-      <div class="sec-title">简介</div>
+      <div class="sec-title">一句话简介</div>
       <div class="desc-full">${r.description || '（无简介）'}</div>
+      ${r.overview ? `<div class="sec-title">概述</div><div class="desc-full">${r.overview}</div>` : ''}
+      ${r.development ? `<div class="sec-title">研制历程</div><div class="desc-full">${r.development}</div>` : ''}
+      ${(r.features && r.features.length) ? `
+        <div class="sec-title">技术特点</div>
+        <div class="feat-list">${r.features.map(f => `<div class="feat">· ${f}</div>`).join('')}</div>` : ''}
+      ${(r.timeline && r.timeline.length) ? `
+        <div class="sec-title">发展时间线</div>
+        <div class="tl">${r.timeline.map(t => `
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-date">${t.date}</div>
+            <div class="tl-text">${t.event}</div>
+          </div>`).join('')}</div>` : ''}
       <div class="sec-title">全部字段</div>
       <div class="kv">
         ${rows.map(([k, val]) => `
