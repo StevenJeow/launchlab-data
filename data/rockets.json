@@ -1972,7 +1972,56 @@
       "failLaunches": 0,
       "description": "欧洲新一代运载火箭，接替阿丽亚娜5，采用模块化设计降低发射成本。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/ariane-6.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Ariane_6"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ariane_6",
+      "agency": "欧洲航天局 ESA／阿丽亚娜空间公司 Arianespace",
+      "launchSite": "库鲁航天中心 ELA-4（法属圭亚那）",
+      "serviceStatus": "在役",
+      "purpose": "接替阿丽亚娜5的新一代欧洲运载火箭，采用模块化设计降低发射成本，承担商业卫星、政府载荷和星座组网发射。",
+      "construction": "模块化两级构型：芯级 1 台 Vulcain 2.1 氢氧发动机，可捆绑 2 或 4 枚 P120C 固体助推器；上面级可选 Vinci 氢氧级或固体级。",
+      "stageDetail": [
+        {
+          "name": "固体助推器 P120C",
+          "count": "2 或 4 枚",
+          "engine": "P120C",
+          "thrust": "2×450 吨（海平面）",
+          "isp": "278 秒（海平面）",
+          "burnTime": "约 135 秒"
+        },
+        {
+          "name": "芯级 LLPM",
+          "count": "1 级",
+          "engine": "Vulcain 2.1 ×1",
+          "thrust": "135 吨（真空）",
+          "isp": "—",
+          "burnTime": "约 460 秒"
+        },
+        {
+          "name": "上面级 ULPM",
+          "count": "1 级",
+          "engine": "Vinci ×1",
+          "thrust": "18 吨（真空）",
+          "isp": "457 秒（真空）",
+          "burnTime": "可多次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "5.4 米",
+        "length": "20 米"
+      },
+      "iterations": [
+        {
+          "year": "2014",
+          "desc": "正式立项，确定模块化方案"
+        },
+        {
+          "year": "2024",
+          "desc": "首飞成功"
+        },
+        {
+          "year": "2025",
+          "desc": "进入常态化商业发射"
+        }
+      ]
     },
     {
       "id": "soyuz-2-1a",
@@ -2125,7 +2174,52 @@
       "failLaunches": 4,
       "description": "Rocket Lab 研制的小型运载火箭，采用电泵发动机，主打小卫星专属发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/electron.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
+      "agency": "Rocket Lab（火箭实验室）",
+      "launchSite": "新西兰马希亚半岛 LC-1 / 美国弗吉尼亚 LC-2",
+      "serviceStatus": "现役",
+      "purpose": "小型专用运载火箭，面向小卫星快速、高频、专属发射需求，是小型运载市场的领先产品。",
+      "construction": "两级构型：一级 9 台 Rutherford 电泵液氧煤油发动机，二级 1 台 Rutherford Vacuum。箭体大量采用碳纤维复合材料。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "1 级",
+          "engine": "Rutherford ×9",
+          "thrust": "22 吨（海平面）",
+          "isp": "303 秒（真空）",
+          "burnTime": "约 150 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "Rutherford Vacuum ×1",
+          "thrust": "2.6 吨（真空）",
+          "isp": "343 秒（真空）",
+          "burnTime": "约 330 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "1.2 米",
+        "length": "2.5 米"
+      },
+      "iterations": [
+        {
+          "year": "2017",
+          "desc": "首飞（部分成功）"
+        },
+        {
+          "year": "2018",
+          "desc": "首次商业发射成功"
+        },
+        {
+          "year": "2020",
+          "desc": "首次实现一级海上回收"
+        },
+        {
+          "year": "2024",
+          "desc": "Neutron 中型火箭研制推进"
+        }
+      ]
     },
     {
       "id": "new-glenn",
@@ -2212,7 +2306,56 @@
       "failLaunches": 0,
       "description": "NASA 为重返月球研制的新一代重型运载火箭，用于阿尔忒弥斯计划。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/sls.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Space_Launch_System"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Space_Launch_System",
+      "agency": "NASA（美国国家航空航天局）",
+      "launchSite": "肯尼迪航天中心 LC-39B（佛罗里达）",
+      "serviceStatus": "在役",
+      "purpose": "NASA 阿尔忒弥斯重返月球计划专用重型火箭，负责发射猎户座飞船执行载人绕月与登月任务。",
+      "construction": "由航天飞机遗产技术发展而来：芯级 4 台 RS-25 氢氧发动机，捆绑 2 枚五段式固体助推器，上面级为 ICPS（Block 1）。",
+      "stageDetail": [
+        {
+          "name": "固体助推器",
+          "count": "2 枚",
+          "engine": "五段式 SRB ×2",
+          "thrust": "2×1600 吨（海平面）",
+          "isp": "269 秒（海平面）",
+          "burnTime": "约 126 秒"
+        },
+        {
+          "name": "芯级",
+          "count": "1 级",
+          "engine": "RS-25 ×4",
+          "thrust": "4×190 吨（海平面）",
+          "isp": "366 秒（海平面）/ 452 秒（真空）",
+          "burnTime": "约 500 秒"
+        },
+        {
+          "name": "上面级 ICPS",
+          "count": "1 级",
+          "engine": "RL10B-2 ×1",
+          "thrust": "11 吨（真空）",
+          "isp": "462 秒（真空）",
+          "burnTime": "约 1125 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "8.4 米",
+        "length": "—（载荷适配器）"
+      },
+      "iterations": [
+        {
+          "year": "2011",
+          "desc": "项目启动"
+        },
+        {
+          "year": "2022",
+          "desc": "阿尔忒弥斯1号首飞，无人绕月成功"
+        },
+        {
+          "year": "2026",
+          "desc": "计划执行阿尔忒弥斯2号载人绕月"
+        }
+      ]
     },
     {
       "id": "h-2a",
@@ -2237,7 +2380,60 @@
       "failLaunches": 1,
       "description": "日本宇宙航空研究开发机构（JAXA）研制的主力运载火箭。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/h-2a.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/H-IIA"
+      "wikiUrl": "https://en.wikipedia.org/wiki/H-IIA",
+      "agency": "日本宇宙航空研究开发机构 JAXA／三菱重工",
+      "launchSite": "种子岛宇宙中心（鹿儿岛）",
+      "serviceStatus": "现役（逐步由 H3 接替）",
+      "purpose": "日本主力大型运载火箭，承担科学卫星、气象卫星、月球探测器和商业载荷发射。",
+      "construction": "二级构型：芯级 1 台 LE-7A 氢氧发动机，捆绑 2 或 4 枚 SRB-A 固体助推器（202 型为 2 枚）；二级 1 台 LE-5B 氢氧发动机。",
+      "stageDetail": [
+        {
+          "name": "固体助推器 SRB-A",
+          "count": "2 枚（202 型）",
+          "engine": "SRB-A ×2",
+          "thrust": "2×230 吨（海平面）",
+          "isp": "280 秒（海平面）",
+          "burnTime": "约 100 秒"
+        },
+        {
+          "name": "芯一级",
+          "count": "1 级",
+          "engine": "LE-7A ×1",
+          "thrust": "110 吨（海平面）",
+          "isp": "440 秒（真空）",
+          "burnTime": "约 390 秒"
+        },
+        {
+          "name": "芯二级",
+          "count": "1 级",
+          "engine": "LE-5B ×1",
+          "thrust": "14 吨（真空）",
+          "isp": "447 秒（真空）",
+          "burnTime": "约 530 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.07 米",
+        "length": "12 米"
+      },
+      "iterations": [
+        {
+          "year": "2001",
+          "desc": "H-IIA 202 首飞"
+        },
+        {
+          "year": "2007",
+          "desc": "发射月亮女神号月球探测器"
+        },
+        {
+          "year": "2014",
+          "desc": "发射隼鸟2号小行星探测器"
+        },
+        {
+          "year": "2023",
+          "desc": "H3 首飞后逐步接替"
+        }
+      ]
     },
     {
       "id": "gslv-mk3",
@@ -2262,7 +2458,60 @@
       "failLaunches": 0,
       "description": "印度空间研究组织（ISRO）研制的大型运载火箭，用于发射地球同步卫星和月船三号。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/gslv-mk3.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Geosynchronous_Satellite_Launch_Vehicle"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Geosynchronous_Satellite_Launch_Vehicle",
+      "agency": "印度空间研究组织 ISRO",
+      "launchSite": "萨蒂什·达万航天中心（斯里哈里科塔）",
+      "serviceStatus": "在役",
+      "purpose": "印度现役最大运载火箭，用于发射地球同步通信卫星和深空探测器，2023 年成功发射月船三号。",
+      "construction": "两级构型：芯级 2 台 S200 固体助推器，芯一级 1 台 L110 液体发动机，上面级 1 台 CE-20 氢氧发动机。",
+      "stageDetail": [
+        {
+          "name": "固体助推器 S200",
+          "count": "2 枚",
+          "engine": "S200 ×2",
+          "thrust": "2×500 吨（海平面）",
+          "isp": "274 秒（海平面）",
+          "burnTime": "约 130 秒"
+        },
+        {
+          "name": "芯一级 L110",
+          "count": "1 级",
+          "engine": "Vikas ×2",
+          "thrust": "2×80 吨（海平面）",
+          "isp": "293 秒（真空）",
+          "burnTime": "约 200 秒"
+        },
+        {
+          "name": "上面级 C25",
+          "count": "1 级",
+          "engine": "CE-20 ×1",
+          "thrust": "20 吨（真空）",
+          "isp": "443 秒（真空）",
+          "burnTime": "约 640 秒"
+        }
+      ],
+      "fairing": {
+        "diameter": "5 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "2014",
+          "desc": "首次亚轨道试飞（载人舱返回试验）"
+        },
+        {
+          "year": "2017",
+          "desc": "首次轨道发射"
+        },
+        {
+          "year": "2019",
+          "desc": "发射月船二号"
+        },
+        {
+          "year": "2023",
+          "desc": "发射月船三号，印度首次月面软着陆成功"
+        }
+      ]
     },
     {
       "id": "proton-m",
@@ -2287,7 +2536,64 @@
       "failLaunches": 3,
       "description": "俄罗斯研制的大型运载火箭，长期承担商业通信卫星发射。",
       "imageUrl": "https://stevenjeow.github.io/launchlab-data/images/proton-m.jpg",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Proton_M"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Proton_M",
+      "agency": "俄罗斯国家航天集团／赫鲁尼切夫国家航天科研生产中心",
+      "launchSite": "拜科努尔航天发射场（哈萨克斯坦）",
+      "serviceStatus": "现役",
+      "purpose": "俄罗斯大型运载火箭，长期承担商业通信卫星、国际空间站舱段和军用载荷发射。",
+      "construction": "三级构型：一级 6 台 RD-275M、二级 4 台 RD-0210、三级 1 台 RD-0213 + 1 台 RD-0214，可选配 Briz-M 上面级。",
+      "stageDetail": [
+        {
+          "name": "一级",
+          "count": "1 级",
+          "engine": "RD-275M ×6",
+          "thrust": "1000 吨（海平面）",
+          "isp": "285 秒（海平面）",
+          "burnTime": "约 120 秒"
+        },
+        {
+          "name": "二级",
+          "count": "1 级",
+          "engine": "RD-0210 ×4",
+          "thrust": "240 吨（真空）",
+          "isp": "327 秒（真空）",
+          "burnTime": "约 210 秒"
+        },
+        {
+          "name": "三级",
+          "count": "1 级",
+          "engine": "RD-0213 ×1 + RD-0214 ×1",
+          "thrust": "63 吨（真空）",
+          "isp": "325 秒（真空）",
+          "burnTime": "约 250 秒"
+        },
+        {
+          "name": "上面级 Briz-M",
+          "count": "可选",
+          "engine": "S5.98M ×1",
+          "thrust": "2 吨（真空）",
+          "isp": "326 秒（真空）",
+          "burnTime": "可多次点火"
+        }
+      ],
+      "fairing": {
+        "diameter": "4.35 米",
+        "length": "—"
+      },
+      "iterations": [
+        {
+          "year": "1965",
+          "desc": "质子号首飞"
+        },
+        {
+          "year": "2001",
+          "desc": "质子-M 首飞"
+        },
+        {
+          "year": "2023",
+          "desc": "持续执行国际空间站舱段发射任务"
+        }
+      ]
     },
     {
       "id": "energia",
