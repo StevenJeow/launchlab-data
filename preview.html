@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LaunchLab 数据审核</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f6f8; color: #1a1a1a; padding: 12px 12px 40px;
+  }
+  .head { padding: 8px 4px 14px; }
+  .head h1 { font-size: 19px; font-weight: 600; }
+  .head p { font-size: 12px; color: #8a8f99; margin-top: 5px; }
+  .filters { display: flex; gap: 8px; padding: 0 4px 14px; overflow-x: auto; }
+  .filters::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: 0 0 auto; padding: 7px 14px; border-radius: 16px; font-size: 13px;
+    background: #fff; color: #4a4f58; border: 1px solid #e3e5ea; cursor: pointer;
+  }
+  .chip.on { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+  .card {
+    display: flex; gap: 12px; background: #fff; border-radius: 12px;
+    padding: 12px; margin-bottom: 9px;
+  }
+  .card img {
+    width: 62px; height: 62px; border-radius: 9px; object-fit: cover;
+    background: #eef0f4; flex: 0 0 auto;
+  }
+  .body { flex: 1; min-width: 0; }
+  .row1 { display: flex; align-items: baseline; gap: 6px; }
+  .name { font-size: 15.5px; font-weight: 600; }
+  .flag { font-size: 15px; margin-left: auto; }
+  .en { font-size: 11px; color: #a0a5ae; margin-top: 1px; }
+  .desc {
+    font-size: 12px; color: #6b7280; margin-top: 6px; line-height: 1.5;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .tag {
+    font-size: 10.5px; padding: 2.5px 7px; border-radius: 5px;
+    background: #f2f4f7; color: #5c6370;
+  }
+  .tag.active { background: #e8f5e9; color: #2e7d32; }
+  .tag.retired { background: #f0f0f2; color: #8a8f99; }
+  .tag.dev { background: #fff4e5; color: #b26a00; }
+  .err { padding: 40px 16px; text-align: center; color: #b00; font-size: 14px; }
+  .loading { padding: 60px 0; text-align: center; color: #8a8f99; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="head">
+  <h1>LaunchLab 数据审核</h1>
+  <p id="sub">加载中…</p>
+</div>
+<div class="filters" id="filters"></div>
+<div id="list"><div class="loading">加载中…</div></div>
+
+<script>
+const URL = 'https://stevenjeow.github.io/launchlab-data/data/rockets.json';
+let ALL = [];
+let cur = 'all';
+
+function fmtNum(n) {
+  if (n === null || n === undefined || n === 0) return '—';
+  if (n >= 1000) return (n / 1000).toFixed(n >= 10000 ? 0 : 1) + ' 吨';
+  return n + ' kg';
+}
+
+function statusClass(s) {
+  if (s === '在役') return 'active';
+  if (s === '退役') return 'retired';
+  return 'dev';
+}
+
+function render() {
+  const list = document.getElementById('list');
+  const data = cur === 'all' ? ALL : ALL.filter(r => r.country === cur);
+  if (!data.length) { list.innerHTML = '<div class="err">没有数据</div>'; return; }
+
+  list.innerHTML = data.map(r => `
+    <div class="card">
+      <img src="${r.imageUrl || ''}" loading="lazy"
+           onerror="this.src='https://stevenjeow.github.io/launchlab-data/images/placeholder.jpg'">
+      <div class="body">
+        <div class="row1">
+          <div>
+            <div class="name">${r.name}</div>
+            <div class="en">${r.nameEn || ''}</div>
+          </div>
+          <div class="flag">${r.flag || ''}</div>
+        </div>
+        <div class="desc">${r.description || '（无简介）'}</div>
+        <div class="meta">
+          <span class="tag ${statusClass(r.status)}">${r.status}</span>
+          <span class="tag">LEO ${fmtNum(r.leo)}</span>
+          ${r.gto ? `<span class="tag">GTO ${fmtNum(r.gto)}</span>` : ''}
+          ${r.height ? `<span class="tag">高 ${r.height} m</span>` : ''}
+          <span class="tag">发射 ${r.totalLaunches || 0} 次</span>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function buildFilters() {
+  const countries = [...new Set(ALL.map(r => r.country))];
+  const el = document.getElementById('filters');
+  const items = [{ k: 'all', t: `全部 ${ALL.length}` }]
+    .concat(countries.map(c => ({ k: c, t: `${c} ${ALL.filter(r => r.country === c).length}` })));
+  el.innerHTML = items.map(i =>
+    `<div class="chip ${i.k === cur ? 'on' : ''}" data-k="${i.k}">${i.t}</div>`
+  ).join('');
+  el.querySelectorAll('.chip').forEach(c => {
+    c.onclick = () => { cur = c.dataset.k; buildFilters(); render(); };
+  });
+}
+
+fetch(URL)
+  .then(r => r.json())
+  .then(d => {
+    ALL = d.rockets || [];
+    document.getElementById('sub').textContent =
+      `共 ${ALL.length} 款 · 更新于 ${d.updated || '—'} · 数据源 ${d.source || '—'}`;
+    buildFilters();
+    render();
+  })
+  .catch(e => {
+    document.getElementById('list').innerHTML =
+      `<div class="err">加载失败：${e.message}<br><br>请检查网络后刷新</div>`;
+  });
+</script>
+</body>
+</html>
