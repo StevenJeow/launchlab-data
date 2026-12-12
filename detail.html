@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>长征二号丁 · LaunchLab</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background:#f5f6f8; color:#1a1a1a;
+  }
+  .phone { max-width:480px; margin:0 auto; background:#fff; min-height:100vh; position:relative; }
+  /* 顶栏 */
+  .nav {
+    position:sticky; top:0; z-index:20; height:56px; display:flex; align-items:center;
+    background:rgba(255,255,255,.92); backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid #eef0f4; padding:0 12px;
+  }
+  .nav .back {
+    width:40px; height:40px; border-radius:50%; border:none; background:#f0f2f5;
+    font-size:22px; line-height:1; color:#1a1a1a; display:flex; align-items:center;
+    justify-content:center; cursor:pointer; flex:0 0 auto;
+  }
+  .nav h1 { flex:1; text-align:center; font-size:17px; font-weight:600; padding:0 60px; }
+  .nav .ph { width:40px; flex:0 0 auto; }
+  /* hero */
+  .hero { position:relative; width:100%; height:240px; background:#eef0f4; overflow:hidden; cursor:zoom-in; }
+  .hero img { width:100%; height:100%; object-fit:cover; display:block; }
+  .badge {
+    position:absolute; right:12px; bottom:12px; font-size:12px; color:#fff;
+    background:rgba(0,0,0,.45); border-radius:10px; padding:3px 9px; backdrop-filter:blur(4px);
+  }
+  /* 简介 */
+  .intro { padding:14px 16px 0; }
+  .row1 { display:flex; align-items:center; gap:8px; }
+  .chip { font-size:12px; color:#fff; background:#12B76A; border-radius:10px; padding:3px 10px; flex:0 0 auto; }
+  .en { font-size:12px; color:#667085; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .desc { font-size:14px; line-height:1.6; color:#475467; margin-top:10px; }
+  /* 正文 */
+  .md { padding:6px 16px 48px; }
+  .md h2 {
+    font-size:17px; font-weight:700; color:#101828; margin:22px 0 10px;
+    padding-left:10px; border-left:3px solid #0b3d92;
+  }
+  .md p { font-size:14px; line-height:1.75; color:#344054; margin-bottom:10px; }
+  /* 表格 */
+  .tbl-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; margin-bottom:6px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid #eef0f4; }
+  th { background:#f7f8fa; color:#667085; font-weight:500; white-space:nowrap; }
+  td { color:#344054; }
+  table.kv td:first-child { color:#667085; width:44%; }
+  table.stage { min-width:620px; }
+  table.stage td { white-space:nowrap; }
+  /* 成功率 */
+  .rate-box { background:#f7f8fa; border-radius:12px; padding:14px; margin:8px 0 4px; }
+  .rate-top { display:flex; justify-content:space-between; font-size:13px; color:#667085; }
+  .rate-top b { font-size:15px; color:#101828; }
+  .bar { height:6px; border-radius:3px; background:#eaecf0; margin:9px 0 7px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:#12B76A; border-radius:3px; }
+  .rate-sub { font-size:11px; color:#98a2b3; }
+  /* 时间轴 */
+  .tl { list-style:none; }
+  .tl li { display:flex; gap:10px; position:relative; padding-bottom:16px; }
+  .tl li:not(:last-child)::before {
+    content:""; position:absolute; left:4px; top:14px; bottom:0; width:1px; background:#e3e5ea;
+  }
+  .tl .dot { width:9px; height:9px; border-radius:50%; background:#0b3d92; margin-top:4px; flex:0 0 auto; }
+  .tl-date { font-size:12px; color:#0b3d92; }
+  .tl-event { font-size:14px; color:#344054; margin-top:2px; line-height:1.5; }
+  /* 特点 */
+  .feat { list-style:none; }
+  .feat li { font-size:14px; line-height:1.7; color:#344054; padding-left:16px; position:relative; margin-bottom:6px; }
+  .feat li::before { content:"•"; position:absolute; left:2px; color:#0b3d92; }
+  /* 全屏 */
+  .lb {
+    position:fixed; inset:0; background:#000; z-index:99; display:none;
+    align-items:center; justify-content:center;
+  }
+  .lb.on { display:flex; }
+  .lb img { max-width:100%; max-height:100%; object-fit:contain; }
+  .lb .close {
+    position:absolute; top:16px; right:16px; width:40px; height:40px; border-radius:50%;
+    background:rgba(255,255,255,.15); color:#fff; border:none; font-size:18px; cursor:pointer;
+  }
+  .foot { padding:0 16px 40px; font-size:11px; color:#98a2b3; }
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="nav">
+    <button class="back" onclick="history.back()">‹</button>
+    <h1>长征二号丁</h1>
+    <span class="ph"></span>
+  </div>
+
+  <div class="hero" onclick="openLb()">
+    <img src="https://stevenjeow.github.io/launchlab-data/images/long-march-2d.jpg" alt="长征二号丁">
+    <span class="badge">1 / 1</span>
+  </div>
+
+  <div class="intro">
+    <div class="row1">
+      <span class="chip">在役</span>
+      <span class="en">🇨🇳 Long March 2D</span>
+    </div>
+    <p class="desc">中国两级液体运载火箭，主要用于发射低轨和太阳同步轨道卫星。可靠性高、发射频次大，是中国现役发射次数最多的火箭之一。</p>
+  </div>
+
+  <div class="md">
+    <h2>概览</h2>
+    <p>长征二号丁是两级常规液体运载火箭，以高可靠性著称，被称为中国「金牌火箭」。全箭长 41 米，起飞质量 250 吨，近地轨道运力 3.1 吨，太阳同步轨道运力 1.3 吨。自 1992 年首飞以来保持极高的发射成功率。</p>
+
+    <h2>研制历程</h2>
+    <p>在长征四号甲基础上去掉三级研制，1990 年开始研制，1992 年 8 月 9 日首飞成功。此后长期承担遥感卫星、实践系列科学卫星、商业卫星发射任务，是中国发射次数最多的火箭型号之一。2018 年创下一年 8 次发射的纪录。</p>
+
+    <h2>构型与动力</h2>
+    <p>两级构型：芯一级 4 台 YF-21C、芯二级 1 台 YF-24C（YF-22E 主机 + 4 台 YF-23C 游动发动机）。全部使用常规推进剂（四氧化二氮/偏二甲肼）。</p>
+
+    <h2>任务定位</h2>
+    <p>承担遥感卫星、科学试验卫星、商业卫星的太阳同步轨道发射任务，是中国对地观测卫星网的主力运载工具。</p>
+
+    <h2>基本参数</h2>
+    <div class="tbl-wrap">
+      <table class="kv"><tr><td>箭体高度</td><td>41.1 m</td></tr>
+<tr><td>箭体直径</td><td>3.35 m</td></tr>
+<tr><td>起飞质量</td><td>250 t</td></tr>
+<tr><td>级数</td><td>2 级</td></tr>
+<tr><td>近地轨道运力</td><td>4000 kg</td></tr>
+<tr><td>太阳同步轨道运力</td><td>1300 kg</td></tr>
+<tr><td>首飞时间</td><td>1992-08-09</td></tr>
+<tr><td>发射场</td><td>酒泉卫星发射中心 / 太原卫星发射中心</td></tr>
+<tr><td>研制单位</td><td>上海航天技术研究院（航天科技集团八院）</td></tr></table>
+    </div>
+
+    <h2>各级参数</h2>
+    <div class="tbl-wrap">
+      <table class="stage">
+        <tr><th>级</th><th>数量</th><th>发动机</th><th>推力</th><th>比冲</th><th>工作时间</th></tr>
+        <tr><td>芯一级</td><td>1 级</td><td>YF-21C ×4</td><td>296 吨（海平面）</td><td>260 秒（海平面）</td><td>约 145 秒</td></tr>
+<tr><td>芯二级</td><td>1 级</td><td>YF-24C（YF-22E + YF-23C ×4）</td><td>75 吨 + 游机 4×4.7 吨（真空）</td><td>292 秒（真空）</td><td>约 300 秒</td></tr>
+      </table>
+    </div>
+
+    <h2>发射成功率</h2>
+    <div class="rate-box">
+      <div class="rate-top"><span>累计发射 104 次</span><b>99%</b></div>
+      <div class="bar"><i style="width:99%"></i></div>
+      <div class="rate-sub">成功 103 · 失败 1</div>
+    </div>
+
+    <h2>关键节点</h2>
+    <ul class="tl"><li><span class="dot"></span><div class="tl-body"><div class="tl-date">1992-08-09</div><div class="tl-event">首飞成功</div></div></li>
+<li><span class="dot"></span><div class="tl-body"><div class="tl-date">2012</div><div class="tl-event">发射实践十一号系列卫星</div></div></li>
+<li><span class="dot"></span><div class="tl-body"><div class="tl-date">2018</div><div class="tl-event">一年完成 8 次发射</div></div></li>
+<li><span class="dot"></span><div class="tl-body"><div class="tl-date">2020</div><div class="tl-event">发射高分九号系列遥感卫星</div></div></li></ul>
+
+    <h2>主要特点</h2>
+    <ul class="feat"><li>发射成功率极高，被誉为「金牌火箭」</li>
+<li>两级常规推进剂构型，成本低</li>
+<li>中国发射频次最高的型号之一</li>
+<li>可配 YZ-3 上面级执行多星部署</li>
+<li>可选配 YZ-3 上面级执行多星部署</li></ul>
+  </div>
+
+  <div class="foot">数据更新：2026-12-06 · LaunchLab</div>
+</div>
+
+<div class="lb" id="lb" onclick="closeLb(event)">
+  <button class="close" onclick="closeLb(event)">✕</button>
+  <img id="lbimg" src="" alt="">
+</div>
+
+<script>
+function openLb() {
+  var src = document.querySelector('.hero img').src;
+  document.getElementById('lbimg').src = src;
+  document.getElementById('lb').classList.add('on');
+}
+function closeLb(ev) {
+  if (ev) ev.stopPropagation();
+  document.getElementById('lb').classList.remove('on');
+}
+</script>
+</body>
+</html>
