@@ -5334,8 +5334,11 @@
           "status": "研制中"
         }
       ],
-      "images": [],
-      "family": "Long March"
+      "images": [
+        "https://data.launchlab.stevenjeow.com/images/long-march-9a.jpg"
+      ],
+      "family": "Long March",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9a.jpg"
     },
     {
       "id": "long-march-9b",
@@ -5433,8 +5436,11 @@
           "status": "研制中"
         }
       ],
-      "images": [],
-      "family": "Long March"
+      "images": [
+        "https://data.launchlab.stevenjeow.com/images/long-march-9b.jpg"
+      ],
+      "family": "Long March",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9b.jpg"
     }
   ]
 }
