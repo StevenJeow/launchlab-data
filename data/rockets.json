@@ -4523,7 +4523,7 @@
       "leo": 105000,
       "gto": null,
       "stages": 2,
-      "maidenFlight": null,
+      "maidenFlight": "2022-11-16",
       "launchCost": "2000000000",
       "totalLaunches": 0,
       "successLaunches": 0,
@@ -4606,7 +4606,7 @@
         "https://data.launchlab.stevenjeow.com/images/sls.jpg"
       ],
       "lto": 27000,
-      "dataNote": "TLI 27 t（NASA Block 1 官方）"
+      "dataNote": "TLI 27 t（NASA Block 1 官方） 研发始于 2011 年，原定 2017 年首飞，实际 2022 年 11 月 16 日 Artemis 1 首飞，研制周期约 11 年，总耗资超 200 亿美元。"
     },
     {
       "id": "starship",
