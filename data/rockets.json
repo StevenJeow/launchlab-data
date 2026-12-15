@@ -2919,7 +2919,7 @@
           "count": "可回收",
           "engine": "YF-100K ×7",
           "thrust": "约 8750 千牛 / 890 吨（海平面）",
-          "isp": "—",
+          "isp": "301.8 秒（海平面）",
           "burnTime": "约 227 秒"
         },
         {
@@ -3020,17 +3020,17 @@
         {
           "name": "一级",
           "count": "可回收",
-          "engine": "液氧甲烷发动机 ×多台",
-          "thrust": "—",
-          "isp": "—",
+          "engine": "龙云 LY-70 液氧甲烷 ×7",
+          "thrust": "7×80 吨（海平面，单台 785 kN）",
+          "isp": "293.9 秒（海平面）",
           "burnTime": "—"
         },
         {
           "name": "二级",
           "count": "1 级",
-          "engine": "液氧甲烷发动机",
-          "thrust": "—",
-          "isp": "—",
+          "engine": "YF-209V 真空型液氧甲烷 ×1",
+          "thrust": "96 吨（真空）",
+          "isp": "353 秒（真空）",
           "burnTime": "—"
         }
       ],
@@ -3062,7 +3062,8 @@
       ],
       "images": [
         "https://data.launchlab.stevenjeow.com/images/long-march-12a.jpg"
-      ]
+      ],
+      "dataNote": "发动机：一级 7 台龙云 LY-70（785 kN/台，海平面比冲 293.9 s），二级 1 台 YF-209V（真空 96 t，353 s）。"
     },
     {
       "id": "long-march-12b",
@@ -3212,23 +3213,23 @@
           "count": "21 台发动机",
           "engine": "YF-100K ×21",
           "thrust": "约 2678 吨（海平面）",
-          "isp": "—",
+          "isp": "301.8 秒（海平面）",
           "burnTime": "约 160 秒"
         },
         {
           "name": "二级",
           "count": "1 级",
           "engine": "YF-100M ×2",
-          "thrust": "—",
-          "isp": "—",
+          "thrust": "2×145 吨（真空）",
+          "isp": "349.8 秒（真空）",
           "burnTime": "—"
         },
         {
           "name": "三级",
           "count": "1 级",
           "engine": "YF-75E ×3",
-          "thrust": "—",
-          "isp": "—",
+          "thrust": "3×9 吨（真空）",
+          "isp": "约 448 秒（真空）",
           "burnTime": "—"
         }
       ],
@@ -3320,16 +3321,16 @@
           "name": "一级",
           "count": "可回收",
           "engine": "YF-100K ×7",
-          "thrust": "—",
-          "isp": "—",
+          "thrust": "7×125 吨（海平面）",
+          "isp": "301.8 秒（海平面）",
           "burnTime": "—"
         },
         {
           "name": "二级",
           "count": "1 级",
           "engine": "YF-100M ×2",
-          "thrust": "—",
-          "isp": "—",
+          "thrust": "2×145 吨（真空）",
+          "isp": "349.8 秒（真空）",
           "burnTime": "—"
         }
       ],
@@ -5190,16 +5191,16 @@
           "name": "二级",
           "count": "1 级",
           "engine": "YF-215 真空型 ×5",
-          "thrust": "—",
-          "isp": "—",
+          "thrust": "5×200 吨（真空）",
+          "isp": "341 秒（真空）",
           "burnTime": "—"
         },
         {
           "name": "三级",
           "count": "1 级",
           "engine": "YF-79 氢氧 ×4",
-          "thrust": "—",
-          "isp": "—",
+          "thrust": "4×25 吨（真空）",
+          "isp": "约 450 秒（真空）",
           "burnTime": "—"
         }
       ],
