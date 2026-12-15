@@ -249,13 +249,13 @@
       "manufacturer": "China Aerospace Science and Technology Corporation",
       "country": "中国",
       "status": "在役",
-      "height": null,
-      "diameter": null,
-      "launchMass": null,
+      "height": 48,
+      "diameter": 3.35,
+      "launchMass": 250,
       "leo": null,
       "gto": null,
       "stages": 3,
-      "maidenFlight": "2006-04-26",
+      "maidenFlight": "2006-04-27",
       "launchCost": null,
       "totalLaunches": 60,
       "successLaunches": 58,
@@ -1053,8 +1053,8 @@
       "country": "中国",
       "status": "在役",
       "height": 60.13,
-      "diameter": null,
-      "launchMass": null,
+      "diameter": 3.35,
+      "launchMass": 573,
       "leo": null,
       "gto": 7000,
       "stages": null,
@@ -1278,9 +1278,9 @@
       "manufacturer": "China Aerospace Science and Technology Corporation",
       "country": "中国",
       "status": "在役",
-      "height": null,
-      "diameter": null,
-      "launchMass": null,
+      "height": 54.8,
+      "diameter": 3.35,
+      "launchMass": 343,
       "leo": null,
       "gto": 3800,
       "stages": null,
@@ -2658,9 +2658,9 @@
       "manufacturer": "China Aerospace Science and Technology Corporation",
       "country": "中国",
       "status": "退役",
-      "height": null,
-      "diameter": null,
-      "launchMass": null,
+      "height": 29.46,
+      "diameter": 2.25,
+      "launchMass": 81.5,
       "leo": 300,
       "gto": null,
       "stages": null,
@@ -3898,7 +3898,7 @@
       "height": 57.7,
       "diameter": 5.4,
       "launchMass": 780,
-      "leo": null,
+      "leo": 21000,
       "gto": 10500,
       "stages": 2,
       "maidenFlight": "2002-12-11",
@@ -4012,7 +4012,7 @@
       "status": "在役",
       "height": 63.0,
       "diameter": 5.4,
-      "launchMass": null,
+      "launchMass": 860,
       "leo": 21650,
       "gto": 11500,
       "stages": 2,
@@ -4519,7 +4519,7 @@
       "status": "在役",
       "height": 98.0,
       "diameter": 7.0,
-      "launchMass": null,
+      "launchMass": 1500,
       "leo": 45000,
       "gto": 13000,
       "stages": 2,
@@ -4917,9 +4917,9 @@
       "country": "俄罗斯",
       "flag": "🇷🇺",
       "status": "在役",
-      "height": null,
-      "diameter": null,
-      "launchMass": null,
+      "height": 56.2,
+      "diameter": 4.1,
+      "launchMass": 705,
       "leo": 23000,
       "gto": 6900,
       "stages": null,
@@ -5245,7 +5245,8 @@
         "https://data.launchlab.stevenjeow.com/images/long-march-9.jpg"
       ],
       "family": "Long March",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9.jpg"
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9.jpg",
+      "description": "中国正在研制的重型运载火箭，近地轨道运力百吨级，面向载人登月、深空探测等国家重大工程。"
     },
     {
       "id": "long-march-9a",
@@ -5338,7 +5339,8 @@
         "https://data.launchlab.stevenjeow.com/images/long-march-9a.jpg"
       ],
       "family": "Long March",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9a.jpg"
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9a.jpg",
+      "description": "长征九号的两级衍生构型，取消三级、一级可回收复用，与长九共用一级模块。"
     },
     {
       "id": "long-march-9b",
@@ -5440,7 +5442,8 @@
         "https://data.launchlab.stevenjeow.com/images/long-march-9b.jpg"
       ],
       "family": "Long March",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9b.jpg"
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9b.jpg",
+      "description": "长征九号的两级完全重复使用构型，一级二级均可回收，面向低成本大规模发射。"
     }
   ]
 }
