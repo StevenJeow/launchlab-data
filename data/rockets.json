@@ -1962,7 +1962,10 @@
       ],
       "images": [
         "https://data.launchlab.stevenjeow.com/images/long-march-5.jpg"
-      ]
+      ],
+      "lto": 8350,
+      "mto": 5200,
+      "dataNote": "TLO ≥8.35 t、TMI ≥5.2 t（官方口径）"
     },
     {
       "id": "long-march-2e",
@@ -3261,7 +3264,9 @@
       ],
       "images": [
         "https://data.launchlab.stevenjeow.com/images/long-march-10.jpg"
-      ]
+      ],
+      "lto": 27000,
+      "dataNote": "LTO ≥27 t（官方口径）"
     },
     {
       "id": "long-march-10a",
@@ -3566,7 +3571,9 @@
       ],
       "images": [
         "https://data.launchlab.stevenjeow.com/images/falcon-heavy.jpg"
-      ]
+      ],
+      "lto": 16800,
+      "dataNote": "TLI 16.8 t（SpaceX 官方）"
     },
     {
       "id": "starship",
@@ -3669,7 +3676,9 @@
       ],
       "images": [
         "https://data.launchlab.stevenjeow.com/images/starship.jpg"
-      ]
+      ],
+      "mto": 100000,
+      "dataNote": "火星 100 t（规划值）"
     },
     {
       "id": "saturn-v",
@@ -4691,7 +4700,9 @@
       ],
       "images": [
         "https://data.launchlab.stevenjeow.com/images/sls.jpg"
-      ]
+      ],
+      "lto": 27000,
+      "dataNote": "TLI 27 t（NASA Block 1 官方）"
     },
     {
       "id": "h-2a",
