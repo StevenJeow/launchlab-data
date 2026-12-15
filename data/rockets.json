@@ -3076,7 +3076,7 @@
       "status": "在役",
       "height": 72.0,
       "diameter": 4.37,
-      "launchMass": null,
+      "launchMass": 670,
       "leo": 20000,
       "gto": null,
       "stages": 2,
@@ -3116,17 +3116,17 @@
         {
           "name": "一子级",
           "count": "1 级",
-          "engine": "YF-102R ×9",
-          "thrust": "—",
-          "isp": "—",
+          "engine": "YF-102R 液氧煤油 ×9（可复用）",
+          "thrust": "9×92 吨（海平面，单台 900 kN）",
+          "isp": "282 秒（海平面）",
           "burnTime": "—"
         },
         {
           "name": "二子级",
           "count": "1 级",
-          "engine": "YF-102RV ×1（高空型）",
-          "thrust": "—",
-          "isp": "—",
+          "engine": "YF-102V 真空型液氧煤油 ×1",
+          "thrust": "72 吨（真空，710 kN）",
+          "isp": "327 秒（真空）",
           "burnTime": "—"
         }
       ],
@@ -3154,7 +3154,8 @@
       ],
       "images": [
         "https://data.launchlab.stevenjeow.com/images/long-march-12b.jpg"
-      ]
+      ],
+      "dataNote": "发动机：一级 9 台 YF-102R（900 kN/台，海平面比冲 282 s），二级 1 台 YF-102V（真空 72 t，327 s）。起飞质量约 670 t，起飞推力约 828 t。"
     },
     {
       "id": "long-march-10",
