@@ -24,7 +24,7 @@
       "successLaunches": 2,
       "failLaunches": 0,
       "description": "中国第一型运载火箭，1970年成功发射东方红一号卫星，开启中国航天时代。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-1.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-1.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_1",
       "flag": "🇨🇳",
       "overview": "长征一号是中国第一枚自主研制的运载火箭，三级构型（前两级液体、第三级固体）。全箭长 29.9 米，起飞质量 81.6 吨，近地轨道运力 300 公斤。1970 年 4 月 24 日将东方红一号卫星送入轨道，使中国成为第五个独立发射卫星的国家。",
@@ -99,7 +99,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-1.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-1.jpg?v=20261217b"
       ]
     },
     {
@@ -123,7 +123,7 @@
       "successLaunches": 3,
       "failLaunches": 1,
       "description": "中国早期两级液体运载火箭，在长征二号基础上改进，主要用于返回式卫星发射。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-2a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-2a.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2",
       "flag": "🇨🇳",
       "overview": "长征二号甲是长征二号加长改进型，两级常规液体运载火箭。全箭长 32.6 米，起飞质量 190 吨，近地轨道运力 2.0 吨。主要用于发射返回式遥感卫星。",
@@ -212,7 +212,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-2a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-2a.jpg?v=20261217b"
       ]
     },
     {
@@ -236,7 +236,7 @@
       "successLaunches": 66,
       "failLaunches": 1,
       "description": "中国两级常温液体运载火箭，采用四氧化二氮/偏二甲肼推进剂，主要用于发射低轨和太阳同步轨道卫星，服役超过四十年。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-2c.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-2c.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2C",
       "flag": "🇨🇳",
       "overview": "长征二号丙是中国现役服役时间最长的运载火箭之一，两级常规液体构型。全箭长 43 米，起飞质量 233 吨，近地轨道运力 3.85 吨，太阳同步轨道运力 1.5 吨。以高可靠性和任务适应性强著称。",
@@ -330,7 +330,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-2c.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-2c.jpg?v=20261217b"
       ]
     },
     {
@@ -354,7 +354,7 @@
       "successLaunches": 103,
       "failLaunches": 1,
       "description": "中国两级液体运载火箭，主要用于发射低轨和太阳同步轨道卫星。可靠性高、发射频次大，是中国现役发射次数最多的火箭之一。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-2d.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-2d.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_(rocket_family)",
       "flag": "🇨🇳",
       "overview": "长征二号丁是两级常规液体运载火箭，以高可靠性著称，被称为中国「金牌火箭」。全箭长 41 米，起飞质量 250 吨，近地轨道运力 3.1 吨，太阳同步轨道运力 1.3 吨。自 1992 年首飞以来保持极高的发射成功率。",
@@ -449,7 +449,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-2d.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-2d.jpg?v=20261217b"
       ]
     },
     {
@@ -473,7 +473,7 @@
       "successLaunches": 5,
       "failLaunches": 2,
       "description": "中国为发射澳星研制的大型捆绑火箭，采用四个液体助推器，是中国首次进入国际商业发射市场的火箭。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-2e.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-2e.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2",
       "flag": "🇨🇳",
       "overview": "长征二号E（长二捆）是中国首枚捆绑式运载火箭，两级半构型，捆绑 4 个助推器。全箭长 49.7 米，起飞质量 464 吨，近地轨道运力 9.2 吨。它的研制为中国后续捆绑式火箭奠定基础。",
@@ -574,7 +574,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-2e.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-2e.jpg?v=20261217b"
       ]
     },
     {
@@ -598,7 +598,7 @@
       "successLaunches": 7,
       "failLaunches": 0,
       "description": "中国载人航天工程专用运载火箭，配备逃逸塔，用于发射神舟系列载人飞船。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-2f.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-2f.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_2F",
       "flag": "🇨🇳",
       "agency": "中国运载火箭技术研究院（航天科技集团一院）",
@@ -715,8 +715,8 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-2f.jpg?v=20261217",
-        "https://data.launchlab.stevenjeow.com/images/long-march-2f-g.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-2f.jpg?v=20261217b",
+        "https://data.launchlab.stevenjeow.com/images/long-march-2f-g.jpg?v=20261217b"
       ]
     },
     {
@@ -740,7 +740,7 @@
       "successLaunches": 10,
       "failLaunches": 3,
       "description": "中国第一型采用低温氢氧发动机的运载火箭，1984年首飞，主要用于发射地球同步轨道通信卫星。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-3.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-3.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3",
       "flag": "🇨🇳",
       "overview": "长征三号是中国第一型具备地球同步转移轨道发射能力的三级运载火箭，第三级采用液氢液氧发动机。全箭长 43.25 米，起飞质量 202 吨，GTO 运力 1.5 吨。1984 年首飞，1990 年成功发射亚洲一号通信卫星。",
@@ -836,7 +836,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-3.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-3.jpg?v=20261217b"
       ]
     },
     {
@@ -860,7 +860,7 @@
       "successLaunches": 27,
       "failLaunches": 0,
       "description": "中国三级低温液体运载火箭，长征三号系列的基础型号，首次采用氢氧发动机，为后续高轨火箭奠定技术基础。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-3a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-3a.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3A",
       "flag": "🇨🇳",
       "overview": "长征三号甲是中国首个采用氢氧第三级的三级运载火箭，地球同步转移轨道运力 2.65 吨。全箭长 52.5 米，起飞质量 243 吨。是长三甲系列（长三甲/长三乙/长三丙）的基本型。",
@@ -956,7 +956,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-3a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-3a.jpg?v=20261217b"
       ]
     },
     {
@@ -980,7 +980,7 @@
       "successLaunches": 21,
       "failLaunches": 3,
       "description": "中国三级大型液体运载火箭，主要用于发射地球同步轨道通信卫星，是中国高轨发射的主力型号。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-3b.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-3b.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3B",
       "flag": "🇨🇳",
       "agency": "中国运载火箭技术研究院（航天科技集团一院）",
@@ -1093,7 +1093,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-3b.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-3b.jpg?v=20261217b"
       ]
     },
     {
@@ -1117,7 +1117,7 @@
       "successLaunches": 14,
       "failLaunches": 0,
       "description": "中国三级液体运载火箭，长征三号系列中运力适中的型号，主要用于发射地球同步轨道卫星。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-3c.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-3c.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_3C",
       "flag": "🇨🇳",
       "overview": "长征三号丙是长三甲系列中捆绑 2 个助推器的型号，地球同步转移轨道运力 3.8 吨。全箭长 54.8 米，起飞质量 345 吨。填补了长三甲（2.65 吨）与长三乙（5.5 吨）之间的运力空档。",
@@ -1218,7 +1218,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-3c.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-3c.jpg?v=20261217b"
       ]
     },
     {
@@ -1242,7 +1242,7 @@
       "successLaunches": 2,
       "failLaunches": 0,
       "description": "中国第一型采用常规推进剂的三级火箭，是长征四号系列的基础型号。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-4a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-4a.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_(rocket_family)",
       "flag": "🇨🇳",
       "overview": "长征四号甲是中国首型具备太阳同步轨道发射能力的三级运载火箭。全箭长 41.9 米，起飞质量 241 吨，太阳同步轨道运力 1.5 吨。1988 年首飞成功发射风云一号气象卫星。",
@@ -1329,7 +1329,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-4a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-4a.jpg?v=20261217b"
       ]
     },
     {
@@ -1353,7 +1353,7 @@
       "successLaunches": 58,
       "failLaunches": 1,
       "description": "中国三级常温液体运载火箭，主要承担太阳同步轨道卫星发射任务，曾多次执行气象和遥感卫星发射。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-4b.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-4b.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_4B",
       "flag": "🇨🇳",
       "overview": "长征四号乙是三级常规液体运载火箭，主要用于太阳同步轨道发射。全箭长 45.8 米，起飞质量 249 吨，太阳同步轨道运力 2.3 吨，近地轨道运力 4.2 吨。是中国气象卫星、资源卫星的主力运载工具。",
@@ -1445,7 +1445,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-4b.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-4b.jpg?v=20261217b"
       ]
     },
     {
@@ -1469,7 +1469,7 @@
       "successLaunches": 58,
       "failLaunches": 2,
       "description": "中国三级常温液体运载火箭，主要用于发射太阳同步轨道气象、资源、遥感卫星，是长征四号系列中运力最强的型号。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-4c.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-4c.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_4C",
       "flag": "🇨🇳",
       "overview": "长征四号丙是长征四号系列的改进型，三级常规液体构型，三级发动机具备二次点火能力。全箭长 48 米，起飞质量 250 吨，太阳同步轨道运力 2.95 吨，是长四系列中运力最强的型号。",
@@ -1561,7 +1561,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-4c.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-4c.jpg?v=20261217b"
       ]
     },
     {
@@ -1585,7 +1585,7 @@
       "successLaunches": 9,
       "failLaunches": 0,
       "description": "中国现役运力最大的运载火箭，采用液氢液氧和液氧煤油发动机，承担探月、探火等深空探测任务。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-5.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-5.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_5",
       "flag": "🇨🇳",
       "overview": "长征五号是中国新一代大型运载火箭，因芯级直径 5 米、外形粗壮而被称为「胖五」。采用液氢液氧与液氧煤油无毒无污染推进剂，起飞质量约 870 吨，起飞推力超过 1000 吨。它是中国目前运力最大的现役火箭，也是中国由航天大国迈向航天强国的标志性装备。",
@@ -1692,7 +1692,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-5.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-5.jpg?v=20261217b"
       ],
       "lto": 8350,
       "mto": 5200,
@@ -1719,7 +1719,7 @@
       "successLaunches": 4,
       "failLaunches": 0,
       "description": "长征五号的无二级版本，专为发射近地轨道大型航天器研制，主要用于空间站舱段发射。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-5b.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-5b.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_5",
       "flag": "🇨🇳",
       "agency": "中国运载火箭技术研究院（航天科技集团一院）",
@@ -1806,7 +1806,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-5b.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-5b.jpg?v=20261217b"
       ]
     },
     {
@@ -1830,7 +1830,7 @@
       "successLaunches": 15,
       "failLaunches": 0,
       "description": "中国新一代中型液体运载火箭，采用液氧煤油发动机，主要用于发射太阳同步轨道卫星。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-6.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-6.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_6",
       "flag": "🇨🇳",
       "overview": "长征六号是中国新一代小型液体运载火箭，三级全液氧煤油构型，是中国首枚采用高压补燃循环发动机的火箭。全箭长 29 米，起飞质量 103 吨，近地轨道运力 1.5 吨，太阳同步轨道运力 1.0 吨。",
@@ -1918,7 +1918,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-6.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-6.jpg?v=20261217b"
       ]
     },
     {
@@ -1942,7 +1942,7 @@
       "successLaunches": 29,
       "failLaunches": 0,
       "description": "中国新一代固液捆绑中型运载火箭，具备多种轨道发射能力，主要用于太阳同步轨道和低轨卫星发射。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-6a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-6a.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_6",
       "flag": "🇨🇳",
       "overview": "长征六号甲是在长征六号基础上捆绑 4 枚固体助推器形成的两级半构型火箭。全箭长 50 米，起飞质量 530 吨，太阳同步轨道运力 4.5 吨，近地轨道运力 6.5 吨。是中国首型固液捆绑运载火箭。",
@@ -2029,7 +2029,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-6a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-6a.jpg?v=20261217b"
       ]
     },
     {
@@ -2053,7 +2053,7 @@
       "successLaunches": 3,
       "failLaunches": 0,
       "description": "长征六号系列的新型号，采用更大直径整流罩，提升单星发射能力。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-6c.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-6c.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_6C",
       "flag": "🇨🇳",
       "overview": "长征六号丙是长征六号系列的改进型，两级构型，采用 3.8 米直径箭体。近地轨道运力 5 吨，太阳同步轨道运力 3 吨。2024 年 8 月 6 日首飞成功。",
@@ -2117,7 +2117,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-6c.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-6c.jpg?v=20261217b"
       ]
     },
     {
@@ -2141,7 +2141,7 @@
       "successLaunches": 10,
       "failLaunches": 0,
       "description": "中国新一代中型液体运载火箭，采用液氧煤油发动机，主要用于发射货运飞船和低轨卫星。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-7.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-7.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_7",
       "flag": "🇨🇳",
       "agency": "中国运载火箭技术研究院（航天科技集团一院）",
@@ -2241,7 +2241,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-7.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-7.jpg?v=20261217b"
       ]
     },
     {
@@ -2265,7 +2265,7 @@
       "successLaunches": 16,
       "failLaunches": 2,
       "description": "长征七号的改进型，采用氢氧上面级，主要用于发射地球同步轨道卫星。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-7a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-7a.jpg?v=20261217b",
       "wikiUrl": "",
       "flag": "🇨🇳",
       "overview": "长征七号甲是在长征七号基础上增加氢氧三级形成的高轨型火箭，地球同步转移轨道运力 7 吨。全箭长 60.7 米，起飞质量 573 吨。填补了中国 GTO 运力 5.5–7 吨区间的空白。",
@@ -2355,7 +2355,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-7a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-7a.jpg?v=20261217b"
       ]
     },
     {
@@ -2379,7 +2379,7 @@
       "successLaunches": 6,
       "failLaunches": 0,
       "description": "中国新一代中型运载火箭，面向商业发射市场，主要用于太阳同步轨道和低轨卫星发射。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-8.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-8.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_8",
       "flag": "🇨🇳",
       "agency": "中国运载火箭技术研究院（航天科技集团一院）",
@@ -2462,7 +2462,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-8.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-8.jpg?v=20261217b"
       ]
     },
     {
@@ -2486,7 +2486,7 @@
       "successLaunches": 13,
       "failLaunches": 0,
       "description": "长征八号的改进型，采用更大直径整流罩和增强型二级，面向高密度商业发射需求。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-8a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-8a.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_8#CZ-8A_variant",
       "flag": "🇨🇳",
       "overview": "长征八号甲是在长征八号基础上换装 3.35 米直径氢氧二级形成的改进型，太阳同步轨道运力提升至 7 吨。全箭长 50.5 米，起飞质量 371 吨。2025 年 2 月 11 日在文昌首飞成功。",
@@ -2561,7 +2561,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-8a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-8a.jpg?v=20261217b"
       ]
     },
     {
@@ -2689,10 +2689,10 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-9.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-9.jpg?v=20261217b"
       ],
       "family": "Long March",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9.jpg?v=20261217b",
       "description": "中国正在研制的重型运载火箭，近地轨道运力百吨级，面向载人登月、深空探测等国家重大工程。"
     },
     {
@@ -2783,10 +2783,10 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-9a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-9a.jpg?v=20261217b"
       ],
       "family": "Long March",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9a.jpg?v=20261217b",
       "description": "长征九号的两级衍生构型，取消三级、一级可回收复用，与长九共用一级模块。"
     },
     {
@@ -2886,10 +2886,10 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-9b.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-9b.jpg?v=20261217b"
       ],
       "family": "Long March",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9b.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-9b.jpg?v=20261217b",
       "description": "长征九号的两级完全重复使用构型，一级二级均可回收，面向低成本大规模发射。"
     },
     {
@@ -2913,7 +2913,7 @@
       "successLaunches": 0,
       "failLaunches": 0,
       "description": "中国为载人登月研制的新一代重型运载火箭，采用三个五米芯级并联构型。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-10.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-10.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_10",
       "flag": "🇨🇳",
       "overview": "长征十号是中国为载人登月研制的新一代重型运载火箭，三级半构型，采用三个 5 米直径芯级并联（CBC）方案。全箭长 92.5 米，起飞质量约 2189 吨，起飞推力约 2678 吨，地月转移轨道运力 27 吨，近地轨道运力 70 吨。",
@@ -3000,7 +3000,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-10.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-10.jpg?v=20261217b"
       ],
       "lto": 27000,
       "dataNote": "LTO ≥27 t（官方口径）"
@@ -3026,7 +3026,7 @@
       "successLaunches": 0,
       "failLaunches": 0,
       "description": "长征十号系列的单芯级构型，用于发射近地轨道大型载荷。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-10a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-10a.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_10A",
       "flag": "🇨🇳",
       "overview": "长征十号甲是长征十号的单芯级构型，两级构型，一级可回收。全箭长约 67 米，起飞质量约 740 吨，近地轨道运力 14 吨（回收）/18 吨（不回收）。主要用于近地轨道大型载荷与空间站任务。",
@@ -3097,7 +3097,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-10a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-10a.jpg?v=20261217b"
       ]
     },
     {
@@ -3121,7 +3121,7 @@
       "successLaunches": 1,
       "failLaunches": 0,
       "description": "长征十号系列构型之一，面向近地轨道重型发射任务。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-10b.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-10b.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_10B",
       "flag": "🇨🇳",
       "overview": "长征十号乙（昵称「天马」）是长征十号系列的两级串联可回收构型，5 米直径，首飞箭长约 63 米，起飞重量约 760 吨，起飞推力约 890 吨。一子级 7 台 YF-100K 液氧煤油，二子级 1 台 YF-219 液氧甲烷。可回收状态近地轨道运力 16 吨，全球首创海上网系回收。",
@@ -3200,7 +3200,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-10b.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-10b.jpg?v=20261217b"
       ]
     },
     {
@@ -3224,7 +3224,7 @@
       "successLaunches": 18,
       "failLaunches": 0,
       "description": "中国四级固体运载火箭，具备快速响应和海上发射能力，主要用于发射小型卫星。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-11.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-11.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_11",
       "flag": "🇨🇳",
       "overview": "长征十一号是中国首型四级全固体运载火箭，也是中国首型具备海上发射能力的火箭。全箭长 20.8 米，起飞质量 58 吨，近地轨道运力 700 公斤，太阳同步轨道运力 350 公斤。具备快速响应、灵活发射的特点。",
@@ -3312,7 +3312,7 @@
       ],
       "sso": 400,
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-11.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-11.jpg?v=20261217b"
       ]
     },
     {
@@ -3336,7 +3336,7 @@
       "successLaunches": 10,
       "failLaunches": 0,
       "description": "中国新一代中型液体运载火箭，采用液氧煤油发动机，具备无依托发射能力。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-12.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-12.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_12",
       "flag": "🇨🇳",
       "overview": "长征十二号是中国新一代中型运载火箭，两级构型，是中国首型采用 3.8 米直径箭体的火箭。全箭长 62 米，起飞质量 430 吨，近地轨道运力 10 吨，太阳同步轨道运力 6 吨。2024 年 11 月 30 日在海南商业航天发射场首飞。",
@@ -3408,7 +3408,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-12.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-12.jpg?v=20261217b"
       ]
     },
     {
@@ -3432,7 +3432,7 @@
       "successLaunches": 1,
       "failLaunches": 0,
       "description": "长征十二号的改进型，提升运载能力。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-12a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-12a.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_12A",
       "flag": "🇨🇳",
       "overview": "长征十二号甲是长征十二号的可回收改进型，也是中国国家队首型轨道级液氧甲烷可重复使用火箭。全长约 70.4 米，一二级直径均 3.8 米，整流罩 4.2 米，起飞重量约 437 吨。2025 年 12 月 23 日首飞，二级成功入轨，一级回收未达预期。",
@@ -3507,7 +3507,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-12a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-12a.jpg?v=20261217b"
       ],
       "dataNote": "发动机：一级 7 台龙云 LY-70（785 kN/台，海平面比冲 293.9 s），二级 1 台 YF-209V（真空 96 t，353 s）。"
     },
@@ -3532,7 +3532,7 @@
       "successLaunches": 1,
       "failLaunches": 0,
       "description": "长征十二号系列构型之一。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-12b.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/long-march-12b.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Long_March_12B",
       "flag": "🇨🇳",
       "overview": "长征十二号乙是中国商业火箭公司（中国商火）抓总研制的首型火箭，单芯两级、全液氧煤油动力、4.37 米直径可重复使用运载火箭。全箭长约 72 米，整流罩 5.2 米，近地轨道运力约 20 吨，主要面向大规模互联网星座组网。",
@@ -3599,7 +3599,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/long-march-12b.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/long-march-12b.jpg?v=20261217b"
       ],
       "dataNote": "发动机：一级 9 台 YF-102R（900 kN/台，海平面比冲 282 s），二级 1 台 YF-102V（真空 72 t，327 s）。起飞质量约 670 t，起飞推力约 828 t。"
     },
@@ -3625,7 +3625,7 @@
       "successLaunches": 12,
       "failLaunches": 1,
       "description": "NASA 阿波罗登月计划使用的重型运载火箭，人类历史上运力最强的实用火箭之一。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/saturn-v.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/saturn-v.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Saturn_V",
       "agency": "NASA（美国国家航空航天局）／波音、北美航空等承包商",
       "launchSite": "肯尼迪航天中心 LC-39A（佛罗里达）",
@@ -3711,7 +3711,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/saturn-v.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/saturn-v.jpg?v=20261217b"
       ]
     },
     {
@@ -3736,7 +3736,7 @@
       "successLaunches": 133,
       "failLaunches": 2,
       "description": "NASA 可重复使用航天器，1981–2011 年执行 135 次飞行，用于部署卫星和建设国际空间站。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/space-shuttle.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/space-shuttle.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Space_Shuttle",
       "agency": "NASA（美国国家航空航天局）",
       "launchSite": "肯尼迪航天中心 LC-39A/B（佛罗里达）",
@@ -3814,7 +3814,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/space-shuttle.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/space-shuttle.jpg?v=20261217b"
       ]
     },
     {
@@ -3839,7 +3839,7 @@
       "successLaunches": 23,
       "failLaunches": 0,
       "description": "ULA 研制的运载火箭，可靠性极高，用于发射军用、科学和商业卫星。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/atlas-5.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/atlas-5.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Atlas_V?wprov=sfla1",
       "overview": "宇宙神5是美国联合发射联盟（ULA）研制的中大型运载火箭，一级采用俄制 RD-180 发动机，二级为半人马座上面级。可配 0–5 枚固体助推器，551 构型近地轨道运力 18.8 吨、GTO 运力 8.9 吨。2025 年退役，由火神接替。",
       "development": "2002 年 8 月 21 日首飞。此后执行大量美国国家安全卫星、NASA 科学探测器发射任务，包括 2006 年新视野号冥王星探测器、2011 年好奇号火星车、2016 年 OSIRIS-REx 小行星采样探测器。2025 年 7 月执行最后一次军用发射后退役。",
@@ -3921,7 +3921,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/atlas-5.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/atlas-5.jpg?v=20261217b"
       ]
     },
     {
@@ -3946,7 +3946,7 @@
       "successLaunches": 15,
       "failLaunches": 1,
       "description": "ULA 研制的重型运载火箭，采用三枚公共芯级并联，2024 年退役。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/delta-4-heavy.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/delta-4-heavy.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Delta_IV_Heavy",
       "overview": "德尔塔4重型是美国联合发射联盟（ULA）研制的大型运载火箭，由三个公共芯级并联构成，共 3 台 RS-68A 氢氧发动机。全箭长 71.6 米，起飞质量 733 吨，近地轨道运力 28.8 吨，GTO 运力 14.2 吨。2024 年 4 月执行最后一次发射后退役。",
       "development": "2000 年前后研制，2004 年 12 月 21 日首飞（部分成功，载荷入轨但轨道偏低）。此后执行美国国家安全卫星、NASA 科学探测器发射任务，包括 2014 年猎户座飞船首次无人试飞、2018 年帕克太阳探测器、2020 年发射太阳轨道器。2024 年 4 月 9 日执行 NROL-70 任务后退役。",
@@ -4016,7 +4016,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/delta-4-heavy.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/delta-4-heavy.jpg?v=20261217b"
       ]
     },
     {
@@ -4041,7 +4041,7 @@
       "successLaunches": 651,
       "failLaunches": 1,
       "description": "SpaceX 研制的两级可回收中型运载火箭，一级可垂直回收复用，是全球发射频次最高的火箭之一。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/falcon-9.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/falcon-9.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Falcon_9",
       "overview": "猎鹰9号是 SpaceX 研制的两级可重复使用运载火箭，是全球发射频次最高、复用最成熟的火箭。一级可垂直回收并多次复用，大幅降低了发射成本，彻底改变了商业航天格局。",
       "development": "2002 年 SpaceX 成立后启动研制，2010 年 6 月首飞。2015 年 12 月首次实现陆地回收，2016 年 4 月首次实现海上平台回收。此后迭代至 Block 5 版本（2018 年首飞），成为主力构型，单枚一级最多复用超过 20 次。",
@@ -4123,7 +4123,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/falcon-9.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/falcon-9.jpg?v=20261217b"
       ]
     },
     {
@@ -4148,7 +4148,7 @@
       "successLaunches": 97,
       "failLaunches": 4,
       "description": "Rocket Lab 研制的小型运载火箭，采用电泵发动机，主打小卫星专属发射。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/electron.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/electron.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
       "agency": "Rocket Lab（火箭实验室）",
       "launchSite": "新西兰马希亚半岛 LC-1 / 美国弗吉尼亚 LC-2",
@@ -4222,7 +4222,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/electron.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/electron.jpg?v=20261217b"
       ]
     },
     {
@@ -4247,7 +4247,7 @@
       "successLaunches": 14,
       "failLaunches": 0,
       "description": "SpaceX 研制的重型运载火箭，由三枚猎鹰9号芯级并联，现役运力仅次于 SLS。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/falcon-heavy.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/falcon-heavy.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Falcon_Heavy",
       "agency": "SpaceX（美国太空探索技术公司）",
       "launchSite": "肯尼迪航天中心 LC-39A（佛罗里达）",
@@ -4325,7 +4325,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/falcon-heavy.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/falcon-heavy.jpg?v=20261217b"
       ],
       "lto": 16800,
       "dataNote": "TLI 16.8 t（SpaceX 官方）"
@@ -4352,7 +4352,7 @@
       "successLaunches": 2,
       "failLaunches": 1,
       "description": "蓝色起源研制的重型可回收运载火箭，2025 年首飞成功。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/new-glenn.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/new-glenn.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/New_Glenn",
       "agency": "Blue Origin（蓝色起源）",
       "launchSite": "卡纳维拉尔角 LC-36（佛罗里达）",
@@ -4414,7 +4414,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/new-glenn.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/new-glenn.jpg?v=20261217b"
       ]
     },
     {
@@ -4439,7 +4439,7 @@
       "successLaunches": 0,
       "failLaunches": 0,
       "description": "NASA 为重返月球研制的新一代重型运载火箭，用于阿尔忒弥斯计划。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/sls.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/sls.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Space_Launch_System",
       "agency": "NASA（美国国家航空航天局）",
       "launchSite": "肯尼迪航天中心 LC-39B（佛罗里达）",
@@ -4513,7 +4513,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/sls.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/sls.jpg?v=20261217b"
       ],
       "lto": 27000,
       "dataNote": "TLI 27 t（NASA Block 1 官方） 研发始于 2011 年，原定 2017 年首飞，实际 2022 年 11 月 16 日 Artemis 1 首飞，研制周期约 11 年，总耗资超 200 亿美元。"
@@ -4540,7 +4540,7 @@
       "successLaunches": 0,
       "failLaunches": 0,
       "description": "SpaceX 研制的超重型完全可复用运载火箭，起飞推力全球最大，目标载人登月与火星。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/starship.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/starship.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/SpaceX_Starship#Block_3",
       "agency": "SpaceX（美国太空探索技术公司）",
       "launchSite": "星舰基地 Starbase（德州博卡奇卡）",
@@ -4618,7 +4618,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/starship.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/starship.jpg?v=20261217b"
       ],
       "mto": 100000,
       "dataNote": "火星 100 t（规划值）"
@@ -4645,7 +4645,7 @@
       "successLaunches": 0,
       "failLaunches": 1,
       "description": "苏联研制的超重型运载火箭，曾搭载暴风雪号航天飞机，1988 年首飞。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/energia.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/energia.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Energia",
       "overview": "能源号是苏联研制的超重型运载火箭，两级构型：芯级 4 台 RD-0120 氢氧发动机，捆绑 4 个天顶号助推器（每个 1 台 RD-170）。全箭长 60 米，起飞质量 2400 吨，近地轨道运力 100 吨。1988 年将暴风雪号航天飞机送入轨道，仅发射 2 次。",
       "development": "1976 年为暴风雪号航天飞机计划研制。1987 年 5 月 15 日首飞，搭载极地号试验载荷（因上面级故障未入轨）。1988 年 11 月 15 日第二次发射，成功将暴风雪号航天飞机送入轨道并自动返航着陆，是人类首次航天飞机全自动飞行。苏联解体后计划终止。",
@@ -4719,7 +4719,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/energia.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/energia.jpg?v=20261217b"
       ]
     },
     {
@@ -4744,7 +4744,7 @@
       "successLaunches": 30,
       "failLaunches": 3,
       "description": "俄罗斯研制的大型运载火箭，长期承担商业通信卫星发射。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/proton-m.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/proton-m.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Proton_M",
       "agency": "俄罗斯国家航天集团／赫鲁尼切夫国家航天科研生产中心",
       "launchSite": "拜科努尔航天发射场（哈萨克斯坦）",
@@ -4830,7 +4830,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/proton-m.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/proton-m.jpg?v=20261217b"
       ]
     },
     {
@@ -4855,7 +4855,7 @@
       "successLaunches": 57,
       "failLaunches": 1,
       "description": "俄罗斯联盟号系列运载火箭，主要用于载人飞船和货运飞船发射。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/soyuz-2-1a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/soyuz-2-1a.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Soyuz-2#Soyuz-2.1a",
       "agency": "俄罗斯国家航天集团（Roscosmos）／进步火箭航天中心",
       "launchSite": "拜科努尔 / 普列谢茨克 / 东方 / 库鲁（法属圭亚那）",
@@ -4937,7 +4937,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/soyuz-2-1a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/soyuz-2-1a.jpg?v=20261217b"
       ]
     },
     {
@@ -4962,7 +4962,7 @@
       "successLaunches": 71,
       "failLaunches": 2,
       "description": "欧洲航天局研制的大型运载火箭，长期承担商业和科学卫星发射，2023 年退役。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/ariane-5.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/ariane-5.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Ariane_5",
       "agency": "欧洲航天局 ESA／阿丽亚娜空间公司 Arianespace",
       "launchSite": "库鲁航天中心 ELA-3（法属圭亚那）",
@@ -5052,7 +5052,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/ariane-5.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/ariane-5.jpg?v=20261217b"
       ]
     },
     {
@@ -5077,7 +5077,7 @@
       "successLaunches": 0,
       "failLaunches": 0,
       "description": "欧洲新一代运载火箭，接替阿丽亚娜5，采用模块化设计降低发射成本。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/ariane-6.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/ariane-6.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Ariane_6",
       "agency": "欧洲航天局 ESA／阿丽亚娜空间公司 Arianespace",
       "launchSite": "库鲁航天中心 ELA-4（法属圭亚那）",
@@ -5151,7 +5151,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/ariane-6.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/ariane-6.jpg?v=20261217b"
       ]
     },
     {
@@ -5176,7 +5176,7 @@
       "successLaunches": 6,
       "failLaunches": 1,
       "description": "日本宇宙航空研究开发机构（JAXA）研制的主力运载火箭。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/h-2a.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/h-2a.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/H-IIA",
       "agency": "日本宇宙航空研究开发机构 JAXA／三菱重工",
       "launchSite": "种子岛宇宙中心（鹿儿岛）",
@@ -5258,7 +5258,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/h-2a.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/h-2a.jpg?v=20261217b"
       ]
     },
     {
@@ -5283,7 +5283,7 @@
       "successLaunches": 9,
       "failLaunches": 0,
       "description": "印度空间研究组织（ISRO）研制的大型运载火箭，用于发射地球同步卫星和月船三号。",
-      "imageUrl": "https://data.launchlab.stevenjeow.com/images/gslv-mk3.jpg?v=20261217",
+      "imageUrl": "https://data.launchlab.stevenjeow.com/images/gslv-mk3.jpg?v=20261217b",
       "wikiUrl": "https://en.wikipedia.org/wiki/Geosynchronous_Satellite_Launch_Vehicle",
       "agency": "印度空间研究组织 ISRO",
       "launchSite": "萨蒂什·达万航天中心（斯里哈里科塔）",
@@ -5365,7 +5365,7 @@
         }
       ],
       "images": [
-        "https://data.launchlab.stevenjeow.com/images/gslv-mk3.jpg?v=20261217"
+        "https://data.launchlab.stevenjeow.com/images/gslv-mk3.jpg?v=20261217b"
       ]
     }
   ]
