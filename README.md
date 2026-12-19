@@ -3,7 +3,7 @@
 [![Validate data](https://github.com/StevenJeow/launchlab-data/actions/workflows/validate.yml/badge.svg)](https://github.com/StevenJeow/launchlab-data/actions/workflows/validate.yml)
 [![Rockets](https://img.shields.io/badge/rockets-49-orange)](data/rockets.json)
 [![Launches](https://img.shields.io/badge/launches-1877-blue)](data/rockets.json)
-[![License](https://img.shields.io/badge/data-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **LaunchLab 火箭与航天知识 App 的开放数据仓库** —— 49 枚中外运载火箭、1877 条逐次发射记录、每枚火箭的长篇百科正文（构型演变、技术细节、配图）。
 
@@ -107,7 +107,7 @@ scripts/validate.js       数据校验脚本
 
 ## 许可
 
-数据部分采用 [CC BY-SA 4.0](LICENSE)；代码部分（脚本、CI）采用 MIT。引用请注明来源 `StevenJeow/launchlab-data`。
+采用 [MIT](LICENSE) 许可，数据与脚本均可自由使用、修改、再分发，引用请注明来源 `StevenJeow/launchlab-data`。
 
 ## 相关仓库
 
