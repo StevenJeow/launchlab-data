@@ -107,7 +107,7 @@ scripts/validate.js       数据校验脚本
 
 ## 许可
 
-数据部分采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；代码部分（脚本、CI）采用 MIT。引用请注明来源 `StevenJeow/launchlab-data`。
+数据部分采用 [CC BY-SA 4.0](LICENSE)；代码部分（脚本、CI）采用 MIT。引用请注明来源 `StevenJeow/launchlab-data`。
 
 ## 相关仓库
 
