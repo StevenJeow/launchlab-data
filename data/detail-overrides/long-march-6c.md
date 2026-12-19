@@ -2,7 +2,6 @@
 
 长征六号丙是长征六号系列的简化型号，2024 年首飞。它取消助推器，只保留两级液体芯级，一级 YF-100、二级 YF-115，太阳同步轨道运力约 2 吨。
 
-![长征六号丙](https://data.launchlab.stevenjeow.com/images/long-march-6c.jpg)
 
 ## 基本参数
 

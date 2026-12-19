@@ -2,7 +2,6 @@
 
 LVM3（GSLV Mk III）是印度研制的主力运载火箭，2014 年首飞，用来发射重型通信卫星和载人飞船。它采用两个 S200 大型固体助推器加一个液体芯级、再加氢氧三级，地球同步转移轨道运力 4 吨，近地轨道运力 10 吨。
 
-![LVM3](https://data.launchlab.stevenjeow.com/images/gslv-mk3.jpg)
 
 ## 基本参数
 

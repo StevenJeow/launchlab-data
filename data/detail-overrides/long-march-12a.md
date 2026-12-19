@@ -2,7 +2,6 @@
 
 长征十二号甲是长征十二号的可回收构型，一级加装栅格舵和着陆腿，具备垂直返回能力。目前处于研制阶段。
 
-![长征十二号甲](https://data.launchlab.stevenjeow.com/images/long-march-12a.jpg)
 
 ## 基本参数
 

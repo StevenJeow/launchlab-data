@@ -2,7 +2,6 @@
 
 长征九号甲是长征九号系列的两级构型，定位在 100 吨级近地轨道运力，与长征九号、长征九号乙共用同一个一级模块。目前处于研制阶段，尚未首飞。
 
-![长征九号甲](https://data.launchlab.stevenjeow.com/images/long-march-9a.jpg)
 
 ## 基本参数
 

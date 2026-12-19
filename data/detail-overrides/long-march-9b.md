@@ -2,7 +2,6 @@
 
 长征九号乙是长征九号系列中面向完全重复使用的构型，两级布局，一级和助推器（如有）均考虑回收。目前处于方案研究阶段，尚未首飞。
 
-![长征九号乙](https://data.launchlab.stevenjeow.com/images/long-march-9b.jpg)
 
 ## 基本参数
 

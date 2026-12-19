@@ -2,7 +2,6 @@
 
 H-IIA 是日本的主力运载火箭，2001 年首飞，两级液体构型，芯级直径 4 米，一级 1 台 LE-7A 液氢液氧发动机，二级 1 台 LE-5B 氢氧发动机，可捆绑 2 或 4 枚 SRB-A 固体助推器，近地轨道运力最高 15 吨。
 
-![H-IIA](https://data.launchlab.stevenjeow.com/images/h-2a.jpg)
 
 ## 基本参数
 

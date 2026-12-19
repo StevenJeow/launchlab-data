@@ -2,7 +2,6 @@
 
 电子号是新西兰火箭实验室（Rocket Lab）的小型两级液体火箭，2017 年首飞。箭体直径 1.2 米、高 18 米，一级 9 台 Rutherford 液氧煤油发动机，二级 1 台真空版，近地轨道运力 300 公斤，主打小卫星专属发射。
 
-![电子号](https://data.launchlab.stevenjeow.com/images/electron.jpg)
 
 ## 基本参数
 

@@ -2,7 +2,6 @@
 
 星舰（Starship）是 SpaceX 研制的两级完全可重复使用超重型火箭，2023 年首次轨道试飞。超重型助推器直径 9 米，装 33 台 Raptor 液氧甲烷发动机，星舰飞船装 6 台 Raptor，设计近地轨道运力 100 吨以上，面向月球和火星任务。
 
-![星舰](https://data.launchlab.stevenjeow.com/images/starship.jpg)
 
 ## 基本参数
 

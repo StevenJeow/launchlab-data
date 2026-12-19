@@ -2,7 +2,6 @@
 
 猎鹰重型是 SpaceX 的重型运载火箭，2018 年首飞。它由三个猎鹰9号一级并联组成，共 27 台 Merlin 1D 发动机，起飞推力约 2280 吨，近地轨道运力 63.8 吨，地球同步转移轨道运力 26.7 吨，是现役运力最强的商业火箭之一。
 
-![猎鹰重型](https://data.launchlab.stevenjeow.com/images/falcon-heavy.jpg)
 
 ## 基本参数
 

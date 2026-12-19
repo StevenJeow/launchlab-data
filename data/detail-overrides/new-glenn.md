@@ -2,7 +2,6 @@
 
 新格伦是蓝色起源（Blue Origin）研制的重型运载火箭，2025 年首飞。芯级直径 7 米，一级 7 台 BE-4 液氧甲烷发动机，二级 2 台 BE-3U 液氢液氧发动机，近地轨道运力 45 吨，地球同步转移轨道运力 13 吨，一级设计为海上平台垂直回收。
 
-![新格伦](https://data.launchlab.stevenjeow.com/images/new-glenn.jpg)
 
 ## 基本参数
 

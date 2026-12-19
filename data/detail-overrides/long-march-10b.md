@@ -2,7 +2,6 @@
 
 长征十号乙是长征十号系列中面向低轨星座组网发射的构型，采用两级半设计，芯级和助推器都考虑回收复用，近地轨道运力约 20 吨级。
 
-![长征十号乙](https://data.launchlab.stevenjeow.com/images/long-march-10b.jpg)
 
 ## 基本参数
 

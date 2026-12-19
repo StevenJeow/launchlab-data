@@ -2,7 +2,6 @@
 
 长征五号B是长征五号的单级半版本，2020 年首飞，专门用于发射空间站舱段。它取消了芯二级，芯一级直接入轨，近地轨道运力 25 吨，是中国近地轨道运力最大的火箭。
 
-![长征五号B](https://data.launchlab.stevenjeow.com/images/long-march-5b.jpg)
 
 ## 基本参数
 

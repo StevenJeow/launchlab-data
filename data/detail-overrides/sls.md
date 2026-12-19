@@ -2,7 +2,6 @@
 
 太空发射系统（SLS）是美国 NASA 的重型运载火箭，2022 年首飞，用于阿尔忒弥斯登月计划。芯级直径 8.4 米，4 台 RS-25 液氢液氧发动机，捆绑 2 枚五段式固体助推器，上面级为 ICPS（1 台 RL10B-2），地月转移轨道运力 27 吨（Block 1）。
 
-![SLS](https://data.launchlab.stevenjeow.com/images/sls.jpg)
 
 ## 基本参数
 

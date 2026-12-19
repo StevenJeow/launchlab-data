@@ -2,7 +2,6 @@
 
 长征十二号乙是长征十二号系列的另一种改进构型，仍为两级液体、3.8 米芯级，主要面向低轨星座组网，提升运力和发射频次，同时探索一级回收。
 
-![长征十二号乙](https://data.launchlab.stevenjeow.com/images/long-march-12b.jpg)
 
 ## 基本参数
 

@@ -2,7 +2,6 @@
 
 长征六号甲是长征六号的改进型，2022 年首飞。它在芯级基础上捆绑 4 个固体助推器，太阳同步轨道运力从 1 吨提高到 4 吨，面向低轨星座组网发射。
 
-![长征六号甲](https://data.launchlab.stevenjeow.com/images/long-march-6a.jpg)
 
 ## 基本参数
 
