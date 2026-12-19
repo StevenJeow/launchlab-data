@@ -1,0 +1,29 @@
+name: 文字描述有误
+description: 百科文字写错、张冠李戴、表述不准确
+title: "[文字] "
+labels: ["data-error"]
+body:
+  - type: input
+    id: rocket
+    attributes:
+      label: 哪枚火箭
+      placeholder: 例如：长征九号
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: 哪句话有问题
+      placeholder: 粘贴原句
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: 应该怎么改
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 出处链接

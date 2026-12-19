@@ -1,0 +1,24 @@
+name: 缺少型号 / 缺少构型
+description: 想补充一枚火箭或一个构型版本
+title: "[补充] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: rocket
+    attributes:
+      label: 火箭名称
+      placeholder: 例如：长征十二号甲
+    validations:
+      required: true
+  - type: textarea
+    id: info
+    attributes:
+      label: 已知信息
+      placeholder: 参数、构型、首飞时间、用途等，有多少写多少
+  - type: input
+    id: source
+    attributes:
+      label: 出处链接
+      placeholder: 官网 / 通稿 / 报道链接
+    validations:
+      required: true

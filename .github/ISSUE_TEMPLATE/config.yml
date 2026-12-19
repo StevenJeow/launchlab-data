@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: LaunchLab App 仓库
+    url: https://github.com/StevenJeow/LaunchLab
+    about: App 代码、界面问题请到 App 仓库提
