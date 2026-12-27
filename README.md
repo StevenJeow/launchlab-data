@@ -5,6 +5,8 @@
 [![Launches](https://img.shields.io/badge/launches-1877-blue)](data/rockets.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+[中文](README.md) | [English](README.en.md)
+
 **LaunchLab 火箭与航天知识 App 的开放数据仓库** —— 49 枚中外运载火箭、1877 条逐次发射记录、每枚火箭的长篇百科正文（构型演变、技术细节、配图）。
 
 > Open dataset for [LaunchLab](https://github.com/StevenJeow/LaunchLab), a HarmonyOS rocket encyclopedia app.
@@ -108,6 +110,18 @@ scripts/validate.js       数据校验脚本
 ## 许可
 
 采用 [MIT](LICENSE) 许可，数据与脚本均可自由使用、修改、再分发，引用请注明来源 `StevenJeow/launchlab-data`。
+
+## 联系与反馈
+
+| 想做什么 | 去哪 |
+| --- | --- |
+| 数据写错、参数过时、文字张冠李戴 | [提 Issue](https://github.com/StevenJeow/launchlab-data/issues/new/choose)（最快） |
+| 想补型号 / 补构型 | [提 Issue](https://github.com/StevenJeow/launchlab-data/issues/new/choose) 或直接 PR |
+| 有更好的火箭图片源 | 提 Issue 或发邮件，注明来源与授权 |
+| App 界面 / 功能问题 | 提到 [LaunchLab 应用仓库](https://github.com/StevenJeow/LaunchLab/issues) |
+| 其他任何事 | 邮箱：stevenjeow@gmail.com |
+
+一个人维护，回复可能慢，但**每条都会看**。
 
 ## 相关仓库
 
